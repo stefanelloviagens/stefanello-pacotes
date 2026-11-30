@@ -6,6 +6,503 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "porto-seguro-trancoso-arraial-portobello-park-meia-pensao-12-a-19-fev-familia",
+   "destino": "Porto Seguro",
+   "titulo": "Black November: Bahia 3 em 1 em família, com meia pensão (café da manhã e jantar) e Transfer GRÁTIS",
+   "chamada": "Oferta Black November, hoje é o último dia com 15x sem juros! Sete noites no Portobello Park Hotel, a 390 m da Praia de Taperapuã, com café da manhã e jantar, transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
+   "black": true,
+   "selo": "🔥 Black November · último dia com 15x sem juros",
+   "foto": "34722367",
+   "img": "",
+   "inicial": false,
+   "pessoas": 4,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-12",
+   "volta": "2027-02-19",
+   "idaTxt": "sex, 12 de fev",
+   "voltaTxt": "sex, 19 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Portobello Park Hotel, apto Standard (meia pensão: café da manhã e jantar)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto GRÁTIS"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌊",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "14.093,38",
+   "parcelas": 15,
+   "parcela": "1.009,00",
+   "outrasDatas": "",
+   "publicado": "2026-11-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0NzQwNjV8MBQ4NDJMi-tcEEVbZkjTNmg",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 12 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "12:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "13:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1123",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "16:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "17:55",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 1504",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 19 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 9h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "15:10",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "17:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1515",
+       "duracao": "2h05"
+      },
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "22:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "20/02",
+        "hora": "00:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1264",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h30 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Portobello Park Hotel",
+    "regime": "Meia pensão (café da manhã e jantar)",
+    "noites": 7,
+    "checkin": "12/02 (14h)",
+    "checkout": "19/02 (12h)",
+    "endereco": "Rua do Telégrafo, 2055 · Taperapuã, Porto Seguro (BA)",
+    "descricao": "Hotel a 390 metros da Praia de Taperapuã, a mais procurada de Porto Seguro, perto das melhores barracas, restaurantes e atrações. Ideal pra família: piscinas para adultos e crianças, playground aquático com toboágua, campo de futebol, quadras de tênis, vôlei e poliesportiva, salão de jogos, sauna e recreação diária pra todas as idades.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4537/Property/615600.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615610.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615608.jpg",
+     "https://media.omnibees.com/Images/4537/Property/5244982.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615607.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615612.jpg",
+     "https://media.omnibees.com/Images/4537/Property/5244981.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615602.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615609.jpg",
+     "https://media.omnibees.com/Images/4537/Property/5244978.jpg",
+     "https://media.omnibees.com/Images/4537/Property/5244983.jpg",
+     "https://media.omnibees.com/Images/4537/Property/615605.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Quarto claro e arejado, com cortinas blackout, camas box, ar-condicionado, TV a cabo, frigobar e cofre. Acomoda a família: 2 adultos e 2 crianças.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV a cabo",
+      "Frigobar",
+      "Cofre",
+      "Wi-Fi"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4537/RoomTypes/5244960.png",
+      "https://media.omnibees.com/Images/4537/RoomTypes/5244961.png",
+      "https://media.omnibees.com/Images/4537/RoomTypes/5244964.jpeg"
+     ]
+    },
+    "tarifa": "Cancelamento grátis até 13/12/2026",
+    "destaque": "🍽️ Meia pensão: café da manhã e jantar todos os dias · 🏖️ a 390 m da Praia de Taperapuã",
+    "mapa": "Portobello Park Hotel, Rua do Telégrafo 2055, Porto Seguro",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "MEIA PENSÃO: café da manhã e jantar",
+     "resumo": "Café da manhã e jantar (entrada, prato principal e sobremesa, à la carte ou buffet) todos os dias. O almoço fica livre pra curtir a praia.",
+     "inclui": [
+      "Café da manhã todos os dias",
+      "Jantar com entrada, prato principal e sobremesa"
+     ],
+     "naoInclui": [
+      "Almoço",
+      "Bebidas",
+      "Pratos especiais (salmão, picanha e camarão)"
+     ]
+    },
+    "refeicoes": "Meia pensão: café da manhã e jantar inclusos"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "Retorno por volta das 15h",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "15.121,16",
+     "por": "14.093,38",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.008,08 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.121,16",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 2,
+        "valor": "7.560,58",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 3,
+        "valor": "5.040,39",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 4,
+        "valor": "3.780,29",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 5,
+        "valor": "3.024,23",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 6,
+        "valor": "2.520,19",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 7,
+        "valor": "2.160,17",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 8,
+        "valor": "1.890,15",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 9,
+        "valor": "1.680,13",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 10,
+        "valor": "1.512,12",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 11,
+        "valor": "1.374,65",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 12,
+        "valor": "1.260,10",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 13,
+        "valor": "1.163,17",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 14,
+        "valor": "1.080,08",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 15,
+        "valor": "1.008,08",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.520,19 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.121,16",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 2,
+        "valor": "7.560,58",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 3,
+        "valor": "5.040,39",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 4,
+        "valor": "3.780,29",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 5,
+        "valor": "3.024,23",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 6,
+        "valor": "2.520,19",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 7,
+        "valor": "2.203,37",
+        "obs": "com acréscimo",
+        "total": "15.423,58"
+       },
+       {
+        "n": 8,
+        "valor": "1.937,40",
+        "obs": "com acréscimo",
+        "total": "15.499,19"
+       },
+       {
+        "n": 9,
+        "valor": "1.730,53",
+        "obs": "com acréscimo",
+        "total": "15.574,79"
+       },
+       {
+        "n": 10,
+        "valor": "1.565,04",
+        "obs": "com acréscimo",
+        "total": "15.650,40"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.520,19 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.121,16",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 2,
+        "valor": "7.560,58",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 3,
+        "valor": "5.040,39",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 4,
+        "valor": "3.780,29",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 5,
+        "valor": "3.024,23",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       },
+       {
+        "n": 6,
+        "valor": "2.520,19",
+        "obs": "sem acréscimo",
+        "total": "15.121,16"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 203,
+   "pessoasTxt": "2 adultos + 2 crianças (9 e 13 anos)"
+  },
+  {
    "slug": "aracaju-makai-resort-all-inclusive-12-a-19-fev",
    "destino": "Aracaju",
    "titulo": "Aracaju All Inclusive no Makai Resort, pé na areia, com 15% OFF",
