@@ -500,7 +500,7 @@ OG_CANDS = []
 
 def head(title, desc, url, img):
     og_img = img if str(img).startswith("http") else (f"{SITE}/{img}" if img else f"{SITE}/img/og.jpg")
-    if og_img.startswith("http") and "pexels" not in og_img and not og_img.startswith(SITE):
+    if og_img.startswith("http") and not og_img.startswith(SITE):
         # fotos de hotel (omnibees etc.) são pesadas demais pro WhatsApp: reduz pra 1200x630 jpg leve
         # servida pelo próprio domínio (/og/<slug>.jpg -> api/og.js), já reduzida pra 1200x630
         from urllib.parse import quote
