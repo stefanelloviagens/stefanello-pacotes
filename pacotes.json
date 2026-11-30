@@ -6,6 +6,464 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "aracaju-makai-resort-all-inclusive-12-a-19-fev",
+   "destino": "Aracaju",
+   "titulo": "Aracaju All Inclusive no Makai Resort, pé na areia, com 15% OFF",
+   "chamada": "Sete noites ALL INCLUSIVE no Makai Resort, pé na areia em Aracaju, com comida e bebida à vontade, mais de 10 atrações de lazer e 15% OFF na hospedagem.",
+   "black": false,
+   "selo": "🏷️ 15% OFF no resort · All Inclusive",
+   "foto": "https://media.omnibees.com/Images/6758/Property/1684939.jpg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-12",
+   "volta": "2027-02-19",
+   "idaTxt": "sex, 12 de fev",
+   "voltaTxt": "sex, 19 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Makai Resort, pé na areia, apto Superior (ALL INCLUSIVE)"
+    ],
+    [
+     "🍹",
+     "Comida e bebida à vontade, na hora que quiser"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto"
+    ]
+   ],
+   "pix": "11.064,89",
+   "parcelas": 15,
+   "parcela": "792,00",
+   "outrasDatas": "",
+   "publicado": "2026-11-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0NzI5Mzl8MKtZMUA2wMxw7fXM-GH1ORI",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 12 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h10",
+     "bagagem": [
+      "1 mala de mão de até 12 kg",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "12:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4597",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "14:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "17:15",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "voo": "LA 4646",
+       "duracao": "2h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 19 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 8h15",
+     "bagagem": [
+      "1 mala de mão de até 12 kg",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "11:00",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "13:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4703",
+       "duracao": "2h45"
+      },
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "17:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "19:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3422",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h45 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Makai Resort Aracaju",
+    "regime": "All Inclusive",
+    "noites": 7,
+    "checkin": "12/02 (14h30)",
+    "checkout": "19/02 (12h)",
+    "tarifa": "Cancelamento até 04/02/2027",
+    "destaque": "🏷️ 15% OFF no resort · 🏖️ pé na areia em Aracaju",
+    "endereco": "Orla de Aracaju (SE), a 6 km do centro",
+    "descricao": "Resort ALL INCLUSIVE pé na areia, a 6 km do centro de Aracaju: comida e bebida à vontade, na hora que quiser. São 208 apartamentos amplos e mais de 10 atrações de lazer, como piscinas, paintball, quadras poliesportivas e slackline, além de clube infantil, jantares temáticos e danceteria à noite.",
+    "fotos": [
+     "https://media.omnibees.com/Images/6758/Property/1684939.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684914.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684917.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684916.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684934.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684944.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684937.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684964.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684928.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684945.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684972.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685057.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685104.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685234.jpg"
+    ],
+    "quarto": {
+     "nome": "Superior",
+     "descricao": "Apartamento de 30 m² com varanda e vista para o jardim, cama de casal e possibilidade de cama extra. Acomoda até 3 pessoas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Varanda",
+      "TV a cabo",
+      "Wi-Fi",
+      "Cofre",
+      "Secador de cabelo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685264.jpg",
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685256.jpg",
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685255.jpg"
+     ]
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE incluído",
+     "resumo": "Comida e bebida à vontade no resort, na hora que quiser, com jantares temáticos à noite.",
+     "inclui": [
+      "Café da manhã, almoço e jantar",
+      "Lanches ao longo do dia",
+      "Bebidas à vontade",
+      "Jantares temáticos"
+     ],
+     "naoInclui": [
+      "Passeios fora do resort"
+     ]
+    },
+    "refeicoes": "All inclusive: comida e bebida à vontade",
+    "mapa": "Makai Resort Aracaju"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado entre o Aeroporto de Aracaju e o Makai Resort, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "11.878,94",
+     "por": "11.064,89",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 791,93 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.878,94",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 2,
+        "valor": "5.939,47",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 3,
+        "valor": "3.959,65",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 4,
+        "valor": "2.969,74",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 5,
+        "valor": "2.375,79",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 6,
+        "valor": "1.979,82",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 7,
+        "valor": "1.696,99",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 8,
+        "valor": "1.484,87",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 9,
+        "valor": "1.319,88",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 10,
+        "valor": "1.187,89",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 11,
+        "valor": "1.079,90",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 12,
+        "valor": "989,91",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 13,
+        "valor": "913,76",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 14,
+        "valor": "848,50",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 15,
+        "valor": "791,93",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.979,82 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.878,94",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 2,
+        "valor": "5.939,47",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 3,
+        "valor": "3.959,65",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 4,
+        "valor": "2.969,74",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 5,
+        "valor": "2.375,79",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 6,
+        "valor": "1.979,82",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 7,
+        "valor": "1.730,93",
+        "obs": "com acréscimo",
+        "total": "12.116,52"
+       },
+       {
+        "n": 8,
+        "valor": "1.521,99",
+        "obs": "com acréscimo",
+        "total": "12.175,91"
+       },
+       {
+        "n": 9,
+        "valor": "1.359,48",
+        "obs": "com acréscimo",
+        "total": "12.235,31"
+       },
+       {
+        "n": 10,
+        "valor": "1.229,47",
+        "obs": "com acréscimo",
+        "total": "12.294,70"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.979,82 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.878,94",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 2,
+        "valor": "5.939,47",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 3,
+        "valor": "3.959,65",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 4,
+        "valor": "2.969,74",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 5,
+        "valor": "2.375,79",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       },
+       {
+        "n": 6,
+        "valor": "1.979,82",
+        "obs": "sem acréscimo",
+        "total": "11.878,94"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 202,
+   "inicial": false
+  },
+  {
    "slug": "porto-seguro-arcobaleno-all-inclusive-12-a-19-fev-black-november",
    "destino": "Porto Seguro",
    "titulo": "Black November: Porto Seguro All Inclusive no Resort Arcobaleno, com transfer grátis",
