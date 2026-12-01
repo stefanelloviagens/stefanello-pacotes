@@ -851,7 +851,7 @@ def seletor_opcoes(p):
     if not g:
         return ""
     sib = sorted([x for x in cfg["pacotes"] if x.get("grupo") == g], key=lambda x: x.get("opcao", 0))
-    opts = "".join(f'<option value="/{e(x["slug"])}"{" selected" if x["slug"] == p["slug"] else ""}>Opção {x.get("opcao")}: {e(x.get("opcaoNome", ""))} · R$ {e(x["pix"])} no PIX</option>' for x in sib)
+    opts = "".join(f'<option value="/{e(x["slug"])}"{" selected" if x["slug"] == p["slug"] else ""}>Opção {x.get("opcao")}: {e(x.get("opcaoNome", ""))} · R$ {e(x["pix"])} {"por pessoa no PIX" if x.get("precoPorPessoa") else "no PIX"}</option>' for x in sib)
     return f'<label class="opc"><span>📋 Este orçamento tem {len(sib)} opções. Escolhe qual ver:</span><select onchange="location.href=this.value" aria-label="Opções do orçamento">{opts}</select></label>'
 
 
