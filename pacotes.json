@@ -6,6 +6,507 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "natal-sirius-beach-pipa-genipabu-cunhau-12-a-19-fev-black-november",
+   "destino": "Natal",
+   "titulo": "Black November: Natal com City Tour + Pipa, Genipabu e Cunhaú",
+   "chamada": "Oferta Black November, hoje é o último dia com 15x sem juros! Sete noites em Natal, a poucos passos da Praia do Meio, com transfer, city tour com Praia de Camurupim e passeios a Pipa, Genipabu e Cunhaú.",
+   "black": true,
+   "selo": "🔥 Black November · último dia com 15x sem juros",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-12",
+   "volta": "2027-02-19",
+   "idaTxt": "sex, 12 de fev",
+   "voltaTxt": "sex, 19 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Azul saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Sirius Beach Hotel, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour com Praia de Camurupim"
+    ],
+    [
+     "🐬",
+     "Passeio à Praia de Pipa"
+    ],
+    [
+     "🏜️",
+     "Passeio às Dunas de Genipabu"
+    ],
+    [
+     "🏝️",
+     "Passeio à Praia de Cunhaú"
+    ]
+   ],
+   "pix": "7.144,34",
+   "parcelas": 15,
+   "parcela": "511,00",
+   "outrasDatas": "",
+   "publicado": "2026-11-30",
+   "foto": "40226142",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 12 de fev",
+     "cia": "Azul",
+     "resumo": "2 conexões (Campinas e Presidente Prudente) · 8h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "10:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "12:05",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "voo": "AD 2688",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "13:20",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "14:50",
+        "iata": "PPB",
+        "cidade": "Presidente Prudente",
+        "aeroporto": "Aeroporto de Presidente Prudente"
+       },
+       "voo": "AD 4063",
+       "duracao": "1h30"
+      },
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "15:50",
+        "iata": "PPB",
+        "cidade": "Presidente Prudente",
+        "aeroporto": "Aeroporto de Presidente Prudente"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "19:20",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "voo": "AD 2533",
+       "duracao": "3h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Campinas",
+      "Espera de 1h em Presidente Prudente"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 19 de fev",
+     "cia": "Azul",
+     "resumo": "1 conexão em Campinas (Viracopos) · 6h30",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "17:45",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "21:15",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "voo": "AD 2912",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "22:35",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "chegada": {
+        "data": "20/02",
+        "hora": "00:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 2680",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h20 em Campinas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Sirius Beach Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "12/02 (14h)",
+    "checkout": "19/02 (12h)",
+    "endereco": "Av. Presidente Café Filho, 750 · Praia do Meio, Natal (RN)",
+    "descricao": "Hotel 3 estrelas a poucos passos da Praia do Meio, perto do Forte dos Reis Magos e do Museu Popular da Cultura. Quartos com ar-condicionado, TV de tela plana, banheiro privativo e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/22082/Property/2209783.jpg",
+     "https://media.omnibees.com/Images/22082/Property/5439952.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209795.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209787.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209781.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209791.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209786.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209812.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209811.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209800.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209805.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209818.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Apartamento com 1 cama de casal e 1 de solteiro, ar-condicionado, Wi-Fi e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Wi-Fi",
+      "TV de tela plana",
+      "Banheiro privativo",
+      "Chuveiro"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/22082/Property/2209758.jpg",
+      "https://media.omnibees.com/Images/22082/Property/2209763.jpg",
+      "https://media.omnibees.com/Images/22082/Property/2209769.jpg"
+     ]
+    },
+    "tarifa": "Cancelamento até 06/02/2027",
+    "destaque": "🏖️ A poucos passos da Praia do Meio, perto do Forte dos Reis Magos",
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer entre o Aeroporto de Natal e o hotel, na ida e na volta.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour com Praia de Camurupim",
+     "quando": "Saídas diárias",
+     "descricao": "Via Costeira, praias urbanas, Fortaleza dos Reis Magos, centro histórico e artesanato, com parada na Praia de Camurupim.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🐬",
+     "nome": "Passeio à Praia de Pipa",
+     "quando": "Seg, qui e sáb",
+     "descricao": "Dia na Pipa, com suas falésias, a Baía dos Golfinhos e o centrinho cheio de restaurantes e lojinhas.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Passeio às Dunas de Genipabu",
+     "quando": "Ter, qui e sáb",
+     "descricao": "As dunas e lagoas de Genipabu, no litoral norte, com opcionais de buggy e dromedário.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio à Praia de Cunhaú",
+     "quando": "Qua e sáb",
+     "descricao": "Litoral sul até Cunhaú, praia tranquila de águas mornas, na foz do rio Curimataú.",
+     "info": []
+    }
+   ],
+   "cod": 204,
+   "pagamento": {
+    "pix": {
+     "de": "7.664,24",
+     "por": "7.144,34",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 510,95 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.664,24",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 2,
+        "valor": "3.832,12",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 3,
+        "valor": "2.554,75",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 4,
+        "valor": "1.916,06",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 5,
+        "valor": "1.532,85",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 6,
+        "valor": "1.277,37",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 7,
+        "valor": "1.094,89",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 8,
+        "valor": "958,03",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 9,
+        "valor": "851,58",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 10,
+        "valor": "766,42",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 11,
+        "valor": "696,75",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 12,
+        "valor": "638,69",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 13,
+        "valor": "589,56",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 14,
+        "valor": "547,45",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 15,
+        "valor": "510,95",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.277,37 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.664,24",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 2,
+        "valor": "3.832,12",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 3,
+        "valor": "2.554,75",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 4,
+        "valor": "1.916,06",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 5,
+        "valor": "1.532,85",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 6,
+        "valor": "1.277,37",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 7,
+        "valor": "1.116,79",
+        "obs": "com acréscimo",
+        "total": "7.817,52"
+       },
+       {
+        "n": 8,
+        "valor": "981,98",
+        "obs": "com acréscimo",
+        "total": "7.855,85"
+       },
+       {
+        "n": 9,
+        "valor": "877,13",
+        "obs": "com acréscimo",
+        "total": "7.894,17"
+       },
+       {
+        "n": 10,
+        "valor": "793,25",
+        "obs": "com acréscimo",
+        "total": "7.932,49"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.277,37 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.664,24",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 2,
+        "valor": "3.832,12",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 3,
+        "valor": "2.554,75",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 4,
+        "valor": "1.916,06",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 5,
+        "valor": "1.532,85",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       },
+       {
+        "n": 6,
+        "valor": "1.277,37",
+        "obs": "sem acréscimo",
+        "total": "7.664,24"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0NzY2NTh8MIfSojo9-3qlwJD3Vd8IbvA"
+  },
+  {
    "slug": "porto-seguro-trancoso-arraial-portobello-park-meia-pensao-12-a-19-fev-familia",
    "destino": "Porto Seguro",
    "titulo": "Black November: Bahia 3 em 1 em família, com meia pensão (café da manhã e jantar) e Transfer GRÁTIS",
