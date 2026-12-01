@@ -6,6 +6,466 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "fortaleza-canoa-quebrada-lagoinha-paracuru-12-a-19-fev",
+   "destino": "Fortaleza",
+   "titulo": "Fortaleza com City Tour + Cumbuco, Canoa Quebrada, Lagoinha e Paracuru",
+   "chamada": "Sete noites na Praia de Iracema, com transfer, city tour com Praia de Cumbuco e passeios de dia inteiro a Canoa Quebrada, Lagoinha e Paracuru.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-12",
+   "volta": "2027-02-19",
+   "idaTxt": "sex, 12 de fev",
+   "voltaTxt": "sex, 19 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Carppa Hotel, na Praia de Iracema, apto Standard Duplo (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia de Cumbuco"
+    ],
+    [
+     "🏜️",
+     "Passeio de dia inteiro a Canoa Quebrada"
+    ],
+    [
+     "🏝️",
+     "Passeio de dia inteiro à Praia de Lagoinha"
+    ],
+    [
+     "🌊",
+     "Passeio à Praia de Paracuru"
+    ]
+   ],
+   "pix": "6.400,41",
+   "parcelas": 10,
+   "parcela": "687,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-01",
+   "foto": "8032816",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 12 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Belo Horizonte (Confins) · 8h05",
+     "bagagem": [
+      "1 mala de mão de até 12 kg",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "05:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "07:30",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "voo": "LA 4574",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "10:30",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "13:15",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto de Fortaleza"
+       },
+       "voo": "LA 4508",
+       "duracao": "2h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h em Confins"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 19 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Belo Horizonte (Confins) · 6h45",
+     "bagagem": [
+      "1 mala de mão de até 12 kg",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "14:15",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto de Fortaleza"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "17:05",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "voo": "LA 4509",
+       "duracao": "2h50"
+      },
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "18:45",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "21:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 4573",
+       "duracao": "2h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h40 em Confins"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Carppa Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "12/02 (14h)",
+    "checkout": "19/02 (12h)",
+    "tarifa": "Cancelamento até 08/02/2027",
+    "destaque": "🏖️ Na Praia de Iracema, com piscina na cobertura e café da manhã com vista pro mar",
+    "endereco": "Praia de Iracema · Fortaleza (CE)",
+    "mapa": "Carppa Hotel, Praia de Iracema, Fortaleza",
+    "descricao": "Hotel na turística Praia de Iracema, com piscina na cobertura e café da manhã servido em ambiente climatizado com vista pro mar. Fica pertinho dos melhores restaurantes e bares, das casas de show de humor, do Centro Cultural Dragão do Mar, da Ponte dos Ingleses, da Catedral e do Mercado Central.",
+    "fotos": [
+     "https://media.omnibees.com/Images/1393/Property/5931906.png",
+     "https://media.omnibees.com/Images/1393/Property/5419053.jpeg",
+     "https://media.omnibees.com/Images/1393/Property/5419015.jpg",
+     "https://media.omnibees.com/Images/1393/Property/5418990.jpg",
+     "https://media.omnibees.com/Images/1393/Property/1008399.jpg",
+     "https://media.omnibees.com/Images/1393/Property/5418994.jpg",
+     "https://media.omnibees.com/Images/1393/Property/5413006.jpg",
+     "https://media.omnibees.com/Images/1393/Property/5419063.jpeg"
+    ],
+    "quarto": {
+     "nome": "Standard Duplo",
+     "descricao": "Apartamento com ar-condicionado individual, cofre, frigobar, Wi-Fi grátis e TV LCD com canais por assinatura.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Cofre",
+      "Frigobar",
+      "Wi-Fi grátis",
+      "TV a cabo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/1393/Property/5419057.jpg",
+      "https://media.omnibees.com/Images/1393/Property/5419060.jpg",
+      "https://media.omnibees.com/Images/1393/RoomTypes/5419084.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Fortaleza e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia de Cumbuco",
+     "quando": "Seg, qua e sex",
+     "descricao": "Passeio pelos principais pontos de Fortaleza (Beira Mar, Estátua de Iracema, Mucuripe, Praia do Futuro, Dragão do Mar, Mercado Central, Catedral e Centro de Artesanato) e depois o dia na Praia de Cumbuco.",
+     "info": [
+      "Saída dos hotéis entre 7h e 8h, volta da praia entre 16h e 16h30",
+      "Passeio compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Canoa Quebrada",
+     "quando": "Dia inteiro · todos os dias",
+     "descricao": "A praia do \"alto astral\", a 145 km de Fortaleza: falésias, dunas, vila de pescadores e mar de águas mornas. Cerca de 5 horas de praia.",
+     "info": [
+      "Buggy, jangada e parapente são opcionais"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Praia de Lagoinha",
+     "quando": "Dia inteiro",
+     "descricao": "Uma das praias mais bonitas do litoral oeste do Ceará, com coqueirais, dunas e mar calmo.",
+     "info": [
+      "Passeio compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Praia de Paracuru",
+     "quando": "Dia inteiro",
+     "descricao": "Praia tranquila do litoral oeste, com piscinas naturais e falésias.",
+     "info": [
+      "Passeio compartilhado"
+     ]
+    }
+   ],
+   "cod": 206,
+   "pagamento": {
+    "pix": {
+     "de": "6.862,10",
+     "por": "6.400,41",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 686,21 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.862,10",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.431,05",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.287,37",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.715,53",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.372,42",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.143,68",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 7,
+        "valor": "980,30",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 8,
+        "valor": "857,76",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 9,
+        "valor": "762,46",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 10,
+        "valor": "686,21",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.143,68 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.862,10",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.431,05",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.287,37",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.715,53",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.372,42",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.143,68",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 7,
+        "valor": "999,91",
+        "obs": "com acréscimo",
+        "total": "6.999,34"
+       },
+       {
+        "n": 8,
+        "valor": "879,21",
+        "obs": "com acréscimo",
+        "total": "7.033,65"
+       },
+       {
+        "n": 9,
+        "valor": "785,33",
+        "obs": "com acréscimo",
+        "total": "7.067,96"
+       },
+       {
+        "n": 10,
+        "valor": "710,23",
+        "obs": "com acréscimo",
+        "total": "7.102,27"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.143,68 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.862,10",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.431,05",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.287,37",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.715,53",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.372,42",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.143,68",
+        "obs": "sem acréscimo",
+        "total": "6.862,10"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0NzkyODN8ME8Ww7ypVgDFIhSFtlp5JpA"
+  },
+  {
    "slug": "jericoacoara-pousada-numei-12-a-19-fev-black-november",
    "destino": "Jericoacoara",
    "titulo": "Black November: Jericoacoara com voo, pousada e transfer 4x4",
