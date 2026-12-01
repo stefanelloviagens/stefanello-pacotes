@@ -6,6 +6,467 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "porto-de-galinhas-amada-terra-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas com City Tour Recife e Olinda + Maragogi, Carneiros e Cabo",
+   "chamada": "Seis noites a 100 m da praia de Porto de Galinhas, com transfer e 4 passeios: Recife e Olinda, Maragogi, Praia dos Carneiros e Cabo de Santo Agostinho.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-02-28",
+   "volta": "2027-03-06",
+   "idaTxt": "dom, 28 de fev",
+   "voltaTxt": "sáb, 6 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Amada Terra, a 100 m da praia, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour Recife e Olinda"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌴",
+     "Passeio à Praia dos Carneiros"
+    ],
+    [
+     "⛰️",
+     "Passeio ao Cabo de Santo Agostinho"
+    ]
+   ],
+   "pix": "7.964,78",
+   "parcelas": 10,
+   "parcela": "854,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-01",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0NzkzOTR8MMHn1WMyJv6EUIonSgfDC1c",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 28 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/02",
+        "hora": "07:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/02",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "28/02",
+        "hora": "10:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "28/02",
+        "hora": "14:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1614",
+       "duracao": "3h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h50 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 6 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 6h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "17:30",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "20:30",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1879",
+       "duracao": "3h"
+      },
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "21:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "23:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2092",
+       "duracao": "2h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 55min no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Amada Terra",
+    "regime": "Café da manhã",
+    "noites": 6,
+    "checkin": "28/02 (14h)",
+    "checkout": "06/03 (12h)",
+    "endereco": "Rua Figueira, 4 · Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "Pousada na Praia de Porto de Galinhas, a 100 m do mar e a 2 km do centrinho, com piscina com vista pra praia, bar de piscina, café da manhã em buffet, Wi-Fi e estacionamento grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/17203/Property/1682200.jpg",
+     "https://media.omnibees.com/Images/17203/Property/1212856.jpeg",
+     "https://media.omnibees.com/Images/17203/Property/1094961.jpg",
+     "https://media.omnibees.com/Images/17203/Property/1239197.jpeg",
+     "https://media.omnibees.com/Images/17203/Property/1091357.jpg",
+     "https://media.omnibees.com/Images/17203/Property/1212852.jpeg",
+     "https://media.omnibees.com/Images/17203/Property/1091360.jpg",
+     "https://media.omnibees.com/Images/17203/Property/1094956.jpg",
+     "https://media.omnibees.com/Images/17203/Property/1212855.jpeg",
+     "https://media.omnibees.com/Images/17203/Property/1091346.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Apartamento moderno e confortável de 24 m², para até 3 pessoas.",
+     "comodidades": [
+      "Varanda",
+      "Cama queen size",
+      "Ar-condicionado split",
+      "Smart TV 43\"",
+      "Frigobar abastecido",
+      "Wi-Fi com roteador próprio",
+      "Ducha aquecida a gás",
+      "Kit de amenidades"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/17203/Property/1094954.jpg",
+      "https://media.omnibees.com/Images/17203/Property/1094963.jpg",
+      "https://media.omnibees.com/Images/17203/Property/1094966.jpg"
+     ]
+    },
+    "tarifa": "Cancelamento até 13/02/2027",
+    "destaque": "🏖️ A 100 m do mar, com piscina com vista pra praia",
+    "mapa": "Pousada Amada Terra, Rua Figueira 4, Porto de Galinhas"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour Recife e Olinda",
+     "quando": "Segunda a sábado",
+     "descricao": "Centro histórico de Recife e as ladeiras coloridas de Olinda, patrimônio da humanidade.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Diário",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Maré: os melhores dias tendem a ser 4 e 5/03 (perto da lua nova). O dia é combinado com o receptivo"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌴",
+     "nome": "Praia dos Carneiros",
+     "quando": "Diário",
+     "descricao": "Uma das praias mais bonitas do Brasil, com a famosa capelinha de São Benedito à beira-mar.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛰️",
+     "nome": "Cabo de Santo Agostinho",
+     "quando": "Segunda a sexta",
+     "descricao": "Praias como Calhetas e Gaibu e mirantes históricos no litoral sul de Pernambuco.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.534,02",
+     "por": "7.964,78",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 853,40 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.534,02",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 2,
+        "valor": "4.267,01",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 3,
+        "valor": "2.844,67",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 4,
+        "valor": "2.133,51",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 5,
+        "valor": "1.706,80",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 6,
+        "valor": "1.422,34",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 7,
+        "valor": "1.219,15",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 8,
+        "valor": "1.066,75",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 9,
+        "valor": "948,22",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 10,
+        "valor": "853,40",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.422,34 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.534,02",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 2,
+        "valor": "4.267,01",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 3,
+        "valor": "2.844,67",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 4,
+        "valor": "2.133,51",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 5,
+        "valor": "1.706,80",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 6,
+        "valor": "1.422,34",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 7,
+        "valor": "1.243,53",
+        "obs": "com acréscimo",
+        "total": "8.704,70"
+       },
+       {
+        "n": 8,
+        "valor": "1.093,42",
+        "obs": "com acréscimo",
+        "total": "8.747,37"
+       },
+       {
+        "n": 9,
+        "valor": "976,67",
+        "obs": "com acréscimo",
+        "total": "8.790,04"
+       },
+       {
+        "n": 10,
+        "valor": "883,27",
+        "obs": "com acréscimo",
+        "total": "8.832,71"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.422,34 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.534,02",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 2,
+        "valor": "4.267,01",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 3,
+        "valor": "2.844,67",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 4,
+        "valor": "2.133,51",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 5,
+        "valor": "1.706,80",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       },
+       {
+        "n": 6,
+        "valor": "1.422,34",
+        "obs": "sem acréscimo",
+        "total": "8.534,02"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 207,
+   "inicial": true
+  },
+  {
    "slug": "fortaleza-canoa-quebrada-lagoinha-paracuru-12-a-19-fev",
    "destino": "Fortaleza",
    "titulo": "Fortaleza com City Tour + Cumbuco, Canoa Quebrada, Lagoinha e Paracuru",
