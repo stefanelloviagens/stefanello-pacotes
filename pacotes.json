@@ -44,9 +44,9 @@
      "Passeio à Barra de São Miguel + Praia do Gunga (litoral sul)"
     ]
    ],
-   "pix": "13.050,00",
+   "pix": "4.350,00",
    "parcelas": 10,
-   "parcela": "1.362,00",
+   "parcela": "454,00",
    "outrasDatas": "",
    "publicado": "2026-12-01",
    "orcamento": "",
@@ -227,14 +227,14 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "13.620,00",
-     "por": "13.050,00",
-     "texto": "Pagamento à vista por PIX (QR Code) ou depósito. R$ 4.350,00 por pessoa."
+     "de": "4.540,00",
+     "por": "4.350,00",
+     "texto": "Valor por pessoa. Pagamento à vista por PIX (QR Code) ou depósito."
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "10x de R$ 1.362,00",
+      "resumo": "10x de R$ 454,00 por pessoa",
       "bandeiras": [
        "Visa",
        "Mastercard"
@@ -242,9 +242,9 @@
       "parcelas": [
        {
         "n": 10,
-        "valor": "1.362,00",
-        "obs": "sem juros",
-        "total": "13.620,00"
+        "valor": "454,00",
+        "obs": "sem juros, por pessoa",
+        "total": "4.540,00"
        }
       ]
      }
@@ -252,7 +252,8 @@
     "outras": []
    },
    "cod": 208,
-   "inicial": false
+   "inicial": false,
+   "precoPorPessoa": true
   },
   {
    "slug": "porto-de-galinhas-amada-terra-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar",

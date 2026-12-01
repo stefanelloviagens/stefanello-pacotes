@@ -569,7 +569,7 @@ def bg_style(p, w=1200):
 
 def fake_art(p, w=900):
     selo = f'<span class="bf">🔥 BLACK NOVEMBER</span>' if p.get("black") else '<span class="bf">PACOTE</span>'
-    return f"""<div class="fake-art{' has-foto' if p.get('foto') else ''}" role="img" aria-label="{e(p['titulo'])}"{bg_style(p, w)}>{selo}<div><div class="d">{e(p['destino'].upper())}</div><div class="s">{p['dias']} dias · {p['noites']} noites · {pess(p)}</div></div><div class="pr"><b>R$ {e(p['pix'])}</b><span>no PIX ou {p['parcelas']}x de R$ {e(p['parcela'])}</span></div></div>"""
+    return f"""<div class="fake-art{' has-foto' if p.get('foto') else ''}" role="img" aria-label="{e(p['titulo'])}"{bg_style(p, w)}>{selo}<div><div class="d">{e(p['destino'].upper())}</div><div class="s">{p['dias']} dias · {p['noites']} noites · {pess(p)}</div></div><div class="pr"><b>R$ {e(p['pix'])}</b><span>{"por pessoa no PIX" if p.get("precoPorPessoa") else "no PIX"} ou {p['parcelas']}x de R$ {e(p['parcela'])}</span></div></div>"""
 
 
 def pub_key(p):
@@ -603,7 +603,7 @@ def card(p):
     pub_txt = f"{pub[8:10]}/{pub[5:7]}" if pub else ""
     return f"""<a class="card" href="/{e(p['slug'])}" data-ida="{e(p['ida'])}" data-volta="{e(p['volta'])}" data-pub="{e(pub)}" data-busca="{e(busca)}" data-preco="{e(p['pix'].replace('.','').replace(',','.'))}">{art}<div class="body"><div class="meta">{''.join(chips)}</div><h3>{e(p['titulo'])}</h3>
 <p style="font-size:14px;color:var(--muted)">{f'<span class="cod">{cod_txt(p)}</span> · ' if p.get('cod') else ''}📅 {e(p['idaTxt'])} → {e(p['voltaTxt'].split(' (')[0])}</p>
-<div class="price"><div class="p1"><b>R$ {e(p['pix'])}</b> no PIX</div><div class="p2">ou {p['parcelas']}x de R$ {e(p['parcela'])} sem juros</div></div><div class="foot"><span class="more">Ver o pacote →</span>{f'<span class="pub">Postado em {pub_txt}</span>' if pub_txt else ''}</div></div></a>"""
+<div class="price"><div class="p1"><b>R$ {e(p['pix'])}</b> {"por pessoa no PIX" if p.get("precoPorPessoa") else "no PIX"}</div><div class="p2">ou {p['parcelas']}x de R$ {e(p['parcela'])} sem juros</div></div><div class="foot"><span class="more">Ver o pacote →</span>{f'<span class="pub">Postado em {pub_txt}</span>' if pub_txt else ''}</div></div></a>"""
 
 
 def hero_bg(ps):
@@ -923,7 +923,7 @@ def pagina(p):
     inc = "".join(f"<li><span>{i}</span><span>{e(t)}</span></li>" for i, t in p["inclui"])
     selo = f'<span class="selo">{e(p["selo"])}</span>' if p.get("selo") else ""
     outras = f'<div class="outras">📆 {e(p["outrasDatas"])} Me chama que eu te mando as opções.</div>' if p.get("outrasDatas") else ""
-    desc = f"{p['titulo']}: {p['dias']} dias / {p['noites']} noites para {pess(p)}. R$ {p['pix']} no PIX ou {p['parcelas']}x de R$ {p['parcela']} sem juros."
+    desc = f"{p['titulo']}: {p['dias']} dias / {p['noites']} noites para {pess(p)}. R$ {p['pix']} {"por pessoa " if p.get("precoPorPessoa") else ""}no PIX ou {p['parcelas']}x de R$ {p['parcela']} sem juros."
     vc = f"fbq('track','ViewContent',{{content_name:{json.dumps(p['titulo'])},content_ids:[{json.dumps(p['slug'])}],content_type:'product'}});"
     body = f"""<body class="has-sticky">{topo()}
 <main class="wrap"><a class="back" href="/">← Todos os pacotes</a>
@@ -933,12 +933,12 @@ def pagina(p):
 <div class="facts"><div class="fact"><b>{p['pessoas']}</b><span>{e(p.get('pessoasTxt') or 'pessoas')}</span></div><div class="fact"><b>{p['dias']} dias</b><span>{p['noites']} noites</span></div>{'<div class="fact"><b>Saída</b><span>Porto Alegre</span></div>' if p.get('voos') else '<div class="fact"><b>Só</b><span>hospedagem</span></div>'}</div>
 <div class="box datas"><h2>Datas</h2><p>📅 <span><b>{'Ida' if p.get('voos') else 'Check-in'}:</b> {e(p['idaTxt'])}</span></p><p>📅 <span><b>{'Retorno' if p.get('voos') else 'Check-out'}:</b> {e(p['voltaTxt'])}</span></p></div>
 <div class="box"><h2>O pacote inclui</h2><ul class="inc">{inc}</ul></div>
-<div class="pbox"><span class="lbl">{'PREÇO BLACK NOVEMBER' if p.get('black') else 'INVESTIMENTO'}</span><div class="row"><div><div class="v">R$ {e(p['pix'])}</div><small>já com desconto no PIX</small></div><div class="ou">OU</div><div><div class="v">{p['parcelas']}x R$ {e(p['parcela'])}</div><small>sem juros no cartão</small></div></div>{'<a class="pg-link" href="#pagamento">Ver todas as formas de pagamento →</a>' if p.get('pagamento') else ''}</div>
+<div class="pbox"><span class="lbl">{'PREÇO BLACK NOVEMBER' if p.get('black') else 'INVESTIMENTO'}</span><div class="row"><div><div class="v">R$ {e(p['pix'])}</div><small>{"por pessoa, " if p.get("precoPorPessoa") else ""}já com desconto no PIX</small></div><div class="ou">OU</div><div><div class="v">{p['parcelas']}x R$ {e(p['parcela'])}</div><small>{"por pessoa, " if p.get("precoPorPessoa") else ""}sem juros no cartão</small></div></div>{'<a class="pg-link" href="#pagamento">Ver todas as formas de pagamento →</a>' if p.get('pagamento') else ''}</div>
 {outras}
 <div class="ctas"><a class="btn btn-wa" data-wa="{e(p['slug'])}" href="{e(wa_link(msg))}" target="_blank" rel="noopener">{WA_ICON}Quero esse pacote</a>
 <a class="btn btn-ghost" href="{e(GRUPO)}" data-grupo target="_blank" rel="noopener">Entrar no grupo de promoções</a></div>
 <p class="aviso">*Valores sujeitos a disponibilidade e alteração a qualquer momento. O valor só fica garantido na reserva.</p><a class="role" href="#voos">👇 Role pra baixo: tem todos os detalhes do pacote</a></div></div>{detalhes(p)}</main>
-<div class="sticky"><div class="t">{e(p['destino'])}<br><b>R$ {e(p['pix'])}</b> no PIX</div><a class="btn btn-wa" data-wa="{e(p['slug'])}-barra" href="{e(wa_link(msg))}" target="_blank" rel="noopener">{WA_ICON}Quero</a></div>
+<div class="sticky"><div class="t">{e(p['destino'])}<br><b>R$ {e(p['pix'])}</b> {"por pessoa" if p.get("precoPorPessoa") else "no PIX"}</div><a class="btn btn-wa" data-wa="{e(p['slug'])}-barra" href="{e(wa_link(msg))}" target="_blank" rel="noopener">{WA_ICON}Quero</a></div>
 {rodape()}{JS}{LB_JS}{PT_JS}</body></html>"""
     robots = '<meta name="robots" content="noindex">' if not p.get("inicial", True) else ""
     return head(f"{p['titulo']} | Stefanello Viagens", desc, url, og_foto(p) or p.get("img", "")) + robots + pixel(vc) + "</head>" + body
