@@ -6,6 +6,255 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "maceio-slim-pajucara-maragogi-milagres-gunga-19-a-26-mar-3-pessoas",
+   "destino": "Maceió",
+   "titulo": "Maceió com Maragogi, São Miguel dos Milagres e Barra de São Miguel + Gunga",
+   "chamada": "Sete noites em Pajuçara, pertinho das piscinas naturais, com três passeios pelas praias mais lindas de Alagoas, numa semana de maré baixa excelente.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 3,
+   "pessoasTxt": "3 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-19",
+   "volta": "2027-03-26",
+   "idaTxt": "sex, 19 de mar",
+   "voltaTxt": "sex, 26 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Slim Pajuçara by Tropicalis, quarto Standard Triplo (café da manhã)"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres (litoral norte)"
+    ],
+    [
+     "🏖️",
+     "Passeio à Barra de São Miguel + Praia do Gunga (litoral sul)"
+    ]
+   ],
+   "pix": "13.050,00",
+   "parcelas": 10,
+   "parcela": "1.362,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-01",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 19 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h25",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/03",
+        "hora": "05:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "19/03",
+        "hora": "07:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1241",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "19/03",
+        "hora": "09:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "19/03",
+        "hora": "12:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1668",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h40 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 26 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em Brasília · 6h25",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "26/03",
+        "hora": "16:55",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "26/03",
+        "hora": "19:25",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1707",
+       "duracao": "2h30"
+      },
+      {
+       "saida": {
+        "data": "26/03",
+        "hora": "20:40",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "26/03",
+        "hora": "23:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1796",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Brasília"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Slim Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "19/03",
+    "checkout": "26/03",
+    "tarifa": "",
+    "destaque": "🏖️ A 400 m da Praia de Pajuçara e das piscinas naturais, com piscina na cobertura",
+    "endereco": "Rua Jangadeiros Alagoanos, 1292 · Pajuçara, Maceió (AL)",
+    "descricao": "Hotel em Pajuçara, a 400 m da praia e das famosas piscinas naturais, com piscina ao ar livre na cobertura, restaurante, Wi-Fi e estacionamento grátis. O café da manhã em buffet é servido todos os dias, com frutas, pães, frios e sucos. A Feira de Artesanato fica a 1 km e o centro de Maceió a 4 km.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4907/Property/1068540.jpeg",
+     "https://media.omnibees.com/Images/4907/Property/587000.jpg",
+     "https://media.omnibees.com/Images/4907/Property/587009.jpg",
+     "https://media.omnibees.com/Images/4907/Property/707609.jpg",
+     "https://media.omnibees.com/Images/4907/Property/2216212.jpg",
+     "https://media.omnibees.com/Images/4907/Property/2216211.jpg",
+     "https://media.omnibees.com/Images/4907/Property/2216219.jpg",
+     "https://media.omnibees.com/Images/4907/Property/587010.jpg",
+     "https://media.omnibees.com/Images/4907/Property/587034.jpg",
+     "https://media.omnibees.com/Images/4907/Property/2216220.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Triplo",
+     "descricao": "Quarto Standard com 1 cama de casal e 1 cama de solteiro, pra até 3 pessoas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Frigobar",
+      "Cofre",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4907/Property/1069359.jpeg",
+      "https://media.omnibees.com/Images/4907/Property/1069365.jpeg",
+      "https://media.omnibees.com/Images/4907/Property/1069361.jpeg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Sugestão: 21 ou 22/03 (maré -0,15 m às 9h12 / 9h49)",
+     "descricao": "O \"Caribe brasileiro\": as famosas piscinas naturais de águas cristalinas e as praias de Maragogi.",
+     "info": [
+      "O passeio de lancha às piscinas naturais depende da maré"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Sugestão: 20/03 (maré -0,07 m às 8h33)",
+     "descricao": "Passeio pelo litoral norte de Alagoas, na Rota Ecológica dos Milagres: praias calmas, coqueirais e piscinas naturais.",
+     "info": [
+      "O banho nas piscinas naturais depende da maré"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Barra de São Miguel + Praia do Gunga",
+     "quando": "Sugestão: 23/03",
+     "descricao": "Passeio pelo litoral sul de Alagoas, com duas praias lindas: a Barra de São Miguel e a Praia do Gunga, com as falésias coloridas e o mar calminho.",
+     "info": []
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "13.620,00",
+     "por": "13.050,00",
+     "texto": "Pagamento à vista por PIX (QR Code) ou depósito. R$ 4.350,00 por pessoa."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "10x de R$ 1.362,00",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 10,
+        "valor": "1.362,00",
+        "obs": "sem juros",
+        "total": "13.620,00"
+       }
+      ]
+     }
+    ],
+    "outras": []
+   },
+   "cod": 208,
+   "inicial": false
+  },
+  {
    "slug": "porto-de-galinhas-amada-terra-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar",
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas com City Tour Recife e Olinda + Maragogi, Carneiros e Cabo",
