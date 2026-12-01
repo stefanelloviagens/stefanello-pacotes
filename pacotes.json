@@ -6,6 +6,439 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "jericoacoara-pousada-numei-12-a-19-fev-black-november",
+   "destino": "Jericoacoara",
+   "titulo": "Black November: Jericoacoara com voo, pousada e transfer 4x4",
+   "chamada": "Oferta Black November, hoje é o último dia com 15x sem juros! Sete noites na vila de Jeri, a 400 m da praia, com café da manhã, voo LATAM saindo de Porto Alegre e transfer 4x4 do aeroporto até a pousada.",
+   "black": true,
+   "selo": "🔥 Black November · último dia com 15x sem juros",
+   "foto": "https://images.unsplash.com/photo-1636651746051-d8dfe189d618?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-12",
+   "volta": "2027-02-19",
+   "idaTxt": "sex, 12 de fev",
+   "voltaTxt": "sex, 19 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Numei de Jeri, Quarto Duplo (café da manhã)"
+    ],
+    [
+     "🚙",
+     "Transfer aeroporto de Jeri / pousada / aeroporto em 4x4"
+    ]
+   ],
+   "pix": "6.950,17",
+   "parcelas": 15,
+   "parcela": "497,00",
+   "outrasDatas": "",
+   "publicado": "2026-11-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0NzY4MTF8MIR-z-TLAs0EcsGfNODi76M",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 12 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "09:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "11:05",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3503",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "12/02",
+        "hora": "13:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "12/02",
+        "hora": "16:45",
+        "iata": "JJD",
+        "cidade": "Jericoacoara",
+        "aeroporto": "Aeroporto de Jericoacoara (Cruz)"
+       },
+       "voo": "LA 3470",
+       "duracao": "3h25"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h15 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 19 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h25",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "10:50",
+        "iata": "JJD",
+        "cidade": "Jericoacoara",
+        "aeroporto": "Aeroporto de Jericoacoara (Cruz)"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "14:25",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3659",
+       "duracao": "3h35"
+      },
+      {
+       "saida": {
+        "data": "19/02",
+        "hora": "15:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "19/02",
+        "hora": "17:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3630",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h05 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Numei de Jeri",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "12/02 (14h)",
+    "checkout": "19/02 (12h)",
+    "tarifa": "Cancelamento até 12/01/2027",
+    "destaque": "Na vila, a 400 m da praia",
+    "endereco": "Rua Principal · Vila de Jericoacoara (CE)",
+    "descricao": "Pousada de ótimo custo-benefício na vila de Jericoacoara, a 400 m da praia e a poucos metros de restaurantes, bares, padaria, farmácia e mercado. Café da manhã incluso.",
+    "fotos": [
+     "https://media.omnibees.com/Images/17895/Property/5427598.jpeg",
+     "https://media.omnibees.com/Images/17895/Property/1092665.jpg",
+     "https://media.omnibees.com/Images/17895/Property/1092697.jpg",
+     "https://media.omnibees.com/Images/17895/Property/1092698.jpg",
+     "https://media.omnibees.com/Images/17895/Property/1092706.jpg",
+     "https://media.omnibees.com/Images/17895/Property/5427608.jpg",
+     "https://media.omnibees.com/Images/17895/Property/5427656.jpeg",
+     "https://media.omnibees.com/Images/17895/Property/1092704.jpg"
+    ],
+    "quarto": {
+     "nome": "Quarto Duplo",
+     "descricao": "Quarto com cama de casal, ar-condicionado, frigobar, Smart TV, banheiro privativo com chuveiro quente e Wi-Fi.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Frigobar",
+      "Smart TV",
+      "Wi-Fi",
+      "Banheiro privativo",
+      "Chuveiro quente"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/17895/Property/5427621.jpeg",
+      "https://media.omnibees.com/Images/17895/Property/5427618.jpg",
+      "https://media.omnibees.com/Images/17895/Property/5427624.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚙",
+     "nome": "Transfer aeroporto de Jeri / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular entre o Aeroporto de Jericoacoara (Cruz) e a pousada, em Hilux 4x4 ou SW4 climatizada, com guia. O trajeto leva cerca de 1h.",
+     "info": [
+      "Saídas regulares, com horário combinado",
+      "A Taxa de Turismo Sustentável de Jeri é paga à parte, direto na vila"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.451,21",
+     "por": "6.950,17",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 496,75 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.451,21",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 2,
+        "valor": "3.725,61",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 3,
+        "valor": "2.483,74",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 4,
+        "valor": "1.862,80",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 5,
+        "valor": "1.490,24",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 6,
+        "valor": "1.241,87",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 7,
+        "valor": "1.064,46",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 8,
+        "valor": "931,40",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 9,
+        "valor": "827,91",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 10,
+        "valor": "745,12",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 11,
+        "valor": "677,38",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 12,
+        "valor": "620,93",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 13,
+        "valor": "573,17",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 14,
+        "valor": "532,23",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 15,
+        "valor": "496,75",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.241,87 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.451,21",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 2,
+        "valor": "3.725,61",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 3,
+        "valor": "2.483,74",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 4,
+        "valor": "1.862,80",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 5,
+        "valor": "1.490,24",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 6,
+        "valor": "1.241,87",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 7,
+        "valor": "1.085,75",
+        "obs": "com acréscimo",
+        "total": "7.600,23"
+       },
+       {
+        "n": 8,
+        "valor": "954,69",
+        "obs": "com acréscimo",
+        "total": "7.637,49"
+       },
+       {
+        "n": 9,
+        "valor": "852,75",
+        "obs": "com acréscimo",
+        "total": "7.674,75"
+       },
+       {
+        "n": 10,
+        "valor": "771,20",
+        "obs": "com acréscimo",
+        "total": "7.712,00"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.241,87 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.451,21",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 2,
+        "valor": "3.725,61",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 3,
+        "valor": "2.483,74",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 4,
+        "valor": "1.862,80",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 5,
+        "valor": "1.490,24",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       },
+       {
+        "n": 6,
+        "valor": "1.241,87",
+        "obs": "sem acréscimo",
+        "total": "7.451,21"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 205,
+   "inicial": true
+  },
+  {
    "slug": "natal-sirius-beach-pipa-genipabu-cunhau-12-a-19-fev-black-november",
    "destino": "Natal",
    "titulo": "Black November: Natal com City Tour + Pipa, Genipabu e Cunhaú",
