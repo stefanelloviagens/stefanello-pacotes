@@ -6,6 +6,425 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "guarapari-pousada-doce-vida-city-tour-17-a-24-fev",
+   "destino": "Guarapari",
+   "titulo": "Guarapari com City Tour: a Cidade Saúde do litoral capixaba",
+   "chamada": "Sete noites em Guarapari, pertinho da Praia de Meaípe, com transfer do aeroporto de Vitória e city tour pelas praias da cidade.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "15181120",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-17",
+   "volta": "2027-02-24",
+   "idaTxt": "qua, 17 de fev",
+   "voltaTxt": "qua, 24 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Doce Vida, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Vitória / pousada / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour em Guarapari"
+    ]
+   ],
+   "pix": "4.740,66",
+   "parcelas": 10,
+   "parcela": "507,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-02",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0ODU4ODh8MIBaCRHlvh1OBhZXUYfntoM",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 17 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "17/02",
+        "hora": "10:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "17/02",
+        "hora": "12:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1277",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "17/02",
+        "hora": "14:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "17/02",
+        "hora": "16:35",
+        "iata": "VIX",
+        "cidade": "Vitória",
+        "aeroporto": "Aeroporto de Vitória"
+       },
+       "voo": "G3 1348",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h25 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 24 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 4h25",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "24/02",
+        "hora": "11:10",
+        "iata": "VIX",
+        "cidade": "Vitória",
+        "aeroporto": "Aeroporto de Vitória"
+       },
+       "chegada": {
+        "data": "24/02",
+        "hora": "12:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1385",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "24/02",
+        "hora": "13:50",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "24/02",
+        "hora": "15:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1236",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h05 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Doce Vida",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "17/02 (14h)",
+    "checkout": "24/02 (12h)",
+    "tarifa": "Cancelamento até 09/02/2027",
+    "destaque": "🌿 Pousada cercada de verde, a 1,5 km da Praia de Meaípe, com piscina e churrasqueiras",
+    "endereco": "Rua Michel Jean Katsilis, 32 · Guarapari (ES)",
+    "mapa": "Pousada Doce Vida, Rua Michel Jean Katsilis 32, Guarapari",
+    "descricao": "Pousada a 1,5 km da Praia de Meaípe e a poucos minutos de praias como Praia dos Padres, Bacutia e Peracanga, com fácil acesso às praias de Anchieta (Ubu, Iriri, Cavaleiros). Tem piscina, churrasqueiras, sala de jogos, estacionamento interno e um ambiente cercado por árvores e natureza, com café da manhã caprichado.",
+    "fotos": [
+     "https://media.omnibees.com/Images/16714/Property/5379444.jpeg",
+     "https://media.omnibees.com/Images/16714/Property/5379445.jpeg",
+     "https://media.omnibees.com/Images/16714/Property/980287.jpg",
+     "https://media.omnibees.com/Images/16714/Property/980299.jpg",
+     "https://media.omnibees.com/Images/16714/Property/980289.jpg",
+     "https://media.omnibees.com/Images/16714/Property/980304.jpg",
+     "https://media.omnibees.com/Images/16714/Property/980283.jpg",
+     "https://media.omnibees.com/Images/16714/Property/980292.jpg",
+     "https://media.omnibees.com/Images/16714/Property/980296.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Apartamento com banheiro privativo, ar-condicionado, TV e frigobar, numa área reservada e tranquila da pousada, o Jardim do Chafariz.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Banheiro privativo",
+      "Wi-Fi"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/16714/RoomTypes/979503.jpg",
+      "https://media.omnibees.com/Images/16714/RoomTypes/979500.jpg",
+      "https://media.omnibees.com/Images/16714/RoomTypes/979491.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Vitória → pousada → aeroporto",
+     "quando": "Saídas fixas: aeroporto → Guarapari às 10h, 15h e 20h; Guarapari → aeroporto às 8h, 13h e 17h",
+     "descricao": "Traslado entre o Aeroporto de Vitória e a pousada em Guarapari, na ida e na volta. O trajeto leva cerca de 1h40.",
+     "info": [
+      "Serviço regular, compartilhado",
+      "1 mala de até 23 kg por pessoa"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour em Guarapari",
+     "quando": "Data combinada com o receptivo",
+     "descricao": "Passeio pelos principais pontos e praias de Guarapari, a Cidade Saúde do Espírito Santo.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "5.067,22",
+     "por": "4.740,66",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 506,72 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.067,22",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 2,
+        "valor": "2.533,61",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 3,
+        "valor": "1.689,07",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 4,
+        "valor": "1.266,81",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 5,
+        "valor": "1.013,44",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 6,
+        "valor": "844,54",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 7,
+        "valor": "723,89",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 8,
+        "valor": "633,40",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 9,
+        "valor": "563,02",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 10,
+        "valor": "506,72",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 844,54 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.067,22",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 2,
+        "valor": "2.533,61",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 3,
+        "valor": "1.689,07",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 4,
+        "valor": "1.266,81",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 5,
+        "valor": "1.013,44",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 6,
+        "valor": "844,54",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 7,
+        "valor": "738,37",
+        "obs": "com acréscimo",
+        "total": "5.168,56"
+       },
+       {
+        "n": 8,
+        "valor": "649,24",
+        "obs": "com acréscimo",
+        "total": "5.193,90"
+       },
+       {
+        "n": 9,
+        "valor": "579,92",
+        "obs": "com acréscimo",
+        "total": "5.219,24"
+       },
+       {
+        "n": 10,
+        "valor": "524,46",
+        "obs": "com acréscimo",
+        "total": "5.244,57"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 844,54 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.067,22",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 2,
+        "valor": "2.533,61",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 3,
+        "valor": "1.689,07",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 4,
+        "valor": "1.266,81",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 5,
+        "valor": "1.013,44",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       },
+       {
+        "n": 6,
+        "valor": "844,54",
+        "obs": "sem acréscimo",
+        "total": "5.067,22"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 210,
+   "inicial": true
+  },
+  {
    "slug": "maceio-slim-pajucara-19-a-26-mar-3-pessoas-aereo-e-hotel",
    "destino": "Maceió",
    "titulo": "Maceió: aéreo + hotel em Pajuçara, pertinho das piscinas naturais",
