@@ -6,6 +6,421 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "slug": "maragogi-pousada-ponta-de-mangue-28-fev-a-6-mar",
+   "destino": "Maragogi",
+   "titulo": "Maragogi: pousada pé no verde, a 1 km das piscinas naturais de Galés",
+   "chamada": "Seis noites em Maragogi, o Caribe brasileiro, numa pousada cercada de natureza a 450 m da Praia de Ponta de Mangue e a 1 km das piscinas naturais de Galés, com transfer do aeroporto de Recife e maré baixa ótima no fim da viagem.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-02-28",
+   "volta": "2027-03-06",
+   "idaTxt": "dom, 28 de fev",
+   "voltaTxt": "sáb, 6 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Ponta de Mangue, apto Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Recife / pousada / aeroporto"
+    ]
+   ],
+   "pix": "6.900,60",
+   "parcelas": 10,
+   "parcela": "739,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-02",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0ODU5NTF8MHZopWTqF9UxS4NKIvluLeE",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 28 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/02",
+        "hora": "07:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/02",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "28/02",
+        "hora": "10:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "28/02",
+        "hora": "14:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1614",
+       "duracao": "3h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h50 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 6 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 6h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "17:30",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "20:30",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1879",
+       "duracao": "3h"
+      },
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "21:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "23:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2092",
+       "duracao": "2h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 55min no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Ponta de Mangue",
+    "regime": "Café da manhã",
+    "noites": 6,
+    "checkin": "28/02 (14h)",
+    "checkout": "06/03 (12h)",
+    "tarifa": "Cancelamento até 20/02/2027",
+    "destaque": "🏝️ A 1 km das piscinas naturais de Galés e a 450 m da Praia de Ponta de Mangue, por trilha dentro da pousada",
+    "endereco": "Rodovia AL-101 Norte, km 105 · Maragogi (AL)",
+    "mapa": "Pousada Ponta de Mangue, Maragogi",
+    "descricao": "Pousada cercada de verde na Praia de Ponta de Mangue, em Maragogi. Uma trilha de 450 m dentro da propriedade, entre árvores e o canto dos pássaros, leva até a praia de água transparente e azulada. Fica a 1 km das piscinas naturais de Galés e a 8 km do centro de Maragogi, com piscinas, recepção 24 horas, Wi-Fi nas áreas comuns e café da manhã.",
+    "fotos": [
+     "https://media.omnibees.com/Images/11743/Property/1095994.jpg",
+     "https://media.omnibees.com/Images/11743/Property/832290.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/832288.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1318943.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1155252.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1095768.jpg",
+     "https://media.omnibees.com/Images/11743/Property/720706.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1092976.jpg",
+     "https://media.omnibees.com/Images/11743/Property/1155253.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1318968.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/735107.jpg"
+    ],
+    "quarto": {
+     "nome": "Apartamento Casal",
+     "descricao": "Apartamento confortável pra casal, com ar-condicionado, TV e frigobar.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/11743/Property/1138697.jpeg",
+      "https://media.omnibees.com/Images/11743/Property/1243501.jpeg",
+      "https://media.omnibees.com/Images/11743/Property/1243506.jpeg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Recife → pousada → aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado entre o Aeroporto de Recife e a pousada em Maragogi, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "04/03 (0,37 m às 8h) e 05/03 (0,24 m às 8h33)",
+     "descricao": "As piscinas naturais de Galés ficam no auge com a maré baixa. Nessa viagem, os melhores dias são 4 e 5 de março, de manhã. O passeio de lancha pode ser contratado direto em Maragogi.",
+     "info": [
+      "Previsão da tábua de marés, confirmada com o receptivo na semana da viagem"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.380,70",
+     "por": "6.900,60",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 738,07 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.380,70",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 2,
+        "valor": "3.690,35",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 3,
+        "valor": "2.460,23",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 4,
+        "valor": "1.845,18",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 5,
+        "valor": "1.476,14",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 6,
+        "valor": "1.230,12",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 7,
+        "valor": "1.054,39",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 8,
+        "valor": "922,59",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 9,
+        "valor": "820,08",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 10,
+        "valor": "738,07",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.230,12 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.380,70",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 2,
+        "valor": "3.690,35",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 3,
+        "valor": "2.460,23",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 4,
+        "valor": "1.845,18",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 5,
+        "valor": "1.476,14",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 6,
+        "valor": "1.230,12",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 7,
+        "valor": "1.075,47",
+        "obs": "com acréscimo",
+        "total": "7.528,31"
+       },
+       {
+        "n": 8,
+        "valor": "945,65",
+        "obs": "com acréscimo",
+        "total": "7.565,22"
+       },
+       {
+        "n": 9,
+        "valor": "844,68",
+        "obs": "com acréscimo",
+        "total": "7.602,12"
+       },
+       {
+        "n": 10,
+        "valor": "763,90",
+        "obs": "com acréscimo",
+        "total": "7.639,02"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.230,12 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.380,70",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 2,
+        "valor": "3.690,35",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 3,
+        "valor": "2.460,23",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 4,
+        "valor": "1.845,18",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 5,
+        "valor": "1.476,14",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       },
+       {
+        "n": 6,
+        "valor": "1.230,12",
+        "obs": "sem acréscimo",
+        "total": "7.380,70"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 211,
+   "inicial": true
+  },
+  {
    "slug": "guarapari-pousada-doce-vida-city-tour-17-a-24-fev",
    "destino": "Guarapari",
    "titulo": "Guarapari com City Tour: a Cidade Saúde do litoral capixaba",
@@ -1153,7 +1568,7 @@
      "quando": "Diário",
      "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
      "info": [
-      "Maré: os melhores dias tendem a ser 4 e 5/03 (perto da lua nova). O dia é combinado com o receptivo"
+      "Maré: melhores dias 04/03 (0,37 m às 8h) e 05/03 (0,24 m às 8h33). O dia é combinado com o receptivo"
      ]
     },
     {
