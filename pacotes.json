@@ -50546,6 +50546,389 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "slug": "fortaleza-hotel-praia-centro-canoa-quebrada-lagoinha-paracuru-28-abr-a-5-mai",
+   "destino": "Fortaleza",
+   "titulo": "Fortaleza com City Tour + Cumbuco, Canoa Quebrada, Lagoinha e Paracuru",
+   "chamada": "Sete noites em Fortaleza, perto da Praia de Iracema, com transfer, city tour com Praia de Cumbuco e passeios de dia inteiro a Canoa Quebrada, Lagoinha e Paracuru.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-04-28",
+   "volta": "2027-05-05",
+   "idaTxt": "qua, 28 de abr",
+   "voltaTxt": "qua, 05 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Hotel Praia Centro, apto Quádruplo Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia de Cumbuco"
+    ],
+    [
+     "🏜️",
+     "Passeio de dia inteiro a Canoa Quebrada"
+    ],
+    [
+     "🏝️",
+     "Passeio de dia inteiro à Praia de Lagoinha"
+    ],
+    [
+     "🌊",
+     "Passeio de dia inteiro à Praia de Paracuru"
+    ]
+   ],
+   "pix": "6.336,82",
+   "parcelas": 10,
+   "parcela": "678,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-03",
+   "foto": "8032816",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 28 de abr",
+     "cia": "Gol",
+     "resumo": "1 conexão em Brasília · 5h50",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/04",
+        "hora": "05:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/04",
+        "hora": "07:50",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1797",
+       "duracao": "2h30"
+      },
+      {
+       "saida": {
+        "data": "28/04",
+        "hora": "08:35",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "28/04",
+        "hora": "11:10",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "voo": "G3 1770",
+       "duracao": "2h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 45min em Brasília"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 05 de mai",
+     "cia": "Gol",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/05",
+        "hora": "12:50",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "chegada": {
+        "data": "05/05",
+        "hora": "16:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1555",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "05/05",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "05/05",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1238",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 50min em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Hotel Praia Centro",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "28/04 (14h)",
+    "checkout": "05/05 (12h)",
+    "tarifa": "Não reembolsável",
+    "endereco": "Fortaleza (CE), perto da Praia de Iracema",
+    "mapa": "Carppa Hotel, Praia de Iracema, Fortaleza",
+    "descricao": "Hotel bem localizado em Fortaleza, perto da Praia de Iracema e da Avenida Beira-Mar, com fácil acesso a restaurantes, feirinha e pontos turísticos.",
+    "fotos": [
+     "https://media.omnibees.com/Images/3218/Property/46467.jpg",
+     "https://media.omnibees.com/Images/3218/Property/46453.jpg",
+     "https://media.omnibees.com/Images/3218/Property/46457.jpg",
+     "https://media.omnibees.com/Images/3218/Property/46464.jpg",
+     "https://media.omnibees.com/Images/3218/Property/46468.jpg",
+     "https://media.omnibees.com/Images/3218/Property/46470.jpg",
+     "https://media.omnibees.com/Images/3218/Property/707088.JPG"
+    ],
+    "quarto": {
+     "nome": "Quádruplo Standard",
+     "descricao": "Apartamento Standard (acomoda até 4 pessoas).",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/3218/Property/707089.JPG",
+      "https://media.omnibees.com/Images/3218/Property/707090.JPG",
+      "https://media.omnibees.com/Images/3218/Property/707091.JPG"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Fortaleza e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia de Cumbuco",
+     "quando": "Seg, qua e sex",
+     "descricao": "Passeio pelos principais pontos de Fortaleza (Beira Mar, Estátua de Iracema, Mucuripe, Praia do Futuro, Dragão do Mar, Mercado Central, Catedral e Centro de Artesanato) e depois o dia na Praia de Cumbuco.",
+     "info": [
+      "Saída dos hotéis entre 7h e 8h, volta da praia entre 16h e 16h30",
+      "Passeio compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Canoa Quebrada",
+     "quando": "Dia inteiro · todos os dias",
+     "descricao": "A praia do \"alto astral\", a 145 km de Fortaleza: falésias, dunas, vila de pescadores e mar de águas mornas. Cerca de 5 horas de praia.",
+     "info": [
+      "Buggy, jangada e parapente são opcionais"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Praia de Lagoinha",
+     "quando": "Dia inteiro",
+     "descricao": "Uma das praias mais bonitas do litoral oeste do Ceará, com coqueirais, dunas e mar calmo.",
+     "info": [
+      "Passeio compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Praia de Paracuru",
+     "quando": "Dia inteiro",
+     "descricao": "Praia tranquila do litoral oeste, com piscinas naturais e falésias.",
+     "info": [
+      "Passeio compartilhado"
+     ]
+    }
+   ],
+   "cod": 215,
+   "pagamento": {
+    "pix": {
+     "de": "6.770,39",
+     "por": "6.336,82",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 677,04 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.770,39",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 2,
+        "valor": "3.385,20",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 3,
+        "valor": "2.256,80",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 4,
+        "valor": "1.692,60",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 5,
+        "valor": "1.354,08",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 6,
+        "valor": "1.128,40",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 7,
+        "valor": "967,20",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 8,
+        "valor": "846,30",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 9,
+        "valor": "752,27",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 10,
+        "valor": "677,04",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 1.128,40 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.770,39",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 2,
+        "valor": "3.385,20",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 3,
+        "valor": "2.256,80",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 4,
+        "valor": "1.692,60",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 5,
+        "valor": "1.354,08",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       },
+       {
+        "n": 6,
+        "valor": "1.128,40",
+        "obs": "sem acréscimo",
+        "total": "6.770,39"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0OTY0MTN8MJsCfKTr9LfJWuzwgZpw9J8"
   }
  ]
 }
