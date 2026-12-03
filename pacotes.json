@@ -49813,6 +49813,379 @@
     ]
    },
    "cod": 101
+  },
+  {
+   "slug": "natal-gb-hoteis-ponta-negra-pipa-genipabu-cunhau-7-a-14-mai",
+   "destino": "Natal",
+   "titulo": "Natal com City Tour + Pipa, Genipabu e Cunhaú",
+   "chamada": "Sete noites em Ponta Negra, o bairro da praia mais famosa de Natal, com transfer, city tour com Praia de Camurupim e passeios a Pipa, Genipabu e Cunhaú.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-05-07",
+   "volta": "2027-05-14",
+   "idaTxt": "sex, 07 de mai",
+   "voltaTxt": "sex, 14 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "GB Hotéis Natal, apto Standard Duplo (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour com Praia de Camurupim"
+    ],
+    [
+     "🐬",
+     "Passeio à Praia de Pipa"
+    ],
+    [
+     "🏜️",
+     "Passeio às Dunas de Genipabu"
+    ],
+    [
+     "🏝️",
+     "Passeio à Praia de Cunhaú"
+    ]
+   ],
+   "pix": "5.667,30",
+   "parcelas": 10,
+   "parcela": "607,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-03",
+   "foto": "31021957",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 07 de mai",
+     "cia": "Gol",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h50",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "07/05",
+        "hora": "13:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "07/05",
+        "hora": "15:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1281",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "07/05",
+        "hora": "16:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "07/05",
+        "hora": "20:15",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "voo": "G3 1564",
+       "duracao": "3h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h35 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 14 de mai",
+     "cia": "Gol",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 11h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/05",
+        "hora": "12:35",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "chegada": {
+        "data": "14/05",
+        "hora": "16:05",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1677",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "14/05",
+        "hora": "22:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "15/05",
+        "hora": "00:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1264",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 6h40 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "GB Hotéis Natal",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "07/05",
+    "checkout": "14/05",
+    "endereco": "Rua Pedro Fonseca Filho, 9878 · Ponta Negra, Natal (RN)",
+    "descricao": "Hotel em Ponta Negra, o bairro da praia mais famosa de Natal, perto do Morro do Careca e da orla cheia de bares e restaurantes.",
+    "fotos": [
+     "https://media.omnibees.com/Images/13108/Property/1593887.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087264.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087265.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087266.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087267.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087268.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087269.jpg",
+     "https://media.omnibees.com/Images/13108/Property/1087270.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Duplo",
+     "descricao": "Apartamento Standard para 2 pessoas.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/13108/Property/1087271.jpg",
+      "https://media.omnibees.com/Images/13108/Property/1087272.jpg",
+      "https://media.omnibees.com/Images/13108/Property/1087273.jpg"
+     ]
+    },
+    "tarifa": "Não reembolsável",
+    "destaque": "🏖️ Em Ponta Negra, perto do Morro do Careca",
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer entre o Aeroporto de Natal e o hotel, na ida e na volta.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour com Praia de Camurupim",
+     "quando": "Saídas diárias",
+     "descricao": "Via Costeira, praias urbanas, Fortaleza dos Reis Magos, centro histórico e artesanato, com parada na Praia de Camurupim.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🐬",
+     "nome": "Passeio à Praia de Pipa",
+     "quando": "Seg, qui e sáb",
+     "descricao": "Dia na Pipa, com suas falésias, a Baía dos Golfinhos e o centrinho cheio de restaurantes e lojinhas.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Passeio às Dunas de Genipabu",
+     "quando": "Ter, qui e sáb",
+     "descricao": "As dunas e lagoas de Genipabu, no litoral norte, com opcionais de buggy e dromedário.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio à Praia de Cunhaú",
+     "quando": "Qua e sáb",
+     "descricao": "Litoral sul até Cunhaú, praia tranquila de águas mornas, na foz do rio Curimataú.",
+     "info": []
+    }
+   ],
+   "cod": 213,
+   "pagamento": {
+    "pix": {
+     "de": "6.061,51",
+     "por": "5.667,30",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 606,15 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.061,51",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 2,
+        "valor": "3.030,76",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 3,
+        "valor": "2.020,50",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 4,
+        "valor": "1.515,38",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 5,
+        "valor": "1.212,30",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 6,
+        "valor": "1.010,25",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 7,
+        "valor": "865,93",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 8,
+        "valor": "757,69",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 9,
+        "valor": "673,50",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 10,
+        "valor": "606,15",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 1.010,25 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.061,51",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 2,
+        "valor": "3.030,76",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 3,
+        "valor": "2.020,50",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 4,
+        "valor": "1.515,38",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 5,
+        "valor": "1.212,30",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       },
+       {
+        "n": 6,
+        "valor": "1.010,25",
+        "obs": "sem acréscimo",
+        "total": "6.061,51"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0OTIwNzB8MMx2lmzQdvbwSapmX6XbE1o"
   }
  ]
 }
