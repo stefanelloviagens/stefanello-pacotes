@@ -50929,6 +50929,392 @@
    "inicial": true,
    "pessoasTxt": "2 adultos",
    "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0OTY0MTN8MJsCfKTr9LfJWuzwgZpw9J8"
+  },
+  {
+   "slug": "maceio-verano-pajucara-maragogi-milagres-27-fev-a-6-mar",
+   "destino": "Maceió",
+   "titulo": "Maceió com Maragogi e São Miguel dos Milagres",
+   "chamada": "Sete noites em Pajuçara, pertinho das piscinas naturais, com transfer, city tour com Praia do Francês e passeios a Maragogi e São Miguel dos Milagres.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-27",
+   "volta": "2027-03-06",
+   "idaTxt": "sáb, 27 de fev",
+   "voltaTxt": "sáb, 06 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Verano Pajuçara by Tropicalis, quarto Econômico casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia do Francês"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ]
+   ],
+   "pix": "7.338,38",
+   "parcelas": 10,
+   "parcela": "787,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-03",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0OTY0MjN8MMY8mT2ttuMYVeuwci5QZQw",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 27 de fev",
+     "cia": "Gol",
+     "resumo": "1 conexão em Salvador · 5h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "27/02",
+        "hora": "10:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "27/02",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1979",
+       "duracao": "3h15"
+      },
+      {
+       "saida": {
+        "data": "27/02",
+        "hora": "15:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "27/02",
+        "hora": "16:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 06 de mar",
+     "cia": "Gol",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "10:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "13:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1547",
+       "duracao": "3h00"
+      },
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "14:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "16:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1280",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h05 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Verano Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "27/02",
+    "checkout": "06/03",
+    "tarifa": "Reembolsável (cancelamento sem custo até 24/02/2027)",
+    "destaque": "🏖️ Em Pajuçara, perto das piscinas naturais · piscina na cobertura",
+    "endereco": "Rua Jangadeiros Alagoanos, 1071 · Pajuçara, Maceió (AL)",
+    "descricao": "Hotel em Pajuçara, a poucos passos da praia e das famosas piscinas naturais, com piscina e terraço na cobertura com vista para a cidade e café da manhã com sabores regionais.",
+    "fotos": [
+     "https://media.omnibees.com/Images/10894/Property/1520842.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337284.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337287.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337286.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337306.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1329520.jpg"
+    ],
+    "quarto": {
+     "nome": "Econômico (cama de casal)",
+     "descricao": "Quarto com cama de casal, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337315.jpg",
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337335.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia do Francês",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pela orla de Maceió e tarde na Praia do Francês, no litoral sul.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto 28/02 · melhor maré: 04 ou 05/03",
+     "descricao": "O \"Caribe brasileiro\": as famosas piscinas naturais de águas cristalinas e as praias de Maragogi.",
+     "info": [
+      "O passeio de lancha às piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 01/03 · melhor maré: 04 ou 05/03",
+     "descricao": "Passeio pelo litoral norte de Alagoas, na Rota Ecológica dos Milagres: praias calmas, coqueirais e piscinas naturais.",
+     "info": [
+      "O banho nas piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 04/03 (0,37 m às 8h) e 05/03 (0,24 m às 8h33)",
+     "descricao": "Nas datas previstas no orçamento (28/02 e 01/03) a maré baixa fica acima de 0,6 m, e as piscinas naturais ficam menos bonitas. Sugerimos remarcar Maragogi e Milagres para 04 e 05/03 com o receptivo.",
+     "info": [
+      "Fonte: tábua de marés de Maceió (Météo Consult)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.860,47",
+     "por": "7.338,38",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 786,05 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.860,47",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 2,
+        "valor": "3.930,24",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 3,
+        "valor": "2.620,16",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 4,
+        "valor": "1.965,12",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 5,
+        "valor": "1.572,09",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 6,
+        "valor": "1.310,08",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 7,
+        "valor": "1.122,92",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 8,
+        "valor": "982,56",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 9,
+        "valor": "873,39",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 10,
+        "valor": "786,05",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 1.310,08 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.860,47",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 2,
+        "valor": "3.930,24",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 3,
+        "valor": "2.620,16",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 4,
+        "valor": "1.965,12",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 5,
+        "valor": "1.572,09",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       },
+       {
+        "n": 6,
+        "valor": "1.310,08",
+        "obs": "sem acréscimo",
+        "total": "7.860,47"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 216,
+   "inicial": true
   }
  ]
 }
