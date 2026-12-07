@@ -1769,6 +1769,467 @@
    "opcaoNome": "Com transfer e 3 passeios privados (Maragogi, Milagres e Gunga)"
   },
   {
+   "slug": "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas na Pousada Jardins do Porto + City Tour Recife e Olinda, Maragogi, Carneiros e Cabo",
+   "chamada": "Seis noites a 100 m da praia de Maracaípe, em Porto de Galinhas, com café da manhã, transfer e 4 passeios: Recife e Olinda, Maragogi, Praia dos Carneiros e Cabo de Santo Agostinho.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-02-28",
+   "volta": "2027-03-06",
+   "idaTxt": "dom, 28 de fev",
+   "voltaTxt": "sáb, 6 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Jardins do Porto, a 100 m da praia de Maracaípe, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour Recife e Olinda"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌴",
+     "Passeio à Praia dos Carneiros"
+    ],
+    [
+     "⛰️",
+     "Passeio ao Cabo de Santo Agostinho"
+    ]
+   ],
+   "pix": "6.154,46",
+   "parcelas": 10,
+   "parcela": "659,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-07",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MDYyODN8MBd8Nfk7iiG6BDD7PcuUdhk",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 28 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/02",
+        "hora": "07:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/02",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "28/02",
+        "hora": "10:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "28/02",
+        "hora": "14:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1614",
+       "duracao": "3h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h50 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 6 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 6h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "17:30",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "20:30",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1879",
+       "duracao": "3h"
+      },
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "21:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "23:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2092",
+       "duracao": "2h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 55min no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Jardins do Porto",
+    "regime": "Café da manhã",
+    "noites": 6,
+    "checkin": "28/02 (14h)",
+    "checkout": "06/03 (12h)",
+    "endereco": "Rua Baía de Maracaípe, 32 · Maracaípe, Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "A maior pousada de Maracaípe, com 42 apartamentos, a 100 m da praia e 2,5 km do centrinho de Porto de Galinhas. Jardim amplo, piscina adulto e infantil, restaurante à la carte, lojinha de conveniência e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4395/Property/5456640.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631955.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/887377.jpg",
+     "https://media.omnibees.com/Images/4395/Property/1036271.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631954.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/631956.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/1036276.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456623.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456625.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456641.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Apartamento para o casal, com cama de casal e tudo o que precisa pra descansar depois da praia.",
+     "comodidades": [
+      "Ar-condicionado split",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Chuveiro elétrico",
+      "Wi-Fi grátis"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4395/RoomTypes/489045.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489043.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/879747.jpg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489046.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489047.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489053.jpeg"
+     ]
+    },
+    "destaque": "🌴 A 100 m da praia de Maracaípe, com jardim e piscina",
+    "mapa": "Pousada Jardins do Porto, Rua Baía de Maracaípe 32, Porto de Galinhas"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour Recife e Olinda",
+     "quando": "Segunda a sábado",
+     "descricao": "Centro histórico de Recife e as ladeiras coloridas de Olinda, patrimônio da humanidade.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Diário",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Maré: melhores dias 04/03 (0,37 m às 8h) e 05/03 (0,24 m às 8h33). O dia é combinado com o receptivo"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌴",
+     "nome": "Praia dos Carneiros",
+     "quando": "Diário",
+     "descricao": "Uma das praias mais bonitas do Brasil, com a famosa capelinha de São Benedito à beira-mar.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛰️",
+     "nome": "Cabo de Santo Agostinho",
+     "quando": "Segunda a sexta",
+     "descricao": "Praias como Calhetas e Gaibu e mirantes históricos no litoral sul de Pernambuco.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.587,43",
+     "por": "6.154,46",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 658,74 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.587,43",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 2,
+        "valor": "3.293,72",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 3,
+        "valor": "2.195,81",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 4,
+        "valor": "1.646,86",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 5,
+        "valor": "1.317,49",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 6,
+        "valor": "1.097,90",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 7,
+        "valor": "941,06",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 8,
+        "valor": "823,43",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 9,
+        "valor": "731,94",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 10,
+        "valor": "658,74",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.097,90 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.587,43",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 2,
+        "valor": "3.293,72",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 3,
+        "valor": "2.195,81",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 4,
+        "valor": "1.646,86",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 5,
+        "valor": "1.317,49",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 6,
+        "valor": "1.097,90",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 7,
+        "valor": "959,88",
+        "obs": "com acréscimo",
+        "total": "6.719,18"
+       },
+       {
+        "n": 8,
+        "valor": "844,01",
+        "obs": "com acréscimo",
+        "total": "6.752,12"
+       },
+       {
+        "n": 9,
+        "valor": "753,89",
+        "obs": "com acréscimo",
+        "total": "6.785,05"
+       },
+       {
+        "n": 10,
+        "valor": "681,80",
+        "obs": "com acréscimo",
+        "total": "6.817,99"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.097,90 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.587,43",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 2,
+        "valor": "3.293,72",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 3,
+        "valor": "2.195,81",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 4,
+        "valor": "1.646,86",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 5,
+        "valor": "1.317,49",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       },
+       {
+        "n": 6,
+        "valor": "1.097,90",
+        "obs": "sem acréscimo",
+        "total": "6.587,43"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 217,
+   "inicial": true
+  },
+  {
    "slug": "porto-de-galinhas-amada-terra-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar",
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas com City Tour Recife e Olinda + Maragogi, Carneiros e Cabo",
@@ -9262,8 +9723,8 @@
    "destino": "Punta Cana",
    "titulo": "Oferta incrível: Punta Cana All Inclusive no Grand Sirenis",
    "chamada": "Sete noites all inclusive no Caribe, de frente pro mar azul-turquesa de Uvero Alto, com parque aquático, transfer grátis e seguro viagem incluso.",
-   "black": true,
-   "selo": "Black November · All inclusive no Caribe",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
    "foto": "https://i.travelapi.com/lodging/2000000/1700000/1691900/1691881/b5afe8a6_z.jpg",
    "img": "",
    "pessoas": 2,
@@ -9471,7 +9932,7 @@
      "icone": "🚐",
      "nome": "Transfer aeroporto / resort / aeroporto · GRÁTIS",
      "quando": "Na chegada e na saída",
-     "descricao": "Transfer regular entre o Aeroporto de Punta Cana e o resort, de cortesia na promoção de Black November.",
+     "descricao": "Transfer regular entre o Aeroporto de Punta Cana e o resort, de cortesia na promoção Fecha Ano de Ofertas.",
      "info": [
       "No aeroporto, procure a equipe uniformizada da Brasil Passeios Punta Cana na área dos operadores",
       "Permite 1 mala grande e 1 bolsa de mão por pessoa",
@@ -10194,7 +10655,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro no Windsor Copa com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Quatro noites em Copacabana com Cristo, Floresta da Tijuca, city tour e um chá da tarde no Forte de Copacabana de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "foto": "10322305",
@@ -11098,7 +11559,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Seis noites em Porto Seguro em março, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -15249,8 +15710,8 @@
    "destino": "Cabo Frio",
    "titulo": "Natal em Cabo Frio no Green Hotéis",
    "chamada": "Passa o Natal fora: quatro noites em Cabo Frio, de 23 a 27 de dezembro, a 5 minutos da Praia do Forte, com café da manhã e voo direto de Porto Alegre pro Rio.",
-   "black": true,
-   "selo": "Black November · 🎄 Natal fora de casa",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · 🎄 Natal fora de casa",
    "foto": "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/a172ce8bcb5ed8f600ad1f4fa8999c83.jpg",
    "img": "",
    "pessoas": 2,
@@ -15663,8 +16124,8 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro no Orquídeas Praia Hotel, com City Tour e Trancoso",
    "chamada": "Cinco noites a 500 m da Praia de Taperapuã, no hotel mais novo de Porto Seguro, com café da manhã, City Tour pelo Centro Histórico e passeio a Trancoso.",
-   "black": true,
-   "selo": "Black November · Café da manhã · Com passeios",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Café da manhã · Com passeios",
    "foto": "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/F551D8CFAE46D4591EFC9DEDDD31EFF0.jfif",
    "img": "",
    "pessoas": 2,
@@ -16147,8 +16608,8 @@
    "destino": "Arraial do Cabo",
    "titulo": "Arraial do Cabo na Capitão N’Areia Pousada",
    "chamada": "Quatro noites na Praia dos Anjos, de onde saem os barcos pras praias de água cristalina de Arraial, com café da manhã e voo direto de Porto Alegre pro Rio.",
-   "black": true,
-   "selo": "Black November · Voo direto · Café da manhã",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Voo direto · Café da manhã",
    "foto": "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/75b630d571558311bb6cbfb534a82c08.jpg",
    "img": "",
    "pessoas": 2,
@@ -16556,8 +17017,8 @@
    "destino": "Cabo Frio",
    "titulo": "Cabo Frio no Green Hotéis",
    "chamada": "Quatro noites no centro de Cabo Frio, a 5 minutos da Praia do Forte e da Ilha do Japonês, com café da manhã e voo direto de Porto Alegre pro Rio.",
-   "black": true,
-   "selo": "Black November · Voo direto · Café da manhã",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Voo direto · Café da manhã",
    "foto": "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/a172ce8bcb5ed8f600ad1f4fa8999c83.jpg",
    "img": "",
    "pessoas": 2,
@@ -16965,8 +17426,8 @@
    "destino": "Recife",
    "titulo": "Recife no El Aram Beach Boa Viagem",
    "chamada": "Seis noites a uma quadra da Praia de Boa Viagem, com café da manhã e voo direto da Azul de Porto Alegre pra Recife.",
-   "black": true,
-   "selo": "Black November · Voo direto · Café da manhã",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Voo direto · Café da manhã",
    "foto": "4716938",
    "img": "",
    "pessoas": 2,
@@ -17381,8 +17842,8 @@
    "destino": "Recife",
    "titulo": "Recife no El Aram Beach, com Porto de Galinhas e Maragogi",
    "chamada": "Seis noites a uma quadra da Praia de Boa Viagem, com café da manhã, voo direto da Azul e passeios às piscinas naturais de Porto de Galinhas e de Maragogi.",
-   "black": true,
-   "selo": "Black November · Voo direto · Com passeios",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Voo direto · Com passeios",
    "foto": "4716938",
    "img": "",
    "pessoas": 2,
@@ -17828,8 +18289,8 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro no Portobello Park Hotel, com Trancoso, Arraial e Centro Histórico",
    "chamada": "Sete noites a 390 m da Praia de Taperapuã, com café da manhã e jantar no hotel e passeios ao Centro Histórico de Porto Seguro, a Trancoso e a Arraial d’Ajuda.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "34722367",
    "img": "",
    "pessoas": 2,
@@ -18322,8 +18783,8 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas no Marulhos Resort, com Carneiros e Maragogi",
    "chamada": "Sete noites pé na areia em Muro Alto, com café da manhã e jantar no resort e passeios à Praia dos Carneiros e a Maragogi, bem na semana das melhores marés.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "4716938",
    "img": "",
    "pessoas": 2,
@@ -18788,8 +19249,8 @@
    "destino": "Natal",
    "titulo": "Natal com City Tour + Pipa, Genipabu e Cunhaú",
    "chamada": "Sete noites em Ponta Negra, pertinho do Morro do Careca, com café da manhã e jantar no hotel e passeios a Pipa, Genipabu e Cunhaú.",
-   "black": true,
-   "selo": "Black November · Fique 7, pague 6",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Fique 7, pague 6",
    "img": "",
    "pessoas": 2,
    "dias": 8,
@@ -19274,7 +19735,7 @@
    "destino": "Recife",
    "titulo": "Recife em Boa Viagem + Maragogi GRÁTIS",
    "chamada": "Seis noites em Boa Viagem, de frente pro mar de Recife, com Maragogi de presente e mais um passeio à tua escolha.",
-   "black": true,
+   "black": false,
    "selo": "Maragogi GRÁTIS",
    "foto": "4716938",
    "img": "",
@@ -19738,8 +20199,8 @@
    "destino": "Espírito Santo",
    "titulo": "Espírito Santo com a Festa da Penha: Guarapari + Vitória, em grupo com guia",
    "chamada": "Uma semana no Espírito Santo, com 2 noites em Guarapari e 5 em Vitória, a Festa de Nossa Senhora da Penha, o Santuário de Anchieta, as Serras Capixabas e uma moqueca capixaba de verdade. Tudo em grupo, com guia acompanhando do começo ao fim.",
-   "black": true,
-   "selo": "Black November · Grupo com guia",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Grupo com guia",
    "img": "",
    "pessoas": 2,
    "dias": 8,
@@ -20273,8 +20734,8 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas no Marulhos Resort, pé na areia em Muro Alto, com meia pensão",
    "chamada": "Sete noites pé na areia na Praia de Muro Alto, em Porto de Galinhas, com cinco piscinas, café da manhã e jantar no resort, bem na semana das melhores marés para as piscinas naturais.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "4716938",
    "img": "",
    "pessoas": 2,
@@ -20708,8 +21169,8 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro no Portobello Praia Hotel, com meia pensão",
    "chamada": "Sete noites de frente para o mar na Praia de Taperapuã, a praia das barracas mais animadas de Porto Seguro, com café da manhã e jantar no hotel.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "34722367",
    "img": "",
    "pessoas": 2,
@@ -21164,8 +21625,8 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas no Enotel Resort All Inclusive",
    "chamada": "Sete noites all inclusive 24h no maior resort de Pernambuco, à beira-mar em Porto de Galinhas, com 15 piscinas, rio lento e shows, bem na semana das melhores marés para as piscinas naturais.",
-   "black": true,
-   "selo": "Black November · All inclusive",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive",
    "foto": "https://media.omnibees.com/Images/3090/Property/1076624.jpg",
    "img": "",
    "pessoas": 3,
@@ -21609,8 +22070,8 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas no Marulhos Resort, pé na areia em Muro Alto, com meia pensão",
    "chamada": "Sete noites pé na areia na Praia de Muro Alto, em Porto de Galinhas, com cinco piscinas, café da manhã e jantar no resort, bem na semana das melhores marés para as piscinas naturais.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "4716938",
    "img": "",
    "pessoas": 3,
@@ -22044,7 +22505,7 @@
    "destino": "Comandatuba",
    "titulo": "Transamérica Resort Comandatuba All Inclusive, na Bahia",
    "chamada": "Sete noites all inclusive numa ilha particular no sul da Bahia, com quilômetros de praia, natureza preservada e estrutura completa de resort. E duas crianças até 11 anos são cortesia.",
-   "black": true,
+   "black": false,
    "selo": "2 crianças até 11 anos cortesia",
    "foto": "https://images.trvl-media.com/lodging/1000000/440000/438500/438434/698667e7.jpg",
    "img": "",
@@ -23000,9 +23461,9 @@
    "slug": "nordeste-ferias-janeiro-3-adultos-opcoes-punta-cana-grand-sirenis",
    "destino": "Punta Cana",
    "titulo": "🌎 Internacional: Punta Cana no Grand Sirenis All Inclusive, com parque aquático",
-   "chamada": "Opção internacional: sete noites all inclusive no Caribe, na República Dominicana, com mar azul-turquesa, parque aquático e transfer grátis de Black November.",
-   "black": true,
-   "selo": "Black November · INTERNACIONAL · All inclusive",
+   "chamada": "Opção internacional: sete noites all inclusive no Caribe, na República Dominicana, com mar azul-turquesa, parque aquático e transfer grátis de Fecha Ano de Ofertas.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · INTERNACIONAL · All inclusive",
    "foto": "https://i.travelapi.com/lodging/2000000/1700000/1691900/1691881/b5afe8a6_z.jpg",
    "img": "",
    "pessoas": 3,
@@ -23024,7 +23485,7 @@
     ],
     [
      "🚐",
-     "Transfer aeroporto / resort / aeroporto GRÁTIS (promo Black November)"
+     "Transfer aeroporto / resort / aeroporto GRÁTIS (promo Fecha Ano de Ofertas)"
     ],
     [
      "🛡️",
@@ -23211,7 +23672,7 @@
      "icone": "🚐",
      "nome": "Transfer aeroporto / resort / aeroporto · GRÁTIS",
      "quando": "Na chegada e na saída",
-     "descricao": "Transfer regular entre o Aeroporto de Punta Cana e o resort, de cortesia na promoção de Black November.",
+     "descricao": "Transfer regular entre o Aeroporto de Punta Cana e o resort, de cortesia na promoção Fecha Ano de Ofertas.",
      "info": [
       "No aeroporto, procure a equipe uniformizada da Brasil Passeios Punta Cana na área dos operadores",
       "Permite 1 mala grande e 1 bolsa de mão por pessoa",
@@ -23488,8 +23949,8 @@
    "destino": "Aracaju",
    "titulo": "Aracaju no Makai All Inclusive Resort, pé na areia",
    "chamada": "Sete noites all inclusive pé na areia em Aracaju, com comida e bebida à vontade, mais de 10 atrações de lazer e jantares temáticos à noite.",
-   "black": true,
-   "selo": "Black November · All inclusive",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive",
    "foto": "https://media.omnibees.com/Images/6758/Property/1684917.jpg",
    "img": "",
    "pessoas": 3,
@@ -23947,8 +24408,8 @@
    "destino": "Ilhéus",
    "titulo": "Ilhéus no Cana Brava All Inclusive Resort",
    "chamada": "Sete noites all inclusive no litoral sul da Bahia, com acesso direto à praia, piscina de borda infinita, tirolesa e arvorismo, 3 restaurantes e 7 bares.",
-   "black": true,
-   "selo": "Black November · All inclusive",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive",
    "foto": "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/a263d454.jpg",
    "img": "",
    "pessoas": 3,
@@ -24399,8 +24860,8 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro no Portobello Praia Hotel, com meia pensão",
    "chamada": "Sete noites de frente para o mar na Praia de Taperapuã, a praia das barracas mais animadas de Porto Seguro, com café da manhã e jantar no hotel.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "34722367",
    "img": "",
    "pessoas": 3,
@@ -24855,8 +25316,8 @@
    "destino": "Maceió",
    "titulo": "Maceió no Maceió Mar Hotel, na Ponta Verde, com meia pensão",
    "chamada": "Sete noites à beira-mar na Ponta Verde, o cartão-postal de Maceió, com café da manhã e jantar no hotel e o maior apartamento do hotel para os 3.",
-   "black": true,
-   "selo": "Black November · Meia pensão",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Meia pensão",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
    "pessoas": 3,
@@ -25347,7 +25808,7 @@
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi, São Miguel dos Milagres, Praia do Gunga e Praia do Francês",
    "chamada": "Sete noites em Pajuçara, a 50 m da praia e do ponto das jangadas, com quatro passeios: city tour com Praia do Francês, Maragogi, São Miguel dos Milagres e Praia do Gunga.",
-   "black": true,
+   "black": false,
    "selo": "4 passeios inclusos",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -25843,7 +26304,7 @@
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi, São Miguel dos Milagres, Praia do Gunga e Praia do Francês",
    "chamada": "Sete noites em Pajuçara, a 50 m da praia e do ponto das jangadas, com quatro passeios: city tour com Praia do Francês, Maragogi, São Miguel dos Milagres e Praia do Gunga.",
-   "black": true,
+   "black": false,
    "selo": "4 passeios inclusos",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -26337,10 +26798,10 @@
   {
    "slug": "porto-de-galinhas-enotel-all-inclusive-35-off-25-fev-a-3-mar",
    "destino": "Porto de Galinhas",
-   "titulo": "Black November: Porto de Galinhas no Enotel Resort All Inclusive com 35% OFF",
+   "titulo": "Fecha Ano de Ofertas: Porto de Galinhas no Enotel Resort All Inclusive com 35% OFF",
    "chamada": "Seis noites all inclusive 24h no maior resort de Pernambuco, à beira-mar em Porto de Galinhas, com 15 piscinas, rio lento e parque aquático, e crianças até 12 anos grátis no resort.",
-   "black": true,
-   "selo": "Black November: 35% OFF no resort",
+   "black": false,
+   "selo": "Fecha Ano de Ofertas: 35% OFF no resort",
    "foto": "https://media.omnibees.com/Images/3090/Property/1076624.jpg",
    "img": "",
    "pessoas": 2,
@@ -26746,10 +27207,10 @@
   {
    "slug": "porto-de-galinhas-enotel-all-inclusive-35-off-25-fev-a-3-mar-2-adultos-1-crianca",
    "destino": "Porto de Galinhas",
-   "titulo": "Black November: Porto de Galinhas no Enotel Resort All Inclusive com 35% OFF",
+   "titulo": "Fecha Ano de Ofertas: Porto de Galinhas no Enotel Resort All Inclusive com 35% OFF",
    "chamada": "Seis noites all inclusive 24h no maior resort de Pernambuco, à beira-mar em Porto de Galinhas, com 15 piscinas, rio lento e parque aquático, e crianças até 12 anos grátis no resort.",
-   "black": true,
-   "selo": "Black November: 35% OFF no resort",
+   "black": false,
+   "selo": "Fecha Ano de Ofertas: 35% OFF no resort",
    "foto": "https://media.omnibees.com/Images/3090/Property/1076624.jpg",
    "img": "",
    "pessoas": 3,
@@ -27159,10 +27620,10 @@
   {
    "slug": "porto-de-galinhas-enotel-all-inclusive-35-off-25-fev-a-3-mar-2-adultos-2-criancas",
    "destino": "Porto de Galinhas",
-   "titulo": "Black November: Porto de Galinhas no Enotel Resort All Inclusive com 35% OFF",
+   "titulo": "Fecha Ano de Ofertas: Porto de Galinhas no Enotel Resort All Inclusive com 35% OFF",
    "chamada": "Seis noites all inclusive 24h no maior resort de Pernambuco, à beira-mar em Porto de Galinhas, com 15 piscinas, rio lento e parque aquático, e crianças até 12 anos grátis no resort.",
-   "black": true,
-   "selo": "Black November: 35% OFF no resort",
+   "black": false,
+   "selo": "Fecha Ano de Ofertas: 35% OFF no resort",
    "foto": "https://media.omnibees.com/Images/3090/Property/1076624.jpg",
    "img": "",
    "pessoas": 4,
@@ -27946,7 +28407,7 @@
    "destino": "Natal",
    "titulo": "Natal com City Tour + Pipa, Genipabu e Cunhaú",
    "chamada": "Sete noites em Ponta Negra, pertinho do Morro do Careca, com café da manhã e jantar no hotel e passeios a Pipa, Genipabu e Cunhaú.",
-   "black": true,
+   "black": false,
    "selo": "Fique 7, pague 6",
    "img": "",
    "pessoas": 2,
@@ -28432,7 +28893,7 @@
    "destino": "Ilhéus",
    "titulo": "Ilhéus com City Tour + Fazenda de Cacau + Itacaré",
    "chamada": "Sete noites na Praia dos Milionários, em Ilhéus: a terra de Jorge Amado, do chocolate e das praias mais lindas do sul da Bahia.",
-   "black": true,
+   "black": false,
    "selo": "Super promo Black",
    "img": "",
    "pessoas": 2,
@@ -28901,7 +29362,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Sete noites em Porto Seguro em março, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -29381,7 +29842,7 @@
    "destino": "Salvador",
    "titulo": "Salvador com City Tour Histórico e Ilha dos Frades com Itaparica",
    "chamada": "Sete noites em Amaralina, de frente pro mar de Salvador, com voo direto de Porto Alegre, city tour pelo Pelourinho e passeio de escuna pela Ilha dos Frades e Itaparica.",
-   "black": true,
+   "black": false,
    "selo": "Voo direto",
    "foto": "https://images.unsplash.com/photo-1631417141582-d2d8f7e19856?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -29808,7 +30269,7 @@
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi, São Miguel dos Milagres, Praia do Gunga e Praia do Francês",
    "chamada": "Sete noites em Pajuçara, a 50 m da praia e do ponto das jangadas, com quatro passeios: city tour com Praia do Francês, Maragogi, São Miguel dos Milagres e Praia do Gunga.",
-   "black": true,
+   "black": false,
    "selo": "4 passeios inclusos",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -30304,7 +30765,7 @@
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi, São Miguel dos Milagres e Praia do Francês",
    "chamada": "Sete noites em Pajuçara, a 50 m da praia e do ponto das jangadas, com city tour pela Praia do Francês e passeios a Maragogi e São Miguel dos Milagres.",
-   "black": true,
+   "black": false,
    "selo": "3 passeios inclusos",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -30784,7 +31245,7 @@
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi, São Miguel dos Milagres e Praia do Francês",
    "chamada": "Sete noites em Ponta Verde, a uma quadra do mar, com city tour pela Praia do Francês e passeios a Maragogi e São Miguel dos Milagres.",
-   "black": true,
+   "black": false,
    "selo": "3 passeios inclusos",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -31265,7 +31726,7 @@
    "destino": "Recife",
    "titulo": "Recife em Boa Viagem com 2 passeios + Maragogi GRÁTIS",
    "chamada": "Seis noites em Boa Viagem, pertinho do mar de Recife, com Maragogi de presente e mais dois passeios à tua escolha.",
-   "black": true,
+   "black": false,
    "selo": "Maragogi GRÁTIS",
    "foto": "4716938",
    "img": "",
@@ -31732,7 +32193,7 @@
    "destino": "Jericoacoara",
    "titulo": "Jericoacoara nas férias de agosto com voo, pousada e transfer",
    "chamada": "Sete noites na vila de Jeri, a 400 m da praia, com café da manhã, voo saindo de Porto Alegre e transfer 4x4 do aeroporto até a pousada. Agosto é temporada de vento e de lagoas cheias.",
-   "black": true,
+   "black": false,
    "selo": "Férias de Agosto",
    "foto": "https://images.unsplash.com/photo-1636651746051-d8dfe189d618?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -32170,7 +32631,7 @@
    "destino": "Maceió",
    "titulo": "Maceió em família no Pratagy Beach Resort All Inclusive com Acqua Park e Transfer GRÁTIS",
    "chamada": "Sete noites all inclusive pé na areia na praia de Pratagy pra família de 4, com as 2 crianças até 12 anos grátis no resort, parque aquático liberado e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "2 crianças até 12 anos GRÁTIS no resort",
    "foto": "https://media.omnibees.com/Images/3958/Property/1136852.jpg",
    "img": "",
@@ -32633,7 +33094,7 @@
    "destino": "Maceió",
    "titulo": "Maceió com passeios privados: Maragogi, São Miguel dos Milagres e Praia do Francês",
    "chamada": "Seis noites em Pajuçara, a poucos passos da praia, com três passeios privados pelas praias mais lindas de Alagoas.",
-   "black": true,
+   "black": false,
    "selo": "Passeios privados",
    "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
    "img": "",
@@ -33248,7 +33709,7 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro em família no Resort Arcobaleno All Inclusive",
    "chamada": "Sete noites all inclusive pé na areia na Praia de Taperapuã pra família de 4, com as 2 crianças grátis no resort.",
-   "black": true,
+   "black": false,
    "selo": "2 crianças GRÁTIS no resort",
    "foto": "34722367",
    "img": "",
@@ -33694,7 +34155,7 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro em família no Resort Arcobaleno All Inclusive com Transfer GRÁTIS",
    "chamada": "Sete noites all inclusive pé na areia na Praia de Taperapuã pra família de 4, com as 2 crianças grátis no resort e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "2 crianças GRÁTIS no resort",
    "foto": "34722367",
    "img": "",
@@ -34156,7 +34617,7 @@
    "destino": "Praia do Forte",
    "titulo": "Carnaval na Praia do Forte all inclusive no Iberostar Waves Bahia com Transfer GRÁTIS",
    "chamada": "Sete noites de resort all inclusive pé na areia na Praia do Forte no Carnaval, com voo direto da GOL saindo de Porto Alegre e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34284196",
    "img": "",
@@ -34558,7 +35019,7 @@
    "destino": "Maceió",
    "titulo": "Maceió em família no Pratagy Beach Resort All Inclusive com Acqua Park GRÁTIS",
    "chamada": "Sete noites all inclusive pé na areia na praia de Pratagy pra família de 4, com parque aquático liberado e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "Acqua Park GRÁTIS",
    "foto": "https://media.omnibees.com/Images/3958/Property/1136852.jpg",
    "img": "",
@@ -35017,7 +35478,7 @@
    "destino": "Maceió",
    "titulo": "Maceió em família no Pratagy Beach Resort All Inclusive com Acqua Park GRÁTIS",
    "chamada": "Sete noites all inclusive pé na areia na praia de Pratagy pra família de 4, com parque aquático liberado e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "Acqua Park GRÁTIS",
    "foto": "https://media.omnibees.com/Images/3958/Property/1136852.jpg",
    "img": "",
@@ -35477,7 +35938,7 @@
    "destino": "Maceió",
    "titulo": "Maceió em família no Pratagy Beach Resort All Inclusive com Acqua Park GRÁTIS",
    "chamada": "Sete noites all inclusive pé na areia na praia de Pratagy pra família de 4, com as 2 crianças menores de 12 anos grátis no resort, parque aquático liberado e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "2 crianças até 12 anos GRÁTIS no resort",
    "foto": "https://media.omnibees.com/Images/3958/Property/1136852.jpg",
    "img": "",
@@ -35941,7 +36402,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Sete noites em Porto Seguro pra família, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda. Mesmo voo, hotel e passeios do grupo.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -36441,7 +36902,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Sete noites em Porto Seguro pra 4 adultos no mesmo quarto, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda. Mesmo voo, hotel e passeios do grupo.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -36941,7 +37402,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Sete noites em Porto Seguro pro grupo todo, em 2 quartos, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -37435,7 +37896,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro em Copacabana com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Quatro noites em Copacabana pra família toda, num quarto família do Windsor Plaza, com Cristo, Floresta da Tijuca, city tour e chá no Forte de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "foto": "10322305",
    "pessoas": 5,
@@ -37894,7 +38355,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Sete noites em Porto Seguro em abril, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
-   "black": true,
+   "black": false,
    "selo": "Super preço · Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -38374,7 +38835,7 @@
    "destino": "Praia do Forte",
    "titulo": "Praia do Forte all inclusive no Iberostar Waves Bahia com Transfer GRÁTIS",
    "chamada": "Sete noites de resort all inclusive pé na areia na Praia do Forte em abril, com voo direto da GOL saindo de Porto Alegre e transfer de presente.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34284196",
    "img": "",
@@ -38776,7 +39237,7 @@
    "destino": "Recife",
    "titulo": "Recife em Boa Viagem + Maragogi GRÁTIS",
    "chamada": "Sete noites em Boa Viagem, de frente pro mar de Recife, com Maragogi de presente e mais um passeio à tua escolha.",
-   "black": true,
+   "black": false,
    "selo": "Maragogi GRÁTIS",
    "foto": "4716938",
    "img": "",
@@ -39256,7 +39717,7 @@
    "destino": "Punta Cana",
    "titulo": "Punta Cana com Resort All Inclusive nas férias de julho",
    "chamada": "Caribe nas férias de julho: mar azul-turquesa, resort com parque aquático e comida e bebida à vontade o dia inteiro.",
-   "black": true,
+   "black": false,
    "selo": "Férias de julho",
    "img": "img/punta-cana-all-inclusive-black-friday.jpg",
    "pessoas": 2,
@@ -39719,7 +40180,7 @@
    "destino": "Porto Seguro",
    "titulo": "Bahia 3 em 1: Porto Seguro + Trancoso + Arraial d'Ajuda com Transfer GRÁTIS",
    "chamada": "Sete noites em Porto Seguro pra 2 adultos e 1 criança, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
-   "black": true,
+   "black": false,
    "selo": "Transfer GRÁTIS",
    "foto": "34722367",
    "img": "",
@@ -40202,7 +40663,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro em Copacabana com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Quatro noites em Copacabana com Cristo, Floresta da Tijuca, city tour e um chá da tarde no Forte de Copacabana de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "foto": "10322305",
@@ -40697,7 +41158,7 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas por 1 semana + Maragogi GRÁTIS",
    "chamada": "Sete noites em Porto de Galinhas pra 2 adultos e 1 criança, em apartamento família com 30% OFF na hospedagem, Maragogi de presente e mais um passeio à tua escolha.",
-   "black": true,
+   "black": false,
    "selo": "30% OFF na hospedagem",
    "foto": "4716938",
    "img": "",
@@ -41169,7 +41630,7 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas por 1 semana + Maragogi GRÁTIS",
    "chamada": "Sete noites em Porto de Galinhas com hospedagem 30% OFF, Maragogi de presente e mais um passeio à tua escolha, com maré boa pras piscinas em todos os dias.",
-   "black": true,
+   "black": false,
    "selo": "30% OFF na hospedagem",
    "foto": "4716938",
    "img": "",
@@ -41640,7 +42101,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro em Copacabana com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Quatro noites em Copacabana com Cristo, Floresta da Tijuca, city tour e um chá da tarde no Forte de Copacabana de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "foto": "10322305",
@@ -42095,7 +42556,7 @@
    "destino": "Natal",
    "titulo": "Costeira Palace All Inclusive em Natal · só hospedagem (julho, 2 adultos + 1 criança)",
    "chamada": "Seis noites all inclusive 24 horas na Via Costeira, com Kids Club e criança até 12 anos cortesia.",
-   "black": true,
+   "black": false,
    "selo": "Super oferta All Inclusive · 30% OFF",
    "foto": "31021957",
    "img": "",
@@ -42423,7 +42884,7 @@
    "destino": "Natal",
    "titulo": "Costeira Palace All Inclusive em Natal · só hospedagem (julho)",
    "chamada": "Seis noites all inclusive 24 horas na Via Costeira, com Kids Club e criança até 12 anos cortesia.",
-   "black": true,
+   "black": false,
    "selo": "Super oferta All Inclusive · 30% OFF",
    "foto": "31021957",
    "img": "",
@@ -42751,7 +43212,7 @@
    "destino": "Natal",
    "titulo": "Natal all inclusive no Costeira Palace · férias de julho (3 adultos + 1 criança)",
    "chamada": "Seis noites all inclusive 24 horas na Via Costeira, com Kids Club e voos LATAM saindo de Porto Alegre.",
-   "black": true,
+   "black": false,
    "selo": "Super oferta All Inclusive · 30% OFF",
    "foto": "31021957",
    "img": "",
@@ -43194,7 +43655,7 @@
    "destino": "Natal",
    "titulo": "Natal all inclusive no Costeira Palace · férias de julho",
    "chamada": "Seis noites all inclusive 24 horas na Via Costeira, com Kids Club e voos LATAM saindo de Porto Alegre.",
-   "black": true,
+   "black": false,
    "selo": "Super oferta All Inclusive · 30% OFF",
    "foto": "31021957",
    "img": "",
@@ -43637,7 +44098,7 @@
    "destino": "Natal",
    "titulo": "Natal no Sirius Beach Hotel + 4 passeios",
    "chamada": "Sete noites na Praia do Meio, perto do Forte dos Reis Magos, com Pipa, Genipabu, Cunhaú e city tour já incluídos.",
-   "black": true,
+   "black": false,
    "selo": "Super oferta · 15% OFF",
    "foto": "40226142",
    "img": "",
@@ -44138,7 +44599,7 @@
    "destino": "Natal",
    "titulo": "Natal all inclusive no Costeira Palace + 4 passeios",
    "chamada": "Sete noites all inclusive 24 horas na Via Costeira, com Pipa, Genipabu, Cunhaú e city tour já incluídos.",
-   "black": true,
+   "black": false,
    "selo": "Super oferta All Inclusive · 30% OFF",
    "foto": "31021957",
    "img": "",
@@ -44645,7 +45106,7 @@
    "destino": "Ilhéus",
    "titulo": "Cana Brava All Inclusive Resort em Ilhéus",
    "chamada": "Sete noites all inclusive pé na areia no sul da Bahia, com estrutura pra família inteira e criança até 12 anos grátis no resort.",
-   "black": true,
+   "black": false,
    "selo": "Criança até 12 anos grátis no resort",
    "foto": "https://canabravaresort.com.br/wp-content/uploads/2026/05/cana-brava-resort.webp",
    "img": "",
@@ -45087,7 +45548,7 @@
    "destino": "Praia do Forte",
    "titulo": "Praia do Forte all inclusive no Iberostar Waves Bahia",
    "chamada": "Sete noites de resort all inclusive pé na areia na Praia do Forte, com voo direto da GOL saindo de Porto Alegre.",
-   "black": true,
+   "black": false,
    "selo": "",
    "foto": "34284196",
    "img": "",
@@ -45488,7 +45949,7 @@
    "destino": "Curitiba",
    "titulo": "Páscoa em Curitiba + Ilha do Mel e trem a Morretes",
    "chamada": "Feriado de Páscoa com city tour em Curitiba, um dia na Ilha do Mel e o passeio de trem pela Serra do Mar até Morretes, com guia saindo daqui.",
-   "black": true,
+   "black": false,
    "selo": "",
    "foto": "36926687",
    "img": "",
@@ -45968,7 +46429,7 @@
    "destino": "Aracaju",
    "titulo": "Aracaju + Cânion do Xingó e Mangue Seco",
    "chamada": "Catamarã no Cânion do Xingó, dunas de Mangue Seco e a orla de Aracaju numa viagem só.",
-   "black": true,
+   "black": false,
    "selo": "",
    "foto": "37993631",
    "img": "",
@@ -46454,7 +46915,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Cristo, Floresta da Tijuca e um chá da tarde no Forte de Copacabana de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "foto": "10322305",
@@ -46896,7 +47357,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Cristo, Floresta da Tijuca e um chá da tarde no Forte de Copacabana de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "foto": "10322305",
@@ -47338,7 +47799,7 @@
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas + Maragogi, Carneiros e Cabo",
    "chamada": "Piscinas naturais com maré boa em todos os dias, Maragogi e Carneiros numa viagem só.",
-   "black": true,
+   "black": false,
    "selo": "",
    "foto": "4716938",
    "img": "",
@@ -47817,7 +48278,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro em Copacabana com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Hotel a duas quadras da praia de Copacabana, Cristo Redentor e um chá no Forte de presente.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "foto": "28625892",
@@ -48242,7 +48703,7 @@
    "destino": "Porto Seguro",
    "titulo": "Porto Seguro + Trancoso + Arraial d'Ajuda",
    "chamada": "Três joias da Bahia numa viagem só: praia, história e clima baiano o dia inteiro.",
-   "black": true,
+   "black": false,
    "selo": "",
    "foto": "34722367",
    "pessoas": 2,
@@ -48709,7 +49170,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro com Cristo Redentor + Chá no Forte GRÁTIS",
    "chamada": "Copacabana, Cristo e um chá da tarde no Forte de presente: o Rio do jeito certo.",
-   "black": true,
+   "black": false,
    "selo": "Últimas oportunidades pro verão",
    "img": "img/rio-de-janeiro-black-friday.jpg",
    "pessoas": 2,
@@ -49145,7 +49606,7 @@
    "destino": "Ilhéus",
    "titulo": "Ilhéus com City Tour + Fazenda de Cacau + Itacaré",
    "chamada": "A terra de Jorge Amado, do chocolate e das praias mais lindas do sul da Bahia.",
-   "black": true,
+   "black": false,
    "selo": "",
    "img": "",
    "pessoas": 2,
@@ -49372,7 +49833,7 @@
    "destino": "Punta Cana",
    "titulo": "Punta Cana com Resort All Inclusive",
    "chamada": "Caribe, mar azul-turquesa e comida e bebida à vontade o dia inteiro.",
-   "black": true,
+   "black": false,
    "selo": "Ainda pra janeiro de 2027",
    "img": "img/punta-cana-all-inclusive-black-friday.jpg",
    "pessoas": 2,
