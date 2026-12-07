@@ -51853,6 +51853,391 @@
    "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0OTY0MTN8MJsCfKTr9LfJWuzwgZpw9J8"
   },
   {
+   "slug": "maceio-verano-pajucara-maragogi-milagres-16-a-23-jul",
+   "destino": "Maceió",
+   "titulo": "Maceió com Maragogi e São Miguel dos Milagres",
+   "chamada": "Sete noites em Pajuçara, pertinho das piscinas naturais, com transfer, city tour com Praia do Francês e passeios a Maragogi e São Miguel dos Milagres.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-07-16",
+   "volta": "2027-07-23",
+   "idaTxt": "sex, 16 de jul",
+   "voltaTxt": "sex, 23 de jul",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Verano Pajuçara by Tropicalis, quarto Econômico casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia do Francês"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ]
+   ],
+   "pix": "7.623,12",
+   "parcelas": 10,
+   "parcela": "817,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-07",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MDc2ODR8MKFB3fDsAHnrVWUS8lj-gko",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 16 de jul",
+     "cia": "Gol",
+     "resumo": "1 conexão em Brasília · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/07",
+        "hora": "05:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/07",
+        "hora": "07:35",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1797",
+       "duracao": "2h30"
+      },
+      {
+       "saida": {
+        "data": "16/07",
+        "hora": "08:50",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "16/07",
+        "hora": "11:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1704",
+       "duracao": "2h20"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Brasília"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 23 de jul",
+     "cia": "Gol",
+     "resumo": "1 conexão em Brasília · 6h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/07",
+        "hora": "16:45",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "23/07",
+        "hora": "19:15",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1707",
+       "duracao": "2h30"
+      },
+      {
+       "saida": {
+        "data": "23/07",
+        "hora": "20:40",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "23/07",
+        "hora": "23:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1796",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h25 em Brasília"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Verano Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "16/07",
+    "checkout": "23/07",
+    "destaque": "🏖️ Em Pajuçara, perto das piscinas naturais · piscina na cobertura",
+    "endereco": "Rua Jangadeiros Alagoanos, 1071 · Pajuçara, Maceió (AL)",
+    "descricao": "Hotel em Pajuçara, a poucos passos da praia e das famosas piscinas naturais, com piscina e terraço na cobertura com vista para a cidade e café da manhã com sabores regionais.",
+    "fotos": [
+     "https://media.omnibees.com/Images/10894/Property/1520842.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337284.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337287.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337286.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337306.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1329520.jpg"
+    ],
+    "quarto": {
+     "nome": "Econômico (cama de casal)",
+     "descricao": "Quarto com cama de casal, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337315.jpg",
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337335.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia do Francês",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pela orla de Maceió e tarde na Praia do Francês, no litoral sul.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto 17/07 · maré boa 19 ou 20/07",
+     "descricao": "O \"Caribe brasileiro\": as famosas piscinas naturais de águas cristalinas e as praias de Maragogi.",
+     "info": [
+      "O passeio de lancha às piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 18/07 · maré boa 19 ou 20/07",
+     "descricao": "Passeio pelo litoral norte de Alagoas, na Rota Ecológica dos Milagres: praias calmas, coqueirais e piscinas naturais.",
+     "info": [
+      "O banho nas piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 19/07 (0,32 m às 10h14) e 20/07 (0,31 m às 10h45)",
+     "descricao": "Julho tem maré baixa mais alta que o verão, mas a semana é boa pras piscinas naturais. Nas datas previstas no orçamento a maré baixa fica em 0,41 m (17/07, 9h10) e 0,35 m (18/07, 9h43). Se der, vale combinar com o receptivo Maragogi e Milagres em 19 e 20/07, com as marés mais baixas da semana.",
+     "info": [
+      "Fonte: tábua de marés de Maceió (Météo Consult)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.164,55",
+     "por": "7.623,12",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 816,46 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.164,55",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 2,
+        "valor": "4.082,28",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 3,
+        "valor": "2.721,52",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 4,
+        "valor": "2.041,14",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 5,
+        "valor": "1.632,91",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 6,
+        "valor": "1.360,76",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 7,
+        "valor": "1.166,36",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 8,
+        "valor": "1.020,57",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 9,
+        "valor": "907,17",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 10,
+        "valor": "816,46",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 1.360,76 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.164,55",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 2,
+        "valor": "4.082,28",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 3,
+        "valor": "2.721,52",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 4,
+        "valor": "2.041,14",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 5,
+        "valor": "1.632,91",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       },
+       {
+        "n": 6,
+        "valor": "1.360,76",
+        "obs": "sem acréscimo",
+        "total": "8.164,55"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 219,
+   "inicial": true
+  },
+  {
    "slug": "maceio-verano-pajucara-maragogi-milagres-27-fev-a-6-mar",
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi e São Miguel dos Milagres",
