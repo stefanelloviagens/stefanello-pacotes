@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,sans-serif;background:#141414;color:#fff;position:relative}
+.head{position:absolute;top:44px;left:56px;right:56px}
+.brand{display:flex;gap:12px;align-items:center;font:800 26px Archivo;color:#fff}
+.brand svg{width:34px;height:34px;fill:#FFD400}
+h2{font:900 70px/1 Archivo;margin-top:18px;text-transform:uppercase}h2 span{color:#FFD400}
+.lead{font:600 26px Inter;opacity:.85;margin-top:10px}
+#map{position:absolute;left:56px;top:250px;width:520px;height:1040px;border-radius:28px;overflow:hidden;border:4px solid #FFD400}
+.leaflet-control-container{display:none}
+.pin{background:none;border:0}
+.pn{width:46px;height:46px;border-radius:50%;background:#FFD400;color:#141414;font:900 22px Archivo;display:grid;place-items:center;border:4px solid #141414;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.pn.d{background:#fff}
+.lb{position:absolute;left:52px;top:4px;white-space:nowrap;background:#141414;color:#fff;font:800 19px Inter;padding:7px 12px;border-radius:10px}
+.lb.e{left:auto;right:52px}
+.lb small{color:#FFD400;font-weight:800}
+.dias{position:absolute;left:606px;right:56px;top:250px;display:grid;gap:10px}
+.d{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:center;background:#202020;border-radius:16px;padding:10px 14px;min-height:84px}
+.d .n{background:#FFD400;color:#141414;border-radius:12px;text-align:center;font:900 13px Archivo;padding:6px 0}
+.d .n b{display:block;font-size:26px;line-height:1}
+.d h4{font:800 21px/1.15 Inter}.d p{font:600 16px/1.25 Inter;opacity:.75;margin-top:3px}
+.leg{position:absolute;left:606px;right:56px;bottom:54px;font:700 17px Inter;opacity:.8;display:flex;gap:18px;align-items:center}
+.leg i{display:inline-block;width:18px;height:18px;border-radius:50%;background:#FFD400;border:3px solid #fff;margin-right:6px;vertical-align:-3px}
+.leg i.d{background:#fff;border-color:#FFD400}
+</style></head><body>
+<div class="head"><div class="brand"><svg viewBox="0 0 100 100"><path d="M50 0C50 27.6 72.4 50 100 50 72.4 50 50 72.4 50 100 50 72.4 27.6 50 0 50 27.6 50 50 27.6 50 0Z"/></svg>Stefanello Viagens · Rota dos Corais</div>
+<h2>O roteiro <span>dia a dia</span></h2><p class="lead">11 dias de Recife a Maceió, em grupo e com guia</p></div>
+<div id="map"></div>
+<div class="dias">
+<div class="d"><div class="n">DIA<b>1</b></div><div><h4>Chegada a Recife</h4><p>Orla de Boa Viagem com o guia</p></div></div>
+<div class="d"><div class="n">DIA<b>2</b></div><div><h4>Recife e Olinda</h4><p>City tour e ida a Porto de Galinhas</p></div></div>
+<div class="d"><div class="n">DIA<b>3</b></div><div><h4>Porto de Galinhas</h4><p>Piscinas naturais</p></div></div>
+<div class="d"><div class="n">DIA<b>4</b></div><div><h4>Praia dos Carneiros</h4><p>Coqueirais e mar cristalino</p></div></div>
+<div class="d"><div class="n">DIA<b>5</b></div><div><h4>Porto de Galinhas</h4><p>Dia livre na vila</p></div></div>
+<div class="d"><div class="n">DIA<b>6</b></div><div><h4>Maragogi → Milagres</h4><p>O "Caribe brasileiro" no caminho</p></div></div>
+<div class="d"><div class="n">DIA<b>7–8</b></div><div><h4>São Miguel dos Milagres</h4><p>Rota Ecológica e dia livre</p></div></div>
+<div class="d"><div class="n">DIA<b>9</b></div><div><h4>Chegada a Maceió</h4><p>Pôr do sol no Marco dos Corais</p></div></div>
+<div class="d"><div class="n">DIA<b>10</b></div><div><h4>City tour Maceió</h4><p>Centro histórico e orla</p></div></div>
+<div class="d"><div class="n">DIA<b>11</b></div><div><h4>Volta pra Porto Alegre</h4><p>Voo às 17h30</p></div></div>
+</div>
+<div class="leg"><span><i></i>onde o grupo dorme</span><span><i class="d"></i>passeio</span></div>
+<script>
+var P=[[1,'Recife',-8.1196,-34.9011,'1 noite',1],[2,'Olinda',-8.0089,-34.8553,'city tour',0],[3,'Porto de Galinhas',-8.5036,-35.0044,'4 noites',1],[4,'Carneiros',-8.7083,-35.0839,'passeio',0],[5,'Maragogi',-9.0122,-35.2225,'passeio',0],[6,'Milagres',-9.2640,-35.3710,'3 noites',1],[7,'Maceió',-9.6658,-35.7114,'2 noites',1]];
+var m=L.map('map',{zoomControl:false,attributionControl:false,zoomSnap:0.1,fadeAnimation:false,zoomAnimation:false});
+var t=L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}@2x.png',{maxZoom:18}).addTo(m);
+var ll=P.map(function(p){return[p[2],p[3]]});
+m.fitBounds(L.latLngBounds(ll),{paddingTopLeft:[40,70],paddingBottomRight:[40,60]});
+L.polyline(ll,{color:'#141414',weight:6,dashArray:'2 12',lineCap:'round',opacity:.9}).addTo(m);
+P.forEach(function(p){var left=(p[1]=='Olinda'||p[1]=='Recife');
+ L.marker([p[2],p[3]],{icon:L.divIcon({className:'pin',iconSize:[46,46],iconAnchor:[23,23],html:'<div style="position:relative"><div class="pn'+(p[5]?'':' d')+'">'+p[0]+'</div><div class="lb'+(left?' e':'')+'">'+p[1]+' <small>'+p[4]+'</small></div></div>'})}).addTo(m)});
+t.on('load',function(){window.MAP_OK=1});
+</script>
+</body></html>

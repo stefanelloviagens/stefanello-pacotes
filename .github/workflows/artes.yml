@@ -1,0 +1,24 @@
+name: Gerar artes (PNG)
+on:
+  push:
+    paths: ["artes/pedido.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  artes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
+      - run: npm i playwright@1.47.2 && npx playwright install --with-deps chromium
+      - run: node artes/render.js
+      - run: |
+          git config user.name "artes-bot"
+          git config user.email "artes-bot@users.noreply.github.com"
+          git add carrosseis/*.png
+          git commit -m "Artes geradas [skip ci]" || echo "nada novo"
+          git pull --rebase
+          git push
