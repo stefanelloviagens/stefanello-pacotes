@@ -48,10 +48,10 @@ var P=[[1,'Recife',-8.1196,-34.9011,'1 noite',1],[2,'Olinda',-8.0089,-34.8553,'c
 var m=L.map('map',{zoomControl:false,attributionControl:false,zoomSnap:0.1,fadeAnimation:false,zoomAnimation:false});
 var t=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:18}).addTo(m);
 var ll=P.map(function(p){return[p[2],p[3]]});
-m.fitBounds(L.latLngBounds(ll),{paddingTopLeft:[250,60],paddingBottomRight:[40,60]});
+m.fitBounds(L.latLngBounds(ll),{paddingTopLeft:[70,90],paddingBottomRight:[70,70]});
 L.polyline(ll,{color:'#141414',weight:6,dashArray:'2 12',lineCap:'round',opacity:.9}).addTo(m);
-P.forEach(function(p){var left=(p[1]!='Maceió');
- L.marker([p[2],p[3]],{icon:L.divIcon({className:'pin',iconSize:[46,46],iconAnchor:[23,23],html:'<div style="position:relative"><div class="pn'+(p[5]?'':' d')+'">'+p[0]+'</div><div class="lb'+(left?' e':'')+'">'+p[1]+' <small>'+p[4]+'</small></div></div>'})}).addTo(m)});
+P.forEach(function(p){var left=['Recife','Olinda','Porto de Galinhas','Carneiros'].indexOf(p[1])>=0;var up=p[1]=='Olinda'?' style="top:-30px"':(p[1]=='Recife'?' style="top:30px"':'');
+ L.marker([p[2],p[3]],{icon:L.divIcon({className:'pin',iconSize:[46,46],iconAnchor:[23,23],html:'<div style="position:relative"><div class="pn'+(p[5]?'':' pw')+'">'+p[0]+'</div><div class="lb'+(left?' e':'')+'">'+p[1]+' <small>'+p[4]+'</small></div></div>'})}).addTo(m)});
 t.on('load',function(){window.MAP_OK=1});
 </script>
 </body></html>
