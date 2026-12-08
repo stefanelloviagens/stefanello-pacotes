@@ -82,6 +82,25 @@ CSS = """
 .opc{display:block;margin:14px 0 4px;background:#fff8d6;border:2px solid #ffd400;border-radius:16px;padding:12px 14px}.opc span{display:block;font-weight:800;font-size:14px;margin-bottom:8px}.opc select{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis;font:inherit;font-weight:700;font-size:15px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#fff}
 [hidden]{display:none!important}
 
+
+/* rota (mapa interativo), itinerário e vários hotéis */
+.rota{display:grid;gap:14px}@media(min-width:900px){.rota{grid-template-columns:1.35fr .65fr;align-items:stretch}}
+#mapa-rota{height:min(70vh,520px);min-height:360px;border-radius:20px;border:1px solid var(--line);z-index:0;background:#dfe9ee}
+.paradas{list-style:none;display:grid;gap:8px;align-content:start}
+.paradas li{display:grid;grid-template-columns:38px 1fr;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer}
+.paradas li:hover,.paradas li.on{border-color:var(--ink)}
+.paradas b{display:block;font-size:15.5px}.paradas small{display:block;color:#555;font-size:13px}
+.pn,.pin-n{width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--ink);font:800 15px Archivo,sans-serif;display:grid;place-items:center;border:3px solid var(--ink)}
+.pin-n.d{background:#fff}
+.pin{background:none;border:0}
+.leaflet-popup-content{font:14px/1.4 Inter,system-ui,sans-serif}.leaflet-popup-content b{font-size:15px}
+.dia-txt{padding:14px 18px 18px;line-height:1.55}
+.dia .dia-img{display:block}
+.hoteis{display:grid;gap:16px}
+.hc{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.hc-h{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--ink);color:#fff}
+.hc-h .pn{flex:none}.hc-h h3{font-size:18px}.hc-h span{display:block;font-size:13.5px;opacity:.85}
+.hc-b{padding:14px 16px}.hc-b p{margin-top:8px}
 /* roteiro (tipo "roteiro") */
 .rt-hero{position:relative;border-radius:22px;overflow:hidden;margin:16px 0 22px;min-height:min(62vh,520px);display:flex;align-items:flex-end;background:#222 center/cover no-repeat}
 .rt-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78))}
@@ -691,8 +710,11 @@ def marquee():
 
 def nav_det(p):
     itens = []
+    if p.get("rota"): itens.append('<a href="#mapa">🗺️ Mapa</a>')
+    if p.get("itinerario"): itens.append('<a href="#roteiro">🗓️ Dia a dia</a>')
     if p.get("voos"): itens.append('<a href="#voos">✈️ Voos</a>')
     if p.get("hotel"): itens.append('<a href="#hotel">🏨 Hotel e quarto</a>')
+    if p.get("hoteis"): itens.append('<a href="#hotel">🏨 Hotéis</a>')
     if p.get("servicos"): itens.append('<a href="#servicos">🚐 Transfer e passeios</a>')
     if p.get("pagamento"): itens.append('<a href="#pagamento">💳 Pagamento</a>')
     if not itens: return ""
@@ -766,13 +788,60 @@ def comparativo(p):
             + "".join(rows) + '</tbody></table></div></section>')
 
 
+def bloco_rota(p):
+    r = p.get("rota")
+    if not r:
+        return ""
+    pts = [{"n": x["n"], "nome": x["nome"], "lat": x["lat"], "lng": x["lng"], "quando": x.get("quando", ""), "noites": x.get("noites", 0), "txt": x.get("txt", "")} for x in r]
+    lis = "".join(f'<li data-i="{i}"><span class="pn">{x["n"]}</span><div><b>{e(x["nome"])}</b><small>{e(x.get("quando",""))}{" · " + str(x["noites"]) + (" noite" if x["noites"] == 1 else " noites") if x.get("noites") else " · passeio"}</small></div></li>' for i, x in enumerate(r))
+    js = ("<script>(function(){var P=" + json.dumps(pts, ensure_ascii=False) + ";"
+          "function go(){if(!window.L){return setTimeout(go,150)}var m=L.map('mapa-rota',{scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false});"
+          "L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap &copy; CARTO'}).addTo(m);"
+          "var ll=P.map(function(p){return[p.lat,p.lng]});L.polyline(ll,{color:'#141414',weight:4,dashArray:'8 8',opacity:.85}).addTo(m);"
+          "var mk=P.map(function(p){var ic=L.divIcon({className:'pin',html:'<div class=\"pin-n'+(p.noites?'':' d')+'\">'+p.n+'</div>',iconSize:[34,34],iconAnchor:[17,17]});"
+          "return L.marker([p.lat,p.lng],{icon:ic}).addTo(m).bindPopup('<b>'+p.n+'. '+p.nome+'</b><br>'+p.quando+(p.noites?' · '+p.noites+(p.noites>1?' noites':' noite'):'')+'<br>'+p.txt)});"
+          "m.fitBounds(L.latLngBounds(ll).pad(.12));"
+          "document.querySelectorAll('.paradas li').forEach(function(li){li.addEventListener('click',function(){var i=+li.dataset.i;document.querySelectorAll('.paradas li').forEach(function(x){x.classList.remove('on')});li.classList.add('on');m.flyTo(ll[i],11,{duration:.8});mk[i].openPopup();document.getElementById('mapa-rota').scrollIntoView({behavior:'smooth',block:'center'})})})}"
+          "go()})();</script>")
+    return ('<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">'
+            '<script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>'
+            '<section class="det" id="mapa"><h2>🗺️ O caminho da viagem</h2><p>Toque nos números pra ver cada parada no mapa. Amarelo é onde o grupo dorme; branco é passeio.</p>'
+            f'<div class="rota"><div id="mapa-rota" role="img" aria-label="Mapa do roteiro"></div><ol class="paradas">{lis}</ol></div></section>' + js)
+
+
+def bloco_itinerario(p):
+    it = p.get("itinerario")
+    if not it:
+        return ""
+    dias = []
+    for d in it:
+        img = f'<img class="dia-img" src="{e(d["foto"])}" alt="{e(d["titulo"])}" loading="lazy">' if d.get("foto") else ""
+        dias.append(f'<article class="dia"><div class="dia-h"><div class="dia-n">DIA<small>{d["dia"]}</small></div><div><h3>{e(d["titulo"])}</h3><span>{e(d["data"])} · {e(d["cidade"])}</span></div></div>{img}<p class="dia-txt">{e(d["texto"])}</p></article>')
+    return ('<section class="det" id="roteiro"><h2>🗓️ Roteiro dia a dia</h2><div class="dias">' + "".join(dias)
+            + '</div><p class="aviso">Roteiro de referência da operadora. A ordem dos passeios pode mudar conforme a maré e a organização do guia.</p></section>')
+
+
+def bloco_hoteis(p):
+    hs = p.get("hoteis")
+    if not hs:
+        return ""
+    cards = []
+    for i, h in enumerate(hs):
+        cards.append(f'<article class="hc"><div class="hc-h"><span class="pn">{i+1}</span><div><h3>{e(h["nome"])}</h3><span>{e(h["cidade"])} · {h["noites"]} {"noite" if h["noites"] == 1 else "noites"} · {e(h["checkin"])} a {e(h["checkout"])}</span></div></div>'
+                     f'<div class="hc-b"><div class="hfacts"><span>🍽️ {e(h.get("regime",""))}</span><span>🛏️ {e(h.get("quarto",""))}</span></div><p>{e(h.get("descricao",""))}</p></div>{galeria(h.get("fotos", []), h["cidade"], "gh" + str(i))}</article>')
+    return ('<section class="det" id="hotel"><h2>🏨 Onde o grupo fica</h2><div class="hoteis">' + "".join(cards)
+            + f'</div><p class="aviso">{e(p.get("hoteisAviso",""))} As fotos mostram o destino.</p></section>')
+
 def detalhes(p):
     out = []
     if p.get("black"):
         out.append(marquee())
     out.append(comparativo(p))
+    out.append(bloco_rota(p))
+    out.append(bloco_itinerario(p))
     if p.get("voos"):
         out.append('<section class="det" id="voos"><h2>✈️ Voos do pacote</h2><div class="voos">' + "".join(bloco_voo(v) for v in p["voos"]) + '</div><p class="aviso">Horários e números de voo da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>')
+    out.append(bloco_hoteis(p))
     h = p.get("hotel")
     if h:
         q = h.get("quarto") or {}

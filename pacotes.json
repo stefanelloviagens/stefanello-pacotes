@@ -52238,6 +52238,562 @@
    "inicial": true
   },
   {
+   "slug": "rota-dos-corais-grupo-com-guia-recife-porto-de-galinhas-milagres-maceio-2-a-12-mar",
+   "destino": "Rota dos Corais",
+   "titulo": "Rota dos Corais em grupo com guia: Recife, Olinda, Porto de Galinhas, Carneiros, Maragogi, Milagres e Maceió",
+   "chamada": "Onze dias pelo litoral de Pernambuco e Alagoas, em grupo, com guia acompanhante saindo de Porto Alegre. Quatro hotéis com café da manhã, todos os transfers entre as cidades, city tours em Recife, Olinda e Maceió e os passeios a Carneiros, Maragogi e Milagres.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 11,
+   "noites": 10,
+   "ida": "2027-03-02",
+   "volta": "2027-03-12",
+   "idaTxt": "ter, 02 de mar",
+   "voltaTxt": "sex, 12 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🧑‍✈️",
+     "Guia acompanhante desde Porto Alegre, a viagem toda"
+    ],
+    [
+     "🏨",
+     "10 noites com café da manhã: 1 em Recife, 4 em Porto de Galinhas, 3 em São Miguel dos Milagres e 2 em Maceió"
+    ],
+    [
+     "🚌",
+     "Transfers exclusivos do grupo: aeroporto, hotéis e entre as cidades"
+    ],
+    [
+     "🏛️",
+     "City Tour Recife e Olinda"
+    ],
+    [
+     "🌴",
+     "Passeio à Praia dos Carneiros"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio em São Miguel dos Milagres"
+    ],
+    [
+     "🏙️",
+     "City Tour Maceió"
+    ]
+   ],
+   "pix": "14.318,51",
+   "parcelas": 10,
+   "parcela": "1537,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-08",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MTM3NzN8MFvEAn8Sd86K1m84Kd1aX6o",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 02 de mar",
+     "cia": "Gol",
+     "resumo": "Porto Alegre → Recife · 1 conexão no Rio (Galeão) · 6h25",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "02/03",
+        "hora": "05:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "02/03",
+        "hora": "06:55",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2093",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "02/03",
+        "hora": "08:35",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "02/03",
+        "hora": "11:25",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1872",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h40 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 12 de mar",
+     "cia": "Gol",
+     "resumo": "Maceió → Porto Alegre · 1 conexão no Rio (Galeão) · 6h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/03",
+        "hora": "17:30",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "12/03",
+        "hora": "20:15",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2079",
+       "duracao": "2h45"
+      },
+      {
+       "saida": {
+        "data": "12/03",
+        "hora": "21:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "12/03",
+        "hora": "23:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2092",
+       "duracao": "2h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 no Galeão"
+     ]
+    }
+   ],
+   "hotel": null,
+   "servicos": [
+    {
+     "tipo": "Guia",
+     "icone": "🧑‍✈️",
+     "nome": "Guia acompanhante desde Porto Alegre",
+     "quando": "A viagem toda",
+     "descricao": "O grupo sai de Porto Alegre com o guia, que acompanha todos os dias, organiza os passeios e dá as dicas de cada lugar.",
+     "info": []
+    },
+    {
+     "tipo": "Transfer",
+     "icone": "🚌",
+     "nome": "Transfers exclusivos do grupo",
+     "quando": "Chegada, entre as cidades e volta",
+     "descricao": "Aeroporto de Recife → hotel, Recife → Porto de Galinhas, Porto de Galinhas → Milagres (com parada em Maragogi), Milagres → Maceió e hotel → aeroporto de Maceió, em ônibus, micro-ônibus ou van.",
+     "info": []
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Maré boa nos dias das piscinas naturais",
+     "quando": "05, 07 e 08/03",
+     "descricao": "As datas caem numa semana de maré bem baixa de manhã: 0,24 m em 05/03 (Carneiros), 0,06 m às 9h31 em 07/03 (Maragogi) e 0,01 m às 9h59 em 08/03 (Milagres). Ótimo pra ver as piscinas naturais.",
+     "info": [
+      "Fonte: tábua de marés de Maceió (Météo Consult)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "15.365,98",
+     "por": "14.318,51",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 1.536,60 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.365,98",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 2,
+        "valor": "7.682,99",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 3,
+        "valor": "5.121,99",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 4,
+        "valor": "3.841,49",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 5,
+        "valor": "3.073,20",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 6,
+        "valor": "2.561,00",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 7,
+        "valor": "2.195,14",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 8,
+        "valor": "1.920,75",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 9,
+        "valor": "1.707,33",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 10,
+        "valor": "1.536,60",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 2.561,00 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.365,98",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 2,
+        "valor": "7.682,99",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 3,
+        "valor": "5.121,99",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 4,
+        "valor": "3.841,49",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 5,
+        "valor": "3.073,20",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       },
+       {
+        "n": 6,
+        "valor": "2.561,00",
+        "obs": "sem acréscimo",
+        "total": "15.365,98"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 220,
+   "inicial": true,
+   "saida": "Porto Alegre, com guia",
+   "hoteis": [
+    {
+     "cidade": "Recife",
+     "nome": "Golden Park Hotel Recife Boa Viagem",
+     "noites": 1,
+     "checkin": "02/03",
+     "checkout": "03/03",
+     "regime": "Café da manhã",
+     "quarto": "Apartamento duplo twin",
+     "descricao": "Em Boa Viagem, a poucos passos da orla. Primeira noite do roteiro, pra chegar com calma e caminhar na praia com o grupo.",
+     "fotos": [
+      "https://images.pexels.com/photos/20206681/pexels-photo-20206681.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191037/pexels-photo-33191037.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33160968/pexels-photo-33160968.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "cidade": "Porto de Galinhas",
+     "nome": "Hotel Praia do Porto",
+     "noites": 4,
+     "checkin": "03/03",
+     "checkout": "07/03",
+     "regime": "Café da manhã",
+     "quarto": "Apartamento duplo twin",
+     "descricao": "Base pra quatro noites em Porto de Galinhas: piscinas naturais, vila com lojinhas e cafés, e o passeio à Praia dos Carneiros.",
+     "fotos": [
+      "https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/40907074/pexels-photo-40907074.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/12097128/pexels-photo-12097128.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016379/pexels-photo-30016379.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "cidade": "São Miguel dos Milagres",
+     "nome": "Angá Hotel",
+     "noites": 3,
+     "checkin": "07/03",
+     "checkout": "10/03",
+     "regime": "Café da manhã",
+     "quarto": "Apartamento duplo twin",
+     "descricao": "Na Rota Ecológica dos Milagres, um dos trechos mais preservados do litoral de Alagoas: coqueirais, praia calma e piscinas naturais.",
+     "fotos": [
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "cidade": "Maceió",
+     "nome": "Palms Ponta Verde by Tropicalis",
+     "noites": 2,
+     "checkin": "10/03",
+     "checkout": "12/03",
+     "regime": "Café da manhã",
+     "quarto": "Apartamento duplo twin",
+     "descricao": "Em Ponta Verde, perto da orla mais bonita de Maceió e do Marco dos Corais, pra fechar a viagem com o pôr do sol.",
+     "fotos": [
+      "https://images.pexels.com/photos/33437232/pexels-photo-33437232.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/15956899/pexels-photo-15956899.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35643644/pexels-photo-35643644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19074743/pexels-photo-19074743.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "hoteisAviso": "Hotéis previstos ou similares, confirmados pela operadora na reserva. Quarto duplo twin (duas camas de solteiro) com café da manhã.",
+   "rota": [
+    {
+     "n": 1,
+     "nome": "Recife",
+     "lat": -8.1196,
+     "lng": -34.9011,
+     "quando": "02 e 03/03",
+     "noites": 1,
+     "txt": "Chegada, orla de Boa Viagem e city tour Recife e Olinda"
+    },
+    {
+     "n": 2,
+     "nome": "Olinda",
+     "lat": -8.0089,
+     "lng": -34.8553,
+     "quando": "03/03",
+     "noites": 0,
+     "txt": "City tour pelo centro histórico"
+    },
+    {
+     "n": 3,
+     "nome": "Porto de Galinhas",
+     "lat": -8.5036,
+     "lng": -35.0044,
+     "quando": "03 a 07/03",
+     "noites": 4,
+     "txt": "Piscinas naturais, vila e Maracaípe"
+    },
+    {
+     "n": 4,
+     "nome": "Praia dos Carneiros",
+     "lat": -8.7083,
+     "lng": -35.0839,
+     "quando": "05/03",
+     "noites": 0,
+     "txt": "Passeio de dia inteiro"
+    },
+    {
+     "n": 5,
+     "nome": "Maragogi",
+     "lat": -9.0122,
+     "lng": -35.2225,
+     "quando": "07/03",
+     "noites": 0,
+     "txt": "Parada a caminho de Milagres"
+    },
+    {
+     "n": 6,
+     "nome": "São Miguel dos Milagres",
+     "lat": -9.264,
+     "lng": -35.371,
+     "quando": "07 a 10/03",
+     "noites": 3,
+     "txt": "Rota Ecológica e piscinas naturais"
+    },
+    {
+     "n": 7,
+     "nome": "Maceió",
+     "lat": -9.6658,
+     "lng": -35.7114,
+     "quando": "10 a 12/03",
+     "noites": 2,
+     "txt": "Ponta Verde, Marco dos Corais e city tour"
+    }
+   ],
+   "itinerario": [
+    {
+     "dia": 1,
+     "data": "ter, 02/03",
+     "cidade": "Porto Alegre → Recife",
+     "titulo": "Chegada a Recife",
+     "texto": "Embarque de madrugada em Porto Alegre, já com o guia. Chegada a Recife às 11h25, transfer ao hotel em Boa Viagem e, no resto do dia, caminhada pela orla com o grupo. À noite, sugestão de comida nordestina no tradicional Parraxaxá (não incluso).",
+     "foto": "https://images.pexels.com/photos/20206681/pexels-photo-20206681.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 2,
+     "data": "qua, 03/03",
+     "cidade": "Recife → Olinda → Porto de Galinhas",
+     "titulo": "City tour Recife e Olinda",
+     "texto": "City tour por Recife e pelo centro histórico de Olinda, com as ladeiras, igrejas e o casario colorido. Depois, transfer para Porto de Galinhas e acomodação.",
+     "foto": "https://images.pexels.com/photos/33191037/pexels-photo-33191037.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 3,
+     "data": "qui, 04/03",
+     "cidade": "Porto de Galinhas",
+     "titulo": "Piscinas naturais",
+     "texto": "Dia pra aproveitar as praias e as piscinas naturais, com mar calmo e cristalino pra ver os peixes e os corais. À tarde, o guia sugere um passeio de buggy por Muro Alto e Maracaípe, famosa pelo pôr do sol (opcional).",
+     "foto": "https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 4,
+     "data": "sex, 05/03",
+     "cidade": "Porto de Galinhas → Carneiros",
+     "titulo": "Praia dos Carneiros",
+     "texto": "Passeio à Praia dos Carneiros, uma das mais bonitas do Brasil: coqueirais, água morna e cristalina e areia quase intocada. A estrutura de praia é por day use em complexos da região, como o Bora Bora ou o Beijupirá (não incluso).",
+     "foto": "https://images.pexels.com/photos/20347429/pexels-photo-20347429.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 5,
+     "data": "sáb, 06/03",
+     "cidade": "Porto de Galinhas",
+     "titulo": "Dia livre na vila",
+     "texto": "Dia livre pra praia e pra conhecer a vila de Porto de Galinhas, com lojinhas, artesanato local e cafés charmosos.",
+     "foto": "https://images.pexels.com/photos/40907074/pexels-photo-40907074.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 6,
+     "data": "dom, 07/03",
+     "cidade": "Porto de Galinhas → Maragogi → Milagres",
+     "titulo": "Maragogi e chegada a Milagres",
+     "texto": "Saída rumo a Maragogi, o \"Caribe brasileiro\". Conforme a maré, dá pra fazer os passeios opcionais às galés (piscinas naturais nos recifes) ou caminhar pelos Caminhos de Moisés. Depois, seguimos pela costa até São Miguel dos Milagres.",
+     "foto": "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 7,
+     "data": "seg, 08/03",
+     "cidade": "São Miguel dos Milagres",
+     "titulo": "Passeio em Milagres",
+     "texto": "Passeio pela Rota Ecológica dos Milagres: praias preservadas, coqueirais e piscinas naturais de água transparente.",
+     "foto": "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 8,
+     "data": "ter, 09/03",
+     "cidade": "São Miguel dos Milagres",
+     "titulo": "Dia livre",
+     "texto": "Dia livre pra curtir a praia e o ritmo tranquilo de Milagres.",
+     "foto": "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 9,
+     "data": "qua, 10/03",
+     "cidade": "Milagres → Maceió",
+     "titulo": "Chegada a Maceió",
+     "texto": "Transfer para Maceió, check-in e, no fim da tarde, caminhada pela orla de Ponta Verde até o Marco dos Corais pra ver o pôr do sol. À noite, sugestão de jantar no Bodega do Sertão (não incluso).",
+     "foto": "https://images.pexels.com/photos/33437232/pexels-photo-33437232.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 10,
+     "data": "qui, 11/03",
+     "cidade": "Maceió",
+     "titulo": "City tour Maceió",
+     "texto": "City tour panorâmico pela capital alagoana, com o centro histórico, o Palácio Floriano Peixoto e a orla urbana mais bonita do Nordeste.",
+     "foto": "https://images.pexels.com/photos/15956899/pexels-photo-15956899.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+     "dia": 11,
+     "data": "sex, 12/03",
+     "cidade": "Maceió → Porto Alegre",
+     "titulo": "Volta pra casa",
+     "texto": "Manhã livre, transfer ao aeroporto e voo às 17h30. Chegada a Porto Alegre às 23h40."
+    }
+   ]
+  },
+  {
    "slug": "maceio-verano-pajucara-maragogi-milagres-27-fev-a-6-mar",
    "destino": "Maceió",
    "titulo": "Maceió com Maragogi e São Miguel dos Milagres",

@@ -6,6 +6,25 @@
 .opc{display:block;margin:14px 0 4px;background:#fff8d6;border:2px solid #ffd400;border-radius:16px;padding:12px 14px}.opc span{display:block;font-weight:800;font-size:14px;margin-bottom:8px}.opc select{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis;font:inherit;font-weight:700;font-size:15px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#fff}
 [hidden]{display:none!important}
 
+
+/* rota (mapa interativo), itinerário e vários hotéis */
+.rota{display:grid;gap:14px}@media(min-width:900px){.rota{grid-template-columns:1.35fr .65fr;align-items:stretch}}
+#mapa-rota{height:min(70vh,520px);min-height:360px;border-radius:20px;border:1px solid var(--line);z-index:0;background:#dfe9ee}
+.paradas{list-style:none;display:grid;gap:8px;align-content:start}
+.paradas li{display:grid;grid-template-columns:38px 1fr;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer}
+.paradas li:hover,.paradas li.on{border-color:var(--ink)}
+.paradas b{display:block;font-size:15.5px}.paradas small{display:block;color:#555;font-size:13px}
+.pn,.pin-n{width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--ink);font:800 15px Archivo,sans-serif;display:grid;place-items:center;border:3px solid var(--ink)}
+.pin-n.d{background:#fff}
+.pin{background:none;border:0}
+.leaflet-popup-content{font:14px/1.4 Inter,system-ui,sans-serif}.leaflet-popup-content b{font-size:15px}
+.dia-txt{padding:14px 18px 18px;line-height:1.55}
+.dia .dia-img{display:block}
+.hoteis{display:grid;gap:16px}
+.hc{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.hc-h{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--ink);color:#fff}
+.hc-h .pn{flex:none}.hc-h h3{font-size:18px}.hc-h span{display:block;font-size:13.5px;opacity:.85}
+.hc-b{padding:14px 16px}.hc-b p{margin-top:8px}
 /* roteiro (tipo "roteiro") */
 .rt-hero{position:relative;border-radius:22px;overflow:hidden;margin:16px 0 22px;min-height:min(62vh,520px);display:flex;align-items:flex-end;background:#222 center/cover no-repeat}
 .rt-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78))}
