@@ -99,7 +99,7 @@ CSS = """
 .hoteis{display:grid;gap:16px}
 .hc{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .hc-h{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--ink);color:#fff}
-.hc-h .pn{flex:none}.hc-h h3{font-size:18px}.hc-h span{display:block;font-size:13.5px;opacity:.85}
+.hc-h .pn{flex:none;display:grid;font-size:15px;opacity:1}.hc-h h3{font-size:18px}.hc-h span{display:block;font-size:13.5px;opacity:.85}
 .hc-b{padding:14px 16px}.hc-b p{margin-top:8px}
 /* roteiro (tipo "roteiro") */
 .rt-hero{position:relative;border-radius:22px;overflow:hidden;margin:16px 0 22px;min-height:min(62vh,520px);display:flex;align-items:flex-end;background:#222 center/cover no-repeat}
@@ -816,7 +816,7 @@ def bloco_itinerario(p):
     dias = []
     for d in it:
         img = f'<img class="dia-img" src="{e(d["foto"])}" alt="{e(d["titulo"])}" loading="lazy">' if d.get("foto") else ""
-        dias.append(f'<article class="dia"><div class="dia-h"><div class="dia-n">DIA<small>{d["dia"]}</small></div><div><h3>{e(d["titulo"])}</h3><span>{e(d["data"])} · {e(d["cidade"])}</span></div></div>{img}<p class="dia-txt">{e(d["texto"])}</p></article>')
+        dias.append(f'<article class="dia"><div class="dia-h"><div class="dia-n"><small>DIA</small>{d["dia"]}</div><div><h3>{e(d["titulo"])}</h3><span>{e(d["data"])} · {e(d["cidade"])}</span></div></div>{img}<p class="dia-txt">{e(d["texto"])}</p></article>')
     return ('<section class="det" id="roteiro"><h2>🗓️ Roteiro dia a dia</h2><div class="dias">' + "".join(dias)
             + '</div><p class="aviso">Roteiro de referência da operadora. A ordem dos passeios pode mudar conforme a maré e a organização do guia.</p></section>')
 
