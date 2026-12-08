@@ -796,7 +796,7 @@ def bloco_rota(p):
     lis = "".join(f'<li data-i="{i}"><span class="pn">{x["n"]}</span><div><b>{e(x["nome"])}</b><small>{e(x.get("quando",""))}{" · " + str(x["noites"]) + (" noite" if x["noites"] == 1 else " noites") if x.get("noites") else " · passeio"}</small></div></li>' for i, x in enumerate(r))
     js = ("<script>(function(){var P=" + json.dumps(pts, ensure_ascii=False) + ";"
           "function go(){if(!window.L){return setTimeout(go,150)}var m=L.map('mapa-rota',{scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false});"
-          "L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap &copy; CARTO'}).addTo(m);"
+          "L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(m);"
           "var ll=P.map(function(p){return[p.lat,p.lng]});L.polyline(ll,{color:'#141414',weight:4,dashArray:'8 8',opacity:.85}).addTo(m);"
           "var mk=P.map(function(p){var ic=L.divIcon({className:'pin',html:'<div class=\"pin-n'+(p.noites?'':' d')+'\">'+p.n+'</div>',iconSize:[34,34],iconAnchor:[17,17]});"
           "return L.marker([p.lat,p.lng],{icon:ic}).addTo(m).bindPopup('<b>'+p.n+'. '+p.nome+'</b><br>'+p.quando+(p.noites?' · '+p.noites+(p.noites>1?' noites':' noite'):'')+'<br>'+p.txt)});"
