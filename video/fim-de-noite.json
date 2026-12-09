@@ -62,14 +62,14 @@
    "id": "17288925",
    "url": "https://videos.pexels.com/video-files/17288925/17288925-hd_1920_1080_24fps.mp4",
    "ini": 0.5,
-   "dur": 2.9,
+   "dur": 3.2,
    "tr": "fadeblack"
   },
   {
    "id": "12178173",
    "url": "https://videos.pexels.com/video-files/12178173/12178173-hd_1920_1080_24fps.mp4",
    "ini": 0.5,
-   "dur": 4.0,
+   "dur": 5.5,
    "tr": ""
   }
  ],
@@ -77,16 +77,16 @@
   {
    "html": "t1",
    "ini": 0.2,
-   "fim": 3.4
+   "fim": 5.0
   },
   {
    "html": "t2",
-   "ini": 9.0,
-   "fim": 14.2
+   "ini": 7.4,
+   "fim": 14.0
   },
   {
    "html": "t3",
-   "ini": 16.9,
+   "ini": 14.8,
    "fim": 99
   }
  ]
