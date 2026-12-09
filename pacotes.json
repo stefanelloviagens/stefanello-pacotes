@@ -53237,12 +53237,12 @@
      "Passeio a São Miguel dos Milagres"
     ]
    ],
-   "pix": "7.338,38",
+   "pix": "7.457,22",
    "parcelas": 10,
-   "parcela": "787,00",
+   "parcela": "799,00",
    "outrasDatas": "",
    "publicado": "2026-12-03",
-   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY0OTY0MjN8MMY8mT2ttuMYVeuwci5QZQw",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MTkxNjB8MPArpYdWZJIOW-WYehhLerg",
    "voos": [
     {
      "tipo": "Ida",
@@ -53440,14 +53440,14 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "7.860,47",
-     "por": "7.338,38",
+     "de": "7.988,25",
+     "por": "7.457,22",
      "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
     },
     "cartoes": [
      {
       "nome": "Visa e Mastercard",
-      "resumo": "Até 10x de R$ 786,05 sem acréscimo",
+      "resumo": "Até 10x de R$ 798,83 sem acréscimo",
       "bandeiras": [
        "Visa",
        "Mastercard"
@@ -53455,69 +53455,69 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "7.860,47",
+        "valor": "7.988,25",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 2,
-        "valor": "3.930,24",
+        "valor": "3.994,12",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 3,
-        "valor": "2.620,16",
+        "valor": "2.662,75",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 4,
-        "valor": "1.965,12",
+        "valor": "1.997,06",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 5,
-        "valor": "1.572,09",
+        "valor": "1.597,65",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 6,
-        "valor": "1.310,08",
+        "valor": "1.331,38",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 7,
-        "valor": "1.122,92",
+        "valor": "1.141,18",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 8,
-        "valor": "982,56",
+        "valor": "998,53",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 9,
-        "valor": "873,39",
+        "valor": "887,58",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 10,
-        "valor": "786,05",
+        "valor": "798,83",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        }
       ]
      },
      {
       "nome": "Elo, Amex e Hipercard",
-      "resumo": "Até 6x de R$ 1.310,08 sem acréscimo",
+      "resumo": "Até 6x de R$ 1.331,38 sem acréscimo",
       "bandeiras": [
        "Elo",
        "Amex",
@@ -53526,39 +53526,39 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "7.860,47",
+        "valor": "7.988,25",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 2,
-        "valor": "3.930,24",
+        "valor": "3.994,12",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 3,
-        "valor": "2.620,16",
+        "valor": "2.662,75",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 4,
-        "valor": "1.965,12",
+        "valor": "1.997,06",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 5,
-        "valor": "1.572,09",
+        "valor": "1.597,65",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        },
        {
         "n": 6,
-        "valor": "1.310,08",
+        "valor": "1.331,38",
         "obs": "sem acréscimo",
-        "total": "7.860,47"
+        "total": "7.988,25"
        }
       ]
      }
