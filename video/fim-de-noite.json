@@ -1,0 +1,21 @@
+{
+ "saida": "carrosseis/reel-fim-de-noite.mp4",
+ "transicao": 0.3,
+ "clipes": [
+  {"id":"41236686","url":"https://videos.pexels.com/video-files/41236686/17668738_1080_1920_60fps.mp4","ini":1.0,"dur":2.9,"tr":"fade"},
+  {"id":"37892447","url":"https://videos.pexels.com/video-files/37892447/16077035_1080_1920_60fps.mp4","ini":1.0,"dur":1.6,"tr":"slideleft"},
+  {"id":"8695010","url":"https://videos.pexels.com/video-files/8695010/8695010-uhd_1440_2732_24fps.mp4","ini":1.0,"dur":1.6,"tr":"slideleft"},
+  {"id":"7147739","url":"https://videos.pexels.com/video-files/7147739/7147739-hd_1920_1080_30fps.mp4","ini":1.0,"dur":1.6,"tr":"zoomin"},
+  {"id":"30690479","url":"https://videos.pexels.com/video-files/30690479/13132166_1920_1080_30fps.mp4","ini":1.0,"dur":1.6,"tr":"fadeblack"},
+  {"id":"29143249","url":"https://videos.pexels.com/video-files/29143249/12588522_1920_1080_30fps.mp4","ini":1.0,"dur":2.3,"tr":"slideup"},
+  {"id":"7147819","url":"https://videos.pexels.com/video-files/7147819/7147819-hd_1920_1080_30fps.mp4","ini":1.0,"dur":2.3,"tr":"circleopen"},
+  {"id":"7148339","url":"https://videos.pexels.com/video-files/7148339/7148339-hd_1080_1920_30fps.mp4","ini":1.0,"dur":2.3,"tr":"fade"},
+  {"id":"17288925","url":"https://videos.pexels.com/video-files/17288925/17288925-hd_1920_1080_24fps.mp4","ini":0.5,"dur":2.9,"tr":"fadeblack"},
+  {"id":"12178173","url":"https://videos.pexels.com/video-files/12178173/12178173-hd_1920_1080_24fps.mp4","ini":0.5,"dur":4.0,"tr":""}
+ ],
+ "textos": [
+  {"html":"t1","ini":0.2,"fim":3.4},
+  {"html":"t2","ini":9.0,"fim":14.6},
+  {"html":"t3","ini":19.2,"fim":99}
+ ]
+}

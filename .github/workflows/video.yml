@@ -1,0 +1,25 @@
+name: Gerar video (reel)
+on:
+  push:
+    paths: ["video/pedido.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-color-emoji
+      - run: pip install playwright==1.47.0 && python -m playwright install --with-deps chromium
+      - run: |
+          for cfg in $(grep -v '^#' video/pedido.txt); do python video/render.py "$cfg"; done
+      - run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add carrosseis/*.mp4
+          git commit -m "Video gerado [skip ci]" || echo "nada novo"
+          git pull --rebase
+          git push
