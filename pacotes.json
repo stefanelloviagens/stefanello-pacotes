@@ -11112,6 +11112,422 @@
    "pessoasTxt": "2 adultos + 2 crianças (13 e 9 anos)"
   },
   {
+   "slug": "rio-de-janeiro-e-angra-dos-reis-copacabana-pao-de-acucar-cristo-16-a-22-jan",
+   "destino": "Rio de Janeiro e Angra dos Reis",
+   "titulo": "Angra dos Reis + Rio de Janeiro com hotel em Copacabana, Pão de Açúcar e Cristo",
+   "chamada": "Três noites em Angra dos Reis e três noites com hotel em Copacabana, com voo direto, todos os transfers incluídos (aeroporto → Angra, Angra → Rio e hotel → aeroporto) e um dia inteiro no Rio com Pão de Açúcar, Cristo Redentor, almoço e ingressos.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "foto": "10322305",
+   "pessoas": 2,
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-01-16",
+   "volta": "2027-01-22",
+   "idaTxt": "sáb, 16 de jan",
+   "voltaTxt": "sex, 22 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Azul direto de Porto Alegre)"
+    ],
+    [
+     "🏝️",
+     "3 noites em Angra dos Reis no Hotel Nacional Inn (café da manhã)"
+    ],
+    [
+     "🏖️",
+     "3 noites com hotel em Copacabana: Hotel Savoy Othon, a duas quadras da praia (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Todos os transfers: aeroporto → Angra, Angra → hotel no Rio e hotel → aeroporto"
+    ],
+    [
+     "🚠",
+     "Um dia no Rio: Pão de Açúcar + Cristo Redentor com Floresta da Tijuca + city tour, com almoço e ingressos"
+    ]
+   ],
+   "pix": "9.587,43",
+   "parcelas": 10,
+   "parcela": "1028,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-09",
+   "inicial": true,
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MTkyMjV8MK3Va4gCBX1vJPeyC7WexJo",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 16 de jan",
+     "cia": "Azul",
+     "resumo": "Voo direto · 1h55",
+     "bagagem": [
+      "1 item pessoal (bolsa ou mochila pequena)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "21:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "23:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "AD 2889",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 22 de jan",
+     "cia": "Azul",
+     "resumo": "Voo direto · 2h10",
+     "bagagem": [
+      "1 item pessoal (bolsa ou mochila pequena)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "11:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "13:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 2662",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": null,
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Todos os transfers incluídos",
+     "quando": "16, 19 e 22/01",
+     "descricao": "Tu não precisa te preocupar com deslocamento: o pacote já inclui os três trechos em transfer regular (compartilhado).",
+     "info": [
+      "16/01: Aeroporto do Galeão → hotel em Angra dos Reis (chegada às 23h25; a estrada até Angra leva cerca de 2h30)",
+      "19/01: hotel em Angra → hotel em Copacabana",
+      "22/01: hotel em Copacabana → Aeroporto do Galeão",
+      "Operado pelos receptivos In Búzios (Angra) e Brazil Connection (Rio)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🚠",
+     "nome": "Um dia no Rio: Pão de Açúcar + Cristo Redentor + City Tour",
+     "quando": "20/01 · dia inteiro",
+     "descricao": "Bondinho do Pão de Açúcar, subida de van ao Corcovado pela Floresta da Tijuca até o Cristo Redentor e city tour panorâmico pelos cartões-postais do Rio. Almoço e ingressos inclusos.",
+     "info": [
+      "Ingressos do Pão de Açúcar e do Cristo inclusos",
+      "Almoço incluso",
+      "Busca e volta no hotel em Copacabana"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/14996556/pexels-photo-14996556.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33682178/pexels-photo-33682178.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "10.274,18",
+     "por": "9.587,43",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 1.027,42 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.274,18",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 2,
+        "valor": "5.137,09",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 3,
+        "valor": "3.424,73",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 4,
+        "valor": "2.568,55",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 5,
+        "valor": "2.054,84",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 6,
+        "valor": "1.712,36",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 7,
+        "valor": "1.467,74",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 8,
+        "valor": "1.284,27",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 9,
+        "valor": "1.141,58",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 10,
+        "valor": "1.027,42",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.712,36 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.274,18",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 2,
+        "valor": "5.137,09",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 3,
+        "valor": "3.424,73",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 4,
+        "valor": "2.568,55",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 5,
+        "valor": "2.054,84",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 6,
+        "valor": "1.712,36",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.712,36 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.274,18",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 2,
+        "valor": "5.137,09",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 3,
+        "valor": "3.424,73",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 4,
+        "valor": "2.568,55",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 5,
+        "valor": "2.054,84",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       },
+       {
+        "n": 6,
+        "valor": "1.712,36",
+        "obs": "sem acréscimo",
+        "total": "10.274,18"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 222,
+   "hoteis": [
+    {
+     "cidade": "Angra dos Reis",
+     "nome": "Hotel Nacional Inn Angra dos Reis",
+     "noites": 3,
+     "checkin": "16/01",
+     "checkout": "19/01",
+     "regime": "Café da manhã",
+     "quarto": "Standard duplo (cama de casal)",
+     "descricao": "Hotel com piscina, restaurante e recepção 24 horas, a 5 minutos a pé do Shopping Piratas e perto do Centro Histórico e da Praia do Jardim. Base pra curtir as ilhas e praias de Angra.",
+     "fotos": [
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_f_001.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_p_004.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_p_008.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_l_002.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_r_008.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_ro_138.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_ro_139.jpg",
+      "https://photos.hotelbeds.com/giata/xl/15/154348/154348a_hb_f_003.jpg"
+     ]
+    },
+    {
+     "cidade": "Rio de Janeiro · Copacabana",
+     "nome": "Hotel Savoy Othon",
+     "noites": 3,
+     "checkin": "19/01",
+     "checkout": "22/01",
+     "regime": "Café da manhã",
+     "quarto": "Standard",
+     "descricao": "Hotel em Copacabana, a duas quadras da praia, com recepção 24 horas, café da manhã, academia e salão de jogos. Perto de comércio, restaurantes e do metrô pra Ipanema, Leblon e Centro.",
+     "fotos": [
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/savoy-1-1920w.jpg",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/savoy-2-1920w.jpg",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Mask+group-4-1920w.png",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Caf-C3-A9-da-Manh-C3-A3-10-5fbfb0cd-401ea19d-1920w.png",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Group+88-1920w.png",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Frame+13-1920w.png",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Academia-2-ab0e29c4-1920w.png",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Group+90-1920w.png",
+      "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/Superior-Fam-C3-ADlia-2--281-29-1920w.png"
+     ]
+    }
+   ],
+   "hoteisAviso": "Hospedagem com café da manhã nos dois hotéis.",
+   "rota": [
+    {
+     "n": 1,
+     "nome": "Aeroporto do Galeão",
+     "lat": -22.809,
+     "lng": -43.2506,
+     "quando": "16/01 · 23h25",
+     "noites": 0,
+     "txt": "Chegada e transfer pra Angra"
+    },
+    {
+     "n": 2,
+     "nome": "Angra dos Reis",
+     "lat": -23.0067,
+     "lng": -44.3181,
+     "quando": "16 a 19/01",
+     "noites": 3,
+     "txt": "Hotel Nacional Inn"
+    },
+    {
+     "n": 3,
+     "nome": "Copacabana (Rio)",
+     "lat": -22.9711,
+     "lng": -43.1863,
+     "quando": "19 a 22/01",
+     "noites": 3,
+     "txt": "Hotel Savoy Othon, a duas quadras da praia"
+    },
+    {
+     "n": 4,
+     "nome": "Pão de Açúcar",
+     "lat": -22.9486,
+     "lng": -43.1566,
+     "quando": "20/01",
+     "noites": 0,
+     "txt": "Um dia no Rio"
+    },
+    {
+     "n": 5,
+     "nome": "Cristo Redentor",
+     "lat": -22.9519,
+     "lng": -43.2105,
+     "quando": "20/01",
+     "noites": 0,
+     "txt": "Subida de van pela Floresta da Tijuca"
+    }
+   ]
+  },
+  {
    "slug": "rio-de-janeiro-savoy-othon-cristo-cha-do-forte-23-a-30-jan",
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro no Savoy Othon com Cristo Redentor e Chá do Forte",
