@@ -53994,6 +53994,355 @@
    },
    "cod": 216,
    "inicial": true
+  },
+  {
+   "slug": "porto-seguro-trancoso-arraial-orquideas-praia-hotel-4-a-11-mar",
+   "destino": "Porto Seguro",
+   "titulo": "Bahia 3 em 1 no Orquídeas Praia Hotel: Porto Seguro + Trancoso + Arraial d'Ajuda e Transfer GRÁTIS",
+   "chamada": "Sete noites em Porto Seguro em março, no hotel mais novo da cidade, com transfer de presente, city tour com praia, Trancoso e Arraial d'Ajuda.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-04",
+   "volta": "2027-03-11",
+   "idaTxt": "qui, 4 de mar",
+   "voltaTxt": "qui, 11 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Orquídeas Praia Hotel, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto GRÁTIS"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌊",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "5.912,17",
+   "parcelas": 10,
+   "parcela": "655,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-10",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MjUzNzB8MHFuJY7vzFZdDBRy5YJ6qD0",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 4 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 9h15",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "04/03",
+        "hora": "05:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "04/03",
+        "hora": "06:55",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2093",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "04/03",
+        "hora": "12:40",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "04/03",
+        "hora": "14:15",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 2038",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h45 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qui, 11 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "11/03",
+        "hora": "13:35",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "11/03",
+        "hora": "15:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1503",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "11/03",
+        "hora": "17:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "11/03",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1282",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Orquídeas Praia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "04/03 (14h)",
+    "checkout": "11/03 (12h)",
+    "destaque": "O hotel mais novo de Porto Seguro, a 500 m da Praia de Taperapuã",
+    "endereco": "Rua das Azaleias, 09 · Village 1, Porto Seguro (BA)",
+    "mapa": "Orquídeas Praia Hotel, Rua das Azaleias 09, Porto Seguro",
+    "descricao": "O hotel mais novo de Porto Seguro, a 500 metros da Praia de Taperapuã, perto do Axé Moi e do Tôa Tôa. Tem piscina ao ar livre com área para crianças, bar na piscina, restaurante, sauna, jardim, recepção 24 horas, estacionamento grátis e Wi-Fi. Buffet de café da manhã todos os dias.",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "CAFÉ DA MANHÃ incluído",
+     "resumo": "Buffet de café da manhã todos os dias. Almoço e jantar ficam livres pra aproveitar as barracas de praia e os restaurantes.",
+     "inclui": [
+      "Buffet de café da manhã todos os dias",
+      "Wi-Fi",
+      "Uso da piscina, sauna e área kids da piscina"
+     ],
+     "naoInclui": [
+      "Almoço e jantar",
+      "Bebidas e consumo no bar da piscina"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/10328/Property/613126.jpg",
+     "https://media.omnibees.com/Images/10328/Property/613134.jpg",
+     "https://media.omnibees.com/Images/10328/Property/529766.jpeg",
+     "https://media.omnibees.com/Images/10328/Property/1251216.jpg",
+     "https://media.omnibees.com/Images/10328/Property/529767.jpeg",
+     "https://media.omnibees.com/Images/10328/Property/529765.jpeg",
+     "https://media.omnibees.com/Images/10328/Property/1227648.jpg",
+     "https://media.omnibees.com/Images/10328/Property/1227642.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Apartamento com ar-condicionado, TV de tela plana, guarda-roupa, Wi-Fi e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV de tela plana",
+      "Wi-Fi grátis",
+      "Guarda-roupa",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/10328/Property/529772.jpeg",
+      "https://media.omnibees.com/Images/10328/Property/1227633.jpg",
+      "https://media.omnibees.com/Images/10328/Property/1227632.jpg",
+      "https://media.omnibees.com/Images/10328/Property/1227640.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "Retorno por volta das 15h",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (5/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.326,91",
+     "por": "5.912,17",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 6x de R$ 1.054,49 sem acréscimo ou até 10x de R$ 654,84",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex",
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.326,91",
+        "obs": "sem acréscimo",
+        "total": "6.326,91"
+       },
+       {
+        "n": 2,
+        "valor": "3.163,46",
+        "obs": "sem acréscimo",
+        "total": "6.326,91"
+       },
+       {
+        "n": 3,
+        "valor": "2.108,97",
+        "obs": "sem acréscimo",
+        "total": "6.326,91"
+       },
+       {
+        "n": 4,
+        "valor": "1.581,73",
+        "obs": "sem acréscimo",
+        "total": "6.326,91"
+       },
+       {
+        "n": 5,
+        "valor": "1.265,38",
+        "obs": "sem acréscimo",
+        "total": "6.326,91"
+       },
+       {
+        "n": 6,
+        "valor": "1.054,49",
+        "obs": "sem acréscimo",
+        "total": "6.326,91"
+       },
+       {
+        "n": 7,
+        "valor": "921,92",
+        "obs": "com acréscimo",
+        "total": "6.453,45"
+       },
+       {
+        "n": 8,
+        "valor": "810,64",
+        "obs": "com acréscimo",
+        "total": "6.485,08"
+       },
+       {
+        "n": 9,
+        "valor": "724,08",
+        "obs": "com acréscimo",
+        "total": "6.516,72"
+       },
+       {
+        "n": 10,
+        "valor": "654,84",
+        "obs": "com acréscimo",
+        "total": "6.548,35"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 223
   }
  ]
 }
