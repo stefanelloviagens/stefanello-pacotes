@@ -28,7 +28,7 @@ P=[
  (30782813,'<div class="pill">Novidade no passaporte</div><h1>Pedido de passaporte <span>agora no gov.br</span></h1><p class="lead">O formulário de solicitação mudou e ficou mais fácil e seguro. Arrasta pro lado que a gente te explica 👉</p>'),
  (7821283,'<div class="pill">Mais facilidade</div><h1>Formulário <span>mais simples</span></h1>'+it('🧭','Navegação mais simples, passo a passo')+it('♿','Recursos de acessibilidade')+it('💻','Funciona em todos os navegadores, no computador ou no celular')),
  (4173211,'<div class="pill">Atenção</div><h1>Confere o <span>nível da tua conta</span></h1>'+it('🥉','A conta gov.br precisa ser nível bronze ou superior pra pedir o passaporte')+it('👧','A exigência vale também pras crianças')+it('✅','Confere antes, no app gov.br, pra não travar na hora do pedido')),
- (7581018,'<div class="pill">Anota a data</div><h1>A partir de <span>14 de dezembro</span></h1>'+it('📅','O novo formulário fica disponível e integrado ao gov.br')+it('✈️','Vai viajar pra fora em 2027? Deixa o passaporte em dia com antecedência')+'<p class="lead" style="font-size:24px;opacity:.75;margin-top:26px">Fonte: Polícia Federal</p>'),
+ (40557775,'<div class="pill">Anota a data</div><h1>A partir de <span>14 de dezembro</span></h1>'+it('📅','O novo formulário fica disponível e integrado ao gov.br')+it('✈️','Vai viajar pra fora em 2027? Deixa o passaporte em dia com antecedência')+'<p class="lead" style="font-size:24px;opacity:.75;margin-top:26px">Fonte: Polícia Federal</p>'),
  (37669246,'<h1>Conhece alguém que <span>vai tirar passaporte?</span></h1><p class="lead">Manda esse post pra essa pessoa não ser pega de surpresa 👇</p><div class="btn">Compartilha com quem vai viajar ✈️</div>'),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
