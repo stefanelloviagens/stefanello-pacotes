@@ -25,7 +25,7 @@ def page(foto,body,n=None,W=1080,H=1350,BOT=110,HS=88,pos='center'):
     return HEAD+(CSS%dict(W=W,H=H,BOT=BOT,HS=HS))+f'</style></head><body><div class="bg" style="background-image:url({PX(foto)});background-position:{pos}"></div><div class="sh"></div><div class="top"><div class="b">{STAR}Stefanello Viagens</div>{cnt}</div><div class="ct">{body}</div><div class="ln"></div></body></html>'
 def it(ic,t): return f'<div class="it"><div class="ic">{ic}</div><div>{t}</div></div>'
 P=[
- (39436878, '<div class="pill">Salva esse post</div><h1>Neve em 2027: <span>quando ir e pra onde</span></h1><div class="bens"><div class="ben"><div class="ic">📅</div>Melhor época</div><div class="ben"><div class="ic">🏔️</div>Santiago ou Bariloche</div><div class="ben"><div class="ic">✈️</div>Saindo de POA</div></div>'),
+ (29811614, '<div class="pill">Salva esse post</div><h1>Neve em 2027: <span>quando ir e pra onde</span></h1><div class="bens"><div class="ben"><div class="ic">📅</div>Melhor época</div><div class="ben"><div class="ic">🏔️</div>Santiago ou Bariloche</div><div class="ben"><div class="ic">✈️</div>Saindo de POA</div></div>'),
  (38347828, '<div class="pill">Quando ir</div><h1>Neve é de <span>junho a setembro</span></h1>'+it('❄️','A temporada nos Andes costuma ir de junho a setembro, conforme o clima do ano')+it('⛷️','No Chile, a melhor neve costuma ser de meados de julho a meados de setembro')+it('🌡️','Junho ainda depende das primeiras nevadas')),
  (39436814, '<div class="pill">Opção 1</div><h1>Santiago + <span>Valle Nevado</span></h1>'+it('🏔️','Valle Nevado fica a cerca de 60 km de Santiago: dá pra ir e voltar no mesmo dia')+it('🍷','Combina neve com vinícolas e a cidade')+it('✈️','Voo direto saindo de Porto Alegre')),
  (35237656, '<div class="pill">Opção 2</div><h1>Bariloche e o <span>Cerro Catedral</span></h1>'+it('⛷️','O maior centro de esqui da América do Sul')+it('🏞️','Lagos, montanhas e a cidade com cara de vilarejo')+it('🍫','Chocolate, fondue e passeios mesmo pra quem não esquia')),
@@ -36,6 +36,6 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 for i,(f,b) in enumerate(P,1):
     open(f'c{i}.html','w').write(page(f,b,i,pos='center 30%' if i==6 else 'center'))
 story='<div class="pill">Enquete</div><h1>Neve em 2027: <span>Santiago ou Bariloche?</span></h1><p class="lead">Vota aqui em cima 👆</p>'
-s=page(39437003,story,None,W=1080,H=1920,BOT=260,HS=104).replace('top:56px','top:120px')
+s=page(4012476,story,None,W=1080,H=1920,BOT=260,HS=104).replace('top:56px','top:120px')
 s=s.replace('<div class="sh"></div>','<div class="sh" style="background:linear-gradient(180deg,rgba(12,10,40,.6) 0%,rgba(12,10,40,.05) 30%,rgba(12,10,40,.05) 50%,rgba(12,10,40,.92) 75%,rgba(12,10,40,.97) 100%)"></div>')
 open('story.html','w').write(s)
