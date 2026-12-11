@@ -56337,6 +56337,592 @@
      "txt": "Passeio com ingresso"
     }
    ]
+  },
+  {
+   "slug": "patagonia-buenos-aires-el-calafate-perito-moreno-e-ushuaia-28-ago-a-4-set",
+   "destino": "Buenos Aires, El Calafate e Ushuaia",
+   "titulo": "Patagônia completa: Buenos Aires + El Calafate com Glaciar Perito Moreno + Ushuaia, o Fim do Mundo",
+   "chamada": "Duas noites em Buenos Aires, duas em El Calafate e duas em Ushuaia, com voos da Aerolíneas saindo de Porto Alegre, transfers nas três cidades, city tour, dia inteiro no Glaciar Perito Moreno e passeio ao Parque Nacional Tierra del Fuego.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "foto": "31822185",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 6,
+   "ida": "2027-08-28",
+   "volta": "2027-09-04",
+   "idaTxt": "sáb, 28 de ago",
+   "voltaTxt": "sáb, 4 de set",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta e voos internos (Aerolíneas Argentinas saindo de Porto Alegre)"
+    ],
+    [
+     "🏙️",
+     "2 noites em Buenos Aires no M Concept Hotel, a 300 m da Plaza de Mayo (só hospedagem)"
+    ],
+    [
+     "🧊",
+     "2 noites em El Calafate no Rochester Calafate, com vista pro Lago Argentino (café da manhã)"
+    ],
+    [
+     "🏔️",
+     "2 noites em Ushuaia no Altos Ushuaia Hotel & Restó (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfers aeroporto / hotel / aeroporto nas três cidades"
+    ],
+    [
+     "🇦🇷",
+     "City tour em Buenos Aires"
+    ],
+    [
+     "🧊",
+     "Dia inteiro no Glaciar Perito Moreno (passarelas)"
+    ],
+    [
+     "🌲",
+     "Passeio ao Parque Nacional Tierra del Fuego"
+    ]
+   ],
+   "pix": "14.799,76",
+   "parcelas": 10,
+   "parcela": "1.576,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-11",
+   "inicial": true,
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MzA1ODJ8MAmPQUeo7wdcEDGUHRxTuGA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 28 de ago",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "Voo direto · 1h55",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/08",
+        "hora": "08:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/08",
+        "hora": "10:40",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "AR 1231",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Buenos Aires → El Calafate",
+     "data": "seg, 30 de ago",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "Voo direto · 3h20 · saída de madrugada",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/08",
+        "hora": "04:10",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "30/08",
+        "hora": "07:30",
+        "iata": "FTE",
+        "cidade": "El Calafate",
+        "aeroporto": "Aeroporto de El Calafate"
+       },
+       "voo": "AR 1838",
+       "duracao": "3h20"
+      }
+     ],
+     "conexoes": [
+      "O transfer busca no hotel cerca de 3h antes do voo (por volta de 1h da manhã)"
+     ]
+    },
+    {
+     "tipo": "El Calafate → Ushuaia",
+     "data": "qua, 1 de set",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "Voo direto · 1h20",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "01/09",
+        "hora": "15:00",
+        "iata": "FTE",
+        "cidade": "El Calafate",
+        "aeroporto": "Aeroporto de El Calafate"
+       },
+       "chegada": {
+        "data": "01/09",
+        "hora": "16:20",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "voo": "AR 1894",
+       "duracao": "1h20"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 3 de set",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "1 conexão em Buenos Aires (Aeroparque) · 13h40",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/09",
+        "hora": "17:55",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "chegada": {
+        "data": "03/09",
+        "hora": "21:25",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "AR 1877",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "04/09",
+        "hora": "05:55",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "04/09",
+        "hora": "07:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AR 1230",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 8h30 no Aeroparque, durante a madrugada (das 21h25 às 5h55)"
+     ]
+    }
+   ],
+   "hotel": null,
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfers em Buenos Aires, El Calafate e Ushuaia",
+     "quando": "28/08, 30/08, 01/09 e 03/09",
+     "descricao": "Os traslados de chegada e saída nas duas cidades já estão incluídos, em serviço regular (compartilhado).",
+     "info": [
+      "Buenos Aires: Aeroparque → hotel (28/08) e hotel → Aeroparque (30/08, busca por volta de 1h da manhã pro voo das 4h10)",
+      "El Calafate: aeroporto → hotel (30/08) e hotel → aeroporto (01/09)",
+      "Ushuaia: aeroporto → hotel (01/09) e hotel → aeroporto (03/09)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🇦🇷",
+     "nome": "City tour em Buenos Aires",
+     "quando": "Regular",
+     "descricao": "Passeio pelos principais pontos da cidade, como Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca e o Caminito, Puerto Madero, Recoleta e Palermo.",
+     "info": [
+      "Serviço regular (compartilhado)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/33534660/pexels-photo-33534660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32910336/pexels-photo-32910336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33126476/pexels-photo-33126476.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🧊",
+     "nome": "Glaciar Perito Moreno (dia inteiro)",
+     "quando": "Regular · dia inteiro",
+     "descricao": "Saída de manhã cedo de El Calafate pelos 80 km até o Parque Nacional Los Glaciares, com paradas pra fotos e guia autorizado. No glaciar, tempo livre pelas passarelas de frente pra parede de gelo, uma das mais impressionantes do mundo.",
+     "info": [
+      "Ingresso do Parque Nacional Los Glaciares não incluso (pago no local)",
+      "Serviço regular (compartilhado)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31822185/pexels-photo-31822185.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/26988244/pexels-photo-26988244.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/27180675/pexels-photo-27180675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/26988251/pexels-photo-26988251.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌲",
+     "nome": "Parque Nacional Tierra del Fuego",
+     "quando": "Regular · com ingresso",
+     "descricao": "O parque mais austral da Argentina, com bosques, lagos, montanhas nevadas e a Baía Lapataia, onde termina a Ruta 3.",
+     "info": [
+      "Ingresso do parque não incluso (pago no local)",
+      "Serviço regular (compartilhado)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/21550613/pexels-photo-21550613.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/16232828/pexels-photo-16232828.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/36758116/pexels-photo-36758116.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "15.756,14",
+     "por": "14.799,76",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 1.575,61 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.756,14",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 2,
+        "valor": "7.878,07",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 3,
+        "valor": "5.252,05",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 4,
+        "valor": "3.939,04",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 5,
+        "valor": "3.151,23",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 6,
+        "valor": "2.626,02",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 7,
+        "valor": "2.250,88",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 8,
+        "valor": "1.969,52",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 9,
+        "valor": "1.750,68",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 10,
+        "valor": "1.575,61",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.626,02 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.756,14",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 2,
+        "valor": "7.878,07",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 3,
+        "valor": "5.252,05",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 4,
+        "valor": "3.939,04",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 5,
+        "valor": "3.151,23",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 6,
+        "valor": "2.626,02",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 7,
+        "valor": "2.295,89",
+        "obs": "com acréscimo",
+        "total": "16.071,26"
+       },
+       {
+        "n": 8,
+        "valor": "2.018,76",
+        "obs": "com acréscimo",
+        "total": "16.150,04"
+       },
+       {
+        "n": 9,
+        "valor": "1.803,20",
+        "obs": "com acréscimo",
+        "total": "16.228,82"
+       },
+       {
+        "n": 10,
+        "valor": "1.630,76",
+        "obs": "com acréscimo",
+        "total": "16.307,60"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.626,02 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.756,14",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 2,
+        "valor": "7.878,07",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 3,
+        "valor": "5.252,05",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 4,
+        "valor": "3.939,04",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 5,
+        "valor": "3.151,23",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       },
+       {
+        "n": 6,
+        "valor": "2.626,02",
+        "obs": "sem acréscimo",
+        "total": "15.756,14"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 228,
+   "hoteis": [
+    {
+     "cidade": "Buenos Aires · Montserrat",
+     "nome": "M Concept Hotel by Unique",
+     "noites": 2,
+     "checkin": "28/08 (15h)",
+     "checkout": "30/08 (11h)",
+     "regime": "Só hospedagem (sem café da manhã)",
+     "quarto": "Duplo",
+     "descricao": "Hotel moderno a 300 m da Plaza de Mayo e do centro histórico, a 1 km do Obelisco e a 1,3 km do Teatro Colón. Quartos com ar-condicionado, cofre, TV a cabo, Wi-Fi grátis e banheiro com banheira. Recepção 24 horas e metrô a 3 quadras.",
+     "fotos": [
+      "https://media.omnibees.com/Images/8771/Property/1200727.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200728.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200733.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200736.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200979.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200726.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200982.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200984.jpg",
+      "https://media.omnibees.com/Images/8771/Property/5243197.jpeg"
+     ]
+    },
+    {
+     "cidade": "El Calafate",
+     "nome": "Rochester Calafate",
+     "noites": 2,
+     "checkin": "30/08 (11h)",
+     "checkout": "01/09 (11h)",
+     "regime": "Café da manhã",
+     "quarto": "Padrão",
+     "descricao": "Hotel na Avenida Libertador, a principal de El Calafate, a uns 2,5 km do centro, num terreno de 10.000 m² perto da Baía Redonda e com vista pro Lago Argentino. Quartos espaçosos com janelões e café da manhã crioulo com mate, doces caseiros e pães artesanais.",
+     "fotos": [
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_a_901.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_a_012.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_a_911.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_l_003.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_l_906.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_l_908.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_r_909.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_r_914.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_ro_042.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_ro_014.jpg",
+      "https://photos.hotelbeds.com/giata/xl/10/106514/106514a_hb_ro_010.jpg"
+     ]
+    },
+    {
+     "cidade": "Ushuaia · Tierra del Fuego",
+     "nome": "Altos Ushuaia Hotel & Restó",
+     "noites": 2,
+     "checkin": "01/09 (14h)",
+     "checkout": "03/09 (10h)",
+     "regime": "Café da manhã",
+     "quarto": "Standard Duplo com vista pra floresta",
+     "descricao": "Hotel cercado pela floresta patagônica, a uns 3 km do centro de Ushuaia, com vista pra baía e pras montanhas. Quartos com design contemporâneo, móveis de madeira, TV de tela plana e janelões. Tem restaurante, bar e Wi-Fi.",
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/18515B47F81046850E7A9AD144620A45.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/d0f76387.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/54aecb5a.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/3455eb43.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/af51f131.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/4f1a5bd0.jpg"
+     ]
+    }
+   ],
+   "hoteisAviso": "Em Buenos Aires a diária é só hospedagem (sem café da manhã); em El Calafate e em Ushuaia o café da manhã está incluso.",
+   "rota": [
+    {
+     "n": 1,
+     "nome": "Buenos Aires",
+     "lat": -34.6083,
+     "lng": -58.3712,
+     "quando": "28 a 30/08",
+     "noites": 2,
+     "txt": "M Concept Hotel, perto da Plaza de Mayo"
+    },
+    {
+     "n": 2,
+     "nome": "El Calafate",
+     "lat": -50.3379,
+     "lng": -72.2648,
+     "quando": "30/08 a 01/09",
+     "noites": 2,
+     "txt": "Rochester Calafate"
+    },
+    {
+     "n": 3,
+     "nome": "Glaciar Perito Moreno",
+     "lat": -50.4967,
+     "lng": -73.1377,
+     "quando": "Em El Calafate",
+     "noites": 0,
+     "txt": "Dia inteiro nas passarelas"
+    },
+    {
+     "n": 4,
+     "nome": "Ushuaia",
+     "lat": -54.8019,
+     "lng": -68.303,
+     "quando": "01 a 03/09",
+     "noites": 2,
+     "txt": "Altos Ushuaia Hotel & Restó"
+    },
+    {
+     "n": 5,
+     "nome": "Parque Nacional Tierra del Fuego",
+     "lat": -54.8378,
+     "lng": -68.5428,
+     "quando": "Em Ushuaia",
+     "noites": 0,
+     "txt": "Passeio regular"
+    }
+   ]
   }
  ]
 }
