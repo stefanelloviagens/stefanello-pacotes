@@ -57875,6 +57875,225 @@
     ]
    },
    "cod": 230
+  },
+  {
+   "slug": "jericoacoara-vila-dadiva-jeri-23-a-30-ago-6-adultos",
+   "destino": "Jericoacoara",
+   "titulo": "Jericoacoara na Vila Dádiva Jeri: 7 noites com café da manhã para 3 casais",
+   "chamada": "Sete noites em Jeri numa pousada nova, a uns 15 minutos a pé da praia e da praça, com café da manhã e voos da GOL saindo de Porto Alegre.",
+   "black": false,
+   "selo": "",
+   "foto": "https://images.unsplash.com/photo-1636651746051-d8dfe189d618?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 6,
+   "pessoasTxt": "adultos (3 casais)",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-08-23",
+   "volta": "2027-08-30",
+   "idaTxt": "seg, 23 de ago",
+   "voltaTxt": "seg, 30 de ago",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "7 noites na Vila Dádiva Jeri, quarto Casal Clássico (café da manhã)"
+    ],
+    [
+     "🧳",
+     "Mala de mão de até 12 kg e item pessoal"
+    ],
+    [
+     "🤝",
+     "Check-in e suporte durante toda a viagem"
+    ]
+   ],
+   "pix": "6.500,00",
+   "parcelas": 10,
+   "parcela": "678,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-11",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 23 de ago",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h15",
+     "bagagem": [
+      "1 mala de mão de até 12 kg",
+      "1 item pessoal (mochila ou bolsa)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/08",
+        "hora": "04:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/08",
+        "hora": "06:50",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1241",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "23/08",
+        "hora": "08:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "23/08",
+        "hora": "12:10",
+        "iata": "JJD",
+        "cidade": "Jericoacoara",
+        "aeroporto": "Aeroporto de Jericoacoara"
+       },
+       "voo": "G3 1646",
+       "duracao": "3h25"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h55 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 30 de ago",
+     "cia": "GOL",
+     "resumo": "2 conexões (Guarulhos e Galeão) · 10h55",
+     "bagagem": [
+      "1 mala de mão de até 12 kg",
+      "1 item pessoal (mochila ou bolsa)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/08",
+        "hora": "12:50",
+        "iata": "JJD",
+        "cidade": "Jericoacoara",
+        "aeroporto": "Aeroporto de Jericoacoara"
+       },
+       "chegada": {
+        "data": "30/08",
+        "hora": "16:25",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1687",
+       "duracao": "3h35"
+      },
+      {
+       "saida": {
+        "data": "30/08",
+        "hora": "18:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "30/08",
+        "hora": "19:45",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1378",
+       "duracao": "1h05"
+      },
+      {
+       "saida": {
+        "data": "30/08",
+        "hora": "21:35",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "30/08",
+        "hora": "23:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2092",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h15 em Guarulhos",
+      "Espera de 1h50 no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Vila Dádiva Jeri",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "23/08 (a partir das 14h)",
+    "checkout": "30/08 (até 12h)",
+    "destaque": "🌴 Pousada nova e arejada, a uns 15 minutos a pé da praia e da praça de Jeri",
+    "endereco": "Rua Manoel Vicente · Jericoacoara (CE)",
+    "mapa": "Vila Dádiva Jeri, Rua Manoel Vicente, Jijoca de Jericoacoara CE",
+    "descricao": "Pousada nova e bem cuidada em Jericoacoara, a cerca de 1 km do centrinho (uns 13 a 15 minutos a pé da praia e da praça principal). Tem piscina, deck, jardim, serviço de massagem e Wi-Fi nas áreas comuns, com café da manhã em buffet incluso. Os hóspedes elogiam a limpeza, o atendimento e o café da manhã.",
+    "fotos": [
+     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/bfa83b94.jpg",
+     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/41ae8022.jpg",
+     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/cb485a1a.jpg",
+     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/w1018h683x0y0-cfea9e84.jpg",
+     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/e1eb1202.jpg"
+    ],
+    "quarto": {
+     "nome": "Casal Clássico",
+     "descricao": "Quarto de casal com ar-condicionado e banheiro privativo, café da manhã incluso.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Banheiro privativo",
+      "Wi-Fi"
+     ],
+     "fotos": [
+      "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/w1018h683x0y0-cfea9e84.jpg"
+     ]
+    }
+   },
+   "servicos": [],
+   "pagamento": {
+    "outras": [
+     {
+      "icone": "👫",
+      "nome": "Por casal",
+      "resumo": "R$ 6.500,00 no PIX ou 10x de R$ 678,00 no cartão (total R$ 6.780,00)",
+      "texto": "Valor para 2 pessoas no mesmo quarto. O grupo tem 3 casais: total de R$ 19.500,00 no PIX."
+     },
+     {
+      "icone": "🙋",
+      "nome": "Por pessoa",
+      "resumo": "R$ 3.250,00 no PIX ou 10x de R$ 339,00 no cartão (total R$ 3.390,00)",
+      "texto": "Cada pessoa pode pagar a sua parte separadamente, no PIX ou no cartão."
+     }
+    ],
+    "info": [
+     "Transfer do aeroporto de Jericoacoara até a pousada não incluso (cerca de 1 hora de estrada).",
+     "Valores sujeitos a disponibilidade até a emissão."
+    ]
+   },
+   "cod": 231,
+   "inicial": false,
+   "precoUnid": "por casal"
   }
  ]
 }
