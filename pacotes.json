@@ -55821,6 +55821,522 @@
    },
    "cod": 226,
    "inicial": true
+  },
+  {
+   "slug": "patagonia-buenos-aires-e-ushuaia-tierra-del-fuego-28-ago-a-4-set",
+   "destino": "Buenos Aires e Ushuaia",
+   "titulo": "Patagônia: Buenos Aires + Ushuaia, o Fim do Mundo, com Parque Nacional Tierra del Fuego",
+   "chamada": "Três noites em Buenos Aires, perto da Plaza de Mayo, e três noites em Ushuaia com vista pro Canal Beagle, com voos da Aerolíneas saindo de Porto Alegre, transfers, city tour e passeio ao Parque Nacional Tierra del Fuego com ingresso.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "foto": "39485112",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 6,
+   "ida": "2027-08-28",
+   "volta": "2027-09-04",
+   "idaTxt": "sáb, 28 de ago",
+   "voltaTxt": "sáb, 4 de set",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Aerolíneas Argentinas saindo de Porto Alegre)"
+    ],
+    [
+     "🏙️",
+     "3 noites em Buenos Aires no M Concept Hotel, a 300 m da Plaza de Mayo (só hospedagem)"
+    ],
+    [
+     "🏔️",
+     "3 noites em Ushuaia no Altos Ushuaia Hotel & Restó, com vista pra baía (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfers aeroporto / hotel / aeroporto em Buenos Aires e em Ushuaia"
+    ],
+    [
+     "🇦🇷",
+     "City tour em Buenos Aires"
+    ],
+    [
+     "🌲",
+     "Passeio ao Parque Nacional Tierra del Fuego com ingresso"
+    ]
+   ],
+   "pix": "13.182,83",
+   "parcelas": 10,
+   "parcela": "1.405,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-11",
+   "inicial": true,
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1MzA1NjZ8MBta5MszBMPMjeLX6KYk_q4",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 28 de ago",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "Voo direto · 1h55",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/08",
+        "hora": "08:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/08",
+        "hora": "10:40",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "AR 1231",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Buenos Aires → Ushuaia",
+     "data": "ter, 31 de ago",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "1 escala em El Calafate (mesmo voo) · 5h30",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "31/08",
+        "hora": "11:25",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "31/08",
+        "hora": "14:45",
+        "iata": "FTE",
+        "cidade": "El Calafate",
+        "aeroporto": "Aeroporto de El Calafate"
+       },
+       "voo": "AR 1898",
+       "duracao": "3h20"
+      },
+      {
+       "saida": {
+        "data": "31/08",
+        "hora": "14:45",
+        "iata": "FTE",
+        "cidade": "El Calafate",
+        "aeroporto": "Aeroporto de El Calafate"
+       },
+       "chegada": {
+        "data": "31/08",
+        "hora": "16:55",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "voo": "AR 1898",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Escala em El Calafate, sem troca de avião"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 3 de set",
+     "cia": "Aerolíneas Argentinas",
+     "resumo": "1 conexão em Buenos Aires (Aeroparque) · 13h40",
+     "bagagem": [
+      "1 mala de mão de até 10 kg"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/09",
+        "hora": "17:55",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "chegada": {
+        "data": "03/09",
+        "hora": "21:25",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "AR 1877",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "04/09",
+        "hora": "05:55",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "04/09",
+        "hora": "07:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AR 1230",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 8h30 no Aeroparque, durante a madrugada (das 21h25 às 5h55)"
+     ]
+    }
+   ],
+   "hotel": null,
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfers em Buenos Aires e em Ushuaia",
+     "quando": "28/08, 31/08 e 03/09",
+     "descricao": "Os traslados de chegada e saída nas duas cidades já estão incluídos, em serviço regular (compartilhado).",
+     "info": [
+      "Buenos Aires: Aeroparque → hotel (28/08) e hotel → Aeroparque (31/08)",
+      "Ushuaia: aeroporto → hotel (31/08) e hotel → aeroporto (03/09)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🇦🇷",
+     "nome": "City tour em Buenos Aires",
+     "quando": "Regular",
+     "descricao": "Passeio pelos principais pontos da cidade, como Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca e o Caminito, Puerto Madero, Recoleta e Palermo.",
+     "info": [
+      "Serviço regular (compartilhado)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/33534660/pexels-photo-33534660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32910336/pexels-photo-32910336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33126476/pexels-photo-33126476.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌲",
+     "nome": "Parque Nacional Tierra del Fuego",
+     "quando": "Regular · com ingresso",
+     "descricao": "O parque mais austral da Argentina, com bosques, lagos, montanhas nevadas e a Baía Lapataia, onde termina a Ruta 3.",
+     "info": [
+      "Ingresso do parque incluso",
+      "Serviço regular (compartilhado)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/21550613/pexels-photo-21550613.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/16232828/pexels-photo-16232828.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/36758116/pexels-photo-36758116.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "14.041,25",
+     "por": "13.182,83",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 1.404,13 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.041,25",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 2,
+        "valor": "7.020,63",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 3,
+        "valor": "4.680,42",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 4,
+        "valor": "3.510,31",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 5,
+        "valor": "2.808,25",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 6,
+        "valor": "2.340,21",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 7,
+        "valor": "2.005,89",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 8,
+        "valor": "1.755,16",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 9,
+        "valor": "1.560,14",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 10,
+        "valor": "1.404,13",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.340,21 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.041,25",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 2,
+        "valor": "7.020,63",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 3,
+        "valor": "4.680,42",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 4,
+        "valor": "3.510,31",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 5,
+        "valor": "2.808,25",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 6,
+        "valor": "2.340,21",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 7,
+        "valor": "2.046,01",
+        "obs": "com acréscimo",
+        "total": "14.322,08"
+       },
+       {
+        "n": 8,
+        "valor": "1.799,04",
+        "obs": "com acréscimo",
+        "total": "14.392,28"
+       },
+       {
+        "n": 9,
+        "valor": "1.606,94",
+        "obs": "com acréscimo",
+        "total": "14.462,49"
+       },
+       {
+        "n": 10,
+        "valor": "1.453,27",
+        "obs": "com acréscimo",
+        "total": "14.532,69"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.340,21 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.041,25",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 2,
+        "valor": "7.020,63",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 3,
+        "valor": "4.680,42",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 4,
+        "valor": "3.510,31",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 5,
+        "valor": "2.808,25",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       },
+       {
+        "n": 6,
+        "valor": "2.340,21",
+        "obs": "sem acréscimo",
+        "total": "14.041,25"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 227,
+   "hoteis": [
+    {
+     "cidade": "Buenos Aires · Montserrat",
+     "nome": "M Concept Hotel by Unique",
+     "noites": 3,
+     "checkin": "28/08 (15h)",
+     "checkout": "31/08 (11h)",
+     "regime": "Só hospedagem (sem café da manhã)",
+     "quarto": "Duplo",
+     "descricao": "Hotel moderno a 300 m da Plaza de Mayo e do centro histórico, a 1 km do Obelisco e a 1,3 km do Teatro Colón. Quartos com ar-condicionado, cofre, TV a cabo, Wi-Fi grátis e banheiro com banheira. Recepção 24 horas e metrô a 3 quadras.",
+     "fotos": [
+      "https://media.omnibees.com/Images/8771/Property/1200727.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200728.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200733.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200736.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200979.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200726.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200982.jpg",
+      "https://media.omnibees.com/Images/8771/Property/1200984.jpg",
+      "https://media.omnibees.com/Images/8771/Property/5243197.jpeg"
+     ]
+    },
+    {
+     "cidade": "Ushuaia · Tierra del Fuego",
+     "nome": "Altos Ushuaia Hotel & Restó",
+     "noites": 3,
+     "checkin": "31/08 (14h)",
+     "checkout": "03/09 (10h)",
+     "regime": "Café da manhã",
+     "quarto": "Standard Duplo com vista pra floresta",
+     "descricao": "Hotel cercado pela floresta patagônica, a uns 3 km do centro de Ushuaia, com vista pra baía e pras montanhas. Quartos com design contemporâneo, móveis de madeira, TV de tela plana e janelões. Tem restaurante, bar e Wi-Fi.",
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/18515B47F81046850E7A9AD144620A45.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/d0f76387.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/54aecb5a.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/3455eb43.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/af51f131.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/4f1a5bd0.jpg"
+     ]
+    }
+   ],
+   "hoteisAviso": "Em Buenos Aires a diária é só hospedagem (sem café da manhã); em Ushuaia o café da manhã está incluso.",
+   "rota": [
+    {
+     "n": 1,
+     "nome": "Buenos Aires",
+     "lat": -34.6083,
+     "lng": -58.3712,
+     "quando": "28 a 31/08",
+     "noites": 3,
+     "txt": "M Concept Hotel, perto da Plaza de Mayo"
+    },
+    {
+     "n": 2,
+     "nome": "El Calafate",
+     "lat": -50.2803,
+     "lng": -72.0533,
+     "quando": "31/08",
+     "noites": 0,
+     "txt": "Escala do voo pra Ushuaia"
+    },
+    {
+     "n": 3,
+     "nome": "Ushuaia",
+     "lat": -54.8019,
+     "lng": -68.303,
+     "quando": "31/08 a 03/09",
+     "noites": 3,
+     "txt": "Altos Ushuaia Hotel & Restó"
+    },
+    {
+     "n": 4,
+     "nome": "Parque Nacional Tierra del Fuego",
+     "lat": -54.8378,
+     "lng": -68.5428,
+     "quando": "Em Ushuaia",
+     "noites": 0,
+     "txt": "Passeio com ingresso"
+    }
+   ]
   }
  ]
 }
