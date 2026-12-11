@@ -1,2 +1,7 @@
-patagonia-228-1.html patagonia-228_1.png
-# 1797003468
+ads-patagonia/feed.html ads-patagonia-228_feed.png 1350
+ads-patagonia/story.html ads-patagonia-228_story.png 1920
+ads-patagonia/car1.html ads-patagonia-228_car1.png 1080
+ads-patagonia/car2.html ads-patagonia-228_car2.png 1080
+ads-patagonia/car3.html ads-patagonia-228_car3.png 1080
+ads-patagonia/car4.html ads-patagonia-228_car4.png 1080
+# 1797004594
