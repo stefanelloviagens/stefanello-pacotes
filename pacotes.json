@@ -55362,6 +55362,453 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "slug": "porto-de-galinhas-beach-class-muro-alto-recife-olinda-maragogi-carneiros-cabo-1-a-8-mai",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas no Beach Class Muro Alto + City Tour Recife e Olinda, Maragogi, Carneiros e Cabo",
+   "chamada": "Sete noites em Muro Alto, num condomínio com uma das maiores piscinas do país, com café da manhã, transfer e 4 passeios: Recife e Olinda, Maragogi, Praia dos Carneiros e Cabo de Santo Agostinho.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-05-01",
+   "volta": "2027-05-08",
+   "idaTxt": "sáb, 1 de mai",
+   "voltaTxt": "sáb, 8 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Beach Class Muro Alto by AFT, apto Studio Duplo (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour Recife e Olinda"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌴",
+     "Passeio à Praia dos Carneiros"
+    ],
+    [
+     "⛰️",
+     "Passeio ao Cabo de Santo Agostinho"
+    ]
+   ],
+   "pix": "8.188,38",
+   "parcelas": 10,
+   "parcela": "878,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-10",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1Mjc4NTR8MC1GO00uu9OPsBRqwZKEZKY",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 1 de mai",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "01/05",
+        "hora": "06:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "01/05",
+        "hora": "07:50",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1241",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "01/05",
+        "hora": "09:00",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "01/05",
+        "hora": "12:10",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1586",
+       "duracao": "3h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 8 de mai",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "08/05",
+        "hora": "10:05",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "08/05",
+        "hora": "13:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1615",
+       "duracao": "3h25"
+      },
+      {
+       "saida": {
+        "data": "08/05",
+        "hora": "14:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "08/05",
+        "hora": "16:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1280",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h25 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Beach Class Muro Alto by AFT",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "01/05 (14h)",
+    "checkout": "08/05 (12h)",
+    "endereco": "Praia de Muro Alto · Ipojuca (PE)",
+    "descricao": "Condomínio pé na areia em Muro Alto, a uns 10 minutos do centrinho de Porto de Galinhas, com uma das maiores piscinas do país (3.300 m²). Tem recepção 24h, restaurante, bar do lobby, jacuzzi, sauna seca e a vapor, academia, quadra de vôlei de areia, salão de jogos, kids club, equipe de recreação, spa e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/12286/Property/978635.png",
+     "https://media.omnibees.com/Images/12286/Property/606009.jpg",
+     "https://media.omnibees.com/Images/12286/Property/606010.jpg",
+     "https://media.omnibees.com/Images/12286/Property/606012.jpg",
+     "https://media.omnibees.com/Images/12286/Property/606014.jpg",
+     "https://media.omnibees.com/Images/12286/Property/606015.jpg",
+     "https://media.omnibees.com/Images/12286/Property/606016.jpg",
+     "https://media.omnibees.com/Images/12286/Property/606021.jpg",
+     "https://media.omnibees.com/Images/12286/Property/978410.jpg",
+     "https://media.omnibees.com/Images/12286/Property/1425117.jpeg"
+    ],
+    "quarto": {
+     "nome": "Studio Duplo",
+     "descricao": "Studio Duplo com café da manhã incluído.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "destaque": "🏊 Uma das maiores piscinas do país, com 3.300 m², na praia de Muro Alto",
+    "mapa": "Beach Class Muro Alto, Ipojuca PE"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour Recife e Olinda",
+     "quando": "Segunda a sábado",
+     "descricao": "Centro histórico de Recife e as ladeiras coloridas de Olinda, patrimônio da humanidade.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Diário",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Maré: semana boa. Melhores manhãs 04/05 (0,15 m às 8h25), 05/05 (0,10 m às 9h01), 06/05 (0,09 m às 9h37) e 07/05 (0,12 m às 10h15). O dia é combinado com o receptivo"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌴",
+     "nome": "Praia dos Carneiros",
+     "quando": "Diário",
+     "descricao": "Uma das praias mais bonitas do Brasil, com a famosa capelinha de São Benedito à beira-mar.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛰️",
+     "nome": "Cabo de Santo Agostinho",
+     "quando": "Segunda a sexta",
+     "descricao": "Praias como Calhetas e Gaibu e mirantes históricos no litoral sul de Pernambuco.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.774,45",
+     "por": "8.188,38",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 877,45 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.774,45",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 2,
+        "valor": "4.387,23",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 3,
+        "valor": "2.924,82",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 4,
+        "valor": "2.193,61",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 5,
+        "valor": "1.754,89",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 6,
+        "valor": "1.462,41",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 7,
+        "valor": "1.253,49",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 8,
+        "valor": "1.096,81",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 9,
+        "valor": "974,94",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 10,
+        "valor": "877,45",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.462,41 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.774,45",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 2,
+        "valor": "4.387,23",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 3,
+        "valor": "2.924,82",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 4,
+        "valor": "2.193,61",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 5,
+        "valor": "1.754,89",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 6,
+        "valor": "1.462,41",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 7,
+        "valor": "1.278,56",
+        "obs": "com acréscimo",
+        "total": "8.949,94"
+       },
+       {
+        "n": 8,
+        "valor": "1.124,23",
+        "obs": "com acréscimo",
+        "total": "8.993,81"
+       },
+       {
+        "n": 9,
+        "valor": "1.004,19",
+        "obs": "com acréscimo",
+        "total": "9.037,68"
+       },
+       {
+        "n": 10,
+        "valor": "908,16",
+        "obs": "com acréscimo",
+        "total": "9.081,56"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.462,41 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.774,45",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 2,
+        "valor": "4.387,23",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 3,
+        "valor": "2.924,82",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 4,
+        "valor": "2.193,61",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 5,
+        "valor": "1.754,89",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       },
+       {
+        "n": 6,
+        "valor": "1.462,41",
+        "obs": "sem acréscimo",
+        "total": "8.774,45"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 226,
+   "inicial": true
   }
  ]
 }
