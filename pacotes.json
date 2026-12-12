@@ -57880,8 +57880,8 @@
   {
    "slug": "jericoacoara-vila-dadiva-jeri-23-a-30-ago-6-adultos",
    "destino": "Jericoacoara",
-   "titulo": "Jericoacoara no Hotel Jeri: 7 noites com café da manhã para 3 casais",
-   "chamada": "Sete noites em Jeri num hotel perto da Praia da Malhada e a uns 10 minutos a pé da praça e da Duna do Pôr do Sol, com café da manhã e voos da GOL saindo de Porto Alegre.",
+   "titulo": "Jericoacoara na Pousada Casa do Angelo: 7 noites com café da manhã para 6 pessoas",
+   "chamada": "Sete noites em Jeri numa pousada aconchegante a uns 200 m do centrinho, perto da Praia da Malhada e a uns 10 minutos a pé da Duna do Pôr do Sol, com piscina, café da manhã e voos da GOL saindo de Porto Alegre.",
    "black": false,
    "selo": "",
    "foto": "https://images.unsplash.com/photo-1636651746051-d8dfe189d618?auto=format&fit=crop&w=1600&q=80",
@@ -57901,7 +57901,7 @@
     ],
     [
      "🏨",
-     "7 noites no Hotel Jeri: 1 quarto Standard Couple e 2 quartos Twin Standard (café da manhã)"
+     "7 noites na Pousada Casa do Angelo: 2 apartamentos de 31 m², cada um com 1 cama de casal e 3 camas de solteiro (café da manhã)"
     ],
     [
      "🧳",
@@ -58042,42 +58042,50 @@
     }
    ],
    "hotel": {
-    "nome": "Hotel Jeri",
+    "nome": "Pousada Casa do Angelo",
     "regime": "Café da manhã",
     "noites": 7,
     "checkin": "23/08",
     "checkout": "30/08",
-    "destaque": "🌅 Perto da Praia da Malhada e a uns 10 minutos a pé da praça e da Duna do Pôr do Sol",
-    "endereco": "Rua das Dunas, 77 · Jericoacoara (CE)",
-    "mapa": "Hotel Jeri, Rua das Dunas 77, Jericoacoara CE",
-    "descricao": "Hotel bem localizado em Jeri, perto do centrinho mas sem o barulho da rua principal. Tem duas piscinas, recepção 24 horas, Wi-Fi grátis e café da manhã incluso, servido das 7h às 10h, com tapioca e omelete feitos na hora. Os hóspedes elogiam a localização, o atendimento e o café da manhã.",
+    "destaque": "🌅 A uns 200 m do centrinho, perto da Praia da Malhada e a 10 minutos a pé da Duna do Pôr do Sol",
+    "endereco": "Jericoacoara (CE) · a uns 200 m do centro da vila",
+    "mapa": "Pousada Casa do Angelo, Jericoacoara CE",
+    "descricao": "Pousada charmosa e tranquila em Jeri, num jardim cheio de verde, a poucos passos do centrinho. Tem piscina com espreguiçadeiras, redes, terraço, biblioteca, salão de jogos, churrasqueira e Wi-Fi grátis nas áreas comuns. O café da manhã é servido todos os dias, com frutas e itens caseiros. Bicicletas e transfer do aeroporto disponíveis com custo à parte.",
     "fotos": [
-     "https://ak-d.tripcdn.com/images/0224s12000kzr77i8E74F_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0222312000kzr77hl4FE1_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0221e12000apb0aqa1B66_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0223c12000twf18jfA0B8_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0220k12000kzr78jt4FD5_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0581f12000u51i1qj1067_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0222912000lpz60kx6A5E_R_960_660_R5_D.jpg",
-     "https://ak-d.tripcdn.com/images/0223s12000lpz63jf37B0_R_960_660_R5_D.jpg",
-     "https://ak-d.tripcdn.com/images/0223v12000kzr72zr598A_Z_1280_853_R50_Q90.jpg",
-     "https://ak-d.tripcdn.com/images/0580e12000n6083b8F605_Z_1280_853_R50_Q90.jpg"
+     "https://media.staticontent.com/media/pictures/9a2afef2-8fa9-4303-8a27-a5cd262511be/1280x720",
+     "https://media.staticontent.com/media/pictures/b17da77d-25ef-4944-b888-84c71587cbea/1280x720",
+     "https://media.staticontent.com/media/pictures/111cfc49-a17a-49dc-9546-d9b8bb6a93ec/1280x720",
+     "https://media.staticontent.com/media/pictures/6243d631-a3a1-4860-bbe0-09b3b4e24a4f/1280x720",
+     "https://media.staticontent.com/media/pictures/49f2d48d-b665-43d1-8242-adfc79365d85/1280x720",
+     "https://media.staticontent.com/media/pictures/060a5fb5-6543-4716-a3d5-52925bbe8e66/1280x720",
+     "https://media.staticontent.com/media/pictures/3c13d712-ae24-49c2-b67d-195f0f37d55a/1280x720",
+     "https://media.staticontent.com/media/pictures/fac8fd2a-4d7c-4089-bf1f-7ea744fabd57/1280x720",
+     "https://media.staticontent.com/media/pictures/d5d5ec3a-743e-4067-b283-d3eda13dfe5e/1280x720",
+     "https://media.staticontent.com/media/pictures/61fbc5eb-f417-4f0e-8059-a5bbbd7d2e4b/1280x720",
+     "https://media.staticontent.com/media/pictures/99c723b9-5e8b-44f5-a01e-64a27b9d8de4/1280x720",
+     "https://media.staticontent.com/media/pictures/cd4687e8-9f88-4d84-a79e-43428e6ead5e/1280x720"
     ],
     "quarto": {
-     "nome": "1 Standard Couple + 2 Twin Standard",
-     "descricao": "Um quarto de casal (Standard Couple) e dois quartos Twin Standard, com ar-condicionado, TV, frigobar e banheiro privativo.",
+     "nome": "2 Apartamentos (nº 05 a 08) · 31 m² cada",
+     "descricao": "São 2 apartamentos iguais para o grupo de 6. Cada apartamento tem 31 m² e 4 camas: 1 cama de casal e 3 camas de solteiro, com pátio e vista para o jardim. No total ficam 2 camas de casal e 6 de solteiro, então todo mundo dorme confortável e ainda sobra cama. Não há berço nem cama extra dobrável.",
      "comodidades": [
-      "Ar-condicionado",
-      "TV",
-      "Frigobar",
-      "Banheiro privativo",
-      "Wi-Fi"
+      "🛏️ 1 cama de casal + 3 de solteiro (por apartamento)",
+      "📐 31 m² com pátio e vista pro jardim",
+      "❄️ Ar-condicionado",
+      "📺 Smart TV 32\"",
+      "🧊 Minibar (com alguns itens grátis)",
+      "🚿 Banheiro privativo com toalhas e barra de apoio",
+      "🔐 Cofre",
+      "🧹 Arrumação diária",
+      "📶 Wi-Fi grátis"
      ],
      "fotos": [
-      "https://pacotes.stefanelloviagens.com.br/fotos/hotel-jeri-couple.jpg",
-      "https://ak-d.tripcdn.com/images/0226o12000kyu9w8c3A79_R_960_660_R5_D.jpg",
-      "https://pacotes.stefanelloviagens.com.br/fotos/hotel-jeri-twin.jpg",
-      "https://ak-d.tripcdn.com/images/0225312000k6kqnxlACBC_R_960_660_R5_D.jpg"
+      "https://media.staticontent.com/media/pictures/08058fe6-ef2a-4e10-8c75-276e1ed5d37c/1280x720",
+      "https://media.staticontent.com/media/pictures/2a318973-18f8-4f04-b52d-632e9bac6434/1280x720",
+      "https://media.staticontent.com/media/pictures/56d25bc6-2b05-4335-9dab-9a0a0f37cf1e/1280x720",
+      "https://media.staticontent.com/media/pictures/845ff3d5-76ca-4664-b344-98ad2f0a2ccb/1280x720",
+      "https://media.staticontent.com/media/pictures/3e900ed3-33ec-43ef-9b71-d5a42ff6b914/1280x720",
+      "https://media.staticontent.com/media/pictures/57496c80-64f5-4fda-9252-2277cfa8a596/1280x720"
      ]
     }
    },
@@ -58088,7 +58096,7 @@
       "icone": "👫",
       "nome": "Por casal",
       "resumo": "R$ 6.500,00 no PIX ou 10x de R$ 678,00 no cartão (total R$ 6.780,00)",
-      "texto": "Valor para 2 pessoas no mesmo quarto."
+      "texto": "Valor para 2 pessoas (cada casal fica dividindo o apartamento com mais um casal)."
      },
      {
       "icone": "🙋",
@@ -58098,7 +58106,7 @@
      }
     ],
     "info": [
-     "Transfer do aeroporto de Jericoacoara até a pousada não incluso (cerca de 1 hora de estrada).",
+     "Transfer do aeroporto de Jericoacoara até a pousada não incluso (cerca de 1 hora de estrada; a pousada oferece com custo à parte).",
      "Valores sujeitos a disponibilidade até a emissão."
     ]
    },
