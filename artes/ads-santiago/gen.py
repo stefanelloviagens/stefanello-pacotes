@@ -11,7 +11,7 @@ open('feed.html','w').write(page(39436814,fb,None,HS=84,BOT=90))
 st='<div class="pill">❄️ Temporada de neve 2027</div><h1>Neve em Santiago com <span>voo direto</span> de POA</h1>'+it('⛄','Parque Farellones')+it('⛷️','Ski Day no Valle Nevado')+it('🏙️','City tour e transfers inclusos')+PRICE
 open('story.html','w').write(page(38347828,st,None,W=1080,H=1920,BOT=330,HS=100).replace('top:56px','top:140px'))
 cards=[
- (39436814,'<div class="pill">1 · Voo direto</div><h1>Porto Alegre → <span>Santiago</span> em 3h</h1><p class="lead">LATAM sem conexão, ida no fim da tarde e volta no início da tarde</p>'),
+ (29423321,'<div class="pill">1 · Voo direto</div><h1>Porto Alegre → <span>Santiago</span> em 3h</h1><p class="lead">LATAM sem conexão, ida no fim da tarde e volta no início da tarde</p>'),
  (30097424,'<div class="pill">2 · Neve</div><h1>Farellones + <span>Ski Day no Valle Nevado</span></h1><p class="lead">Dois dias na neve: não precisa saber esquiar</p>'),
  (37309391,'<div class="pill">3 · Santiago</div><h1>City tour e <span>7 noites</span> em Providencia</h1><p class="lead">Studio com cozinha, perto do Costanera Center</p>'),
  (33606787,'<h1>Escolhe a <span>tua data</span></h1>'+PRICE),

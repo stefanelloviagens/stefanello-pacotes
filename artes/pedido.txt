@@ -1,7 +1,2 @@
-ads-santiago/feed.html ads-santiago_feed.png 1350
-ads-santiago/story.html ads-santiago_story.png 1920
 ads-santiago/car1.html ads-santiago_car1.png 1080
-ads-santiago/car2.html ads-santiago_car2.png 1080
-ads-santiago/car3.html ads-santiago_car3.png 1080
-ads-santiago/car4.html ads-santiago_car4.png 1080
-# 1797034622
+# 1797034715
