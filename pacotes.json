@@ -57880,8 +57880,8 @@
   {
    "slug": "jericoacoara-vila-dadiva-jeri-23-a-30-ago-6-adultos",
    "destino": "Jericoacoara",
-   "titulo": "Jericoacoara na Vila Dádiva Jeri: 7 noites com café da manhã para 3 casais",
-   "chamada": "Sete noites em Jeri numa pousada nova, a uns 15 minutos a pé da praia e da praça, com café da manhã e voos da GOL saindo de Porto Alegre.",
+   "titulo": "Jericoacoara no Hotel Jeri: 7 noites com café da manhã para 3 casais",
+   "chamada": "Sete noites em Jeri num hotel perto da Praia da Malhada e a uns 10 minutos a pé da praça e da Duna do Pôr do Sol, com café da manhã e voos da GOL saindo de Porto Alegre.",
    "black": false,
    "selo": "",
    "foto": "https://images.unsplash.com/photo-1636651746051-d8dfe189d618?auto=format&fit=crop&w=1600&q=80",
@@ -57901,7 +57901,7 @@
     ],
     [
      "🏨",
-     "7 noites na Vila Dádiva Jeri, quarto Casal Clássico (café da manhã)"
+     "7 noites no Hotel Jeri: 1 quarto Standard Couple e 2 quartos Twin Standard (café da manhã)"
     ],
     [
      "🧳",
@@ -58042,34 +58042,36 @@
     }
    ],
    "hotel": {
-    "nome": "Vila Dádiva Jeri",
+    "nome": "Hotel Jeri",
     "regime": "Café da manhã",
     "noites": 7,
-    "checkin": "23/08 (a partir das 14h)",
-    "checkout": "30/08 (até 12h)",
-    "destaque": "🌴 Pousada nova e arejada, a uns 15 minutos a pé da praia e da praça de Jeri",
-    "endereco": "Rua Manoel Vicente · Jericoacoara (CE)",
-    "mapa": "Vila Dádiva Jeri, Rua Manoel Vicente, Jijoca de Jericoacoara CE",
-    "descricao": "Pousada nova e bem cuidada em Jericoacoara, a cerca de 1 km do centrinho (uns 13 a 15 minutos a pé da praia e da praça principal). Tem piscina, deck, jardim, serviço de massagem e Wi-Fi nas áreas comuns, com café da manhã em buffet incluso. Os hóspedes elogiam a limpeza, o atendimento e o café da manhã.",
+    "checkin": "23/08",
+    "checkout": "30/08",
+    "destaque": "🌅 Perto da Praia da Malhada e a uns 10 minutos a pé da praça e da Duna do Pôr do Sol",
+    "endereco": "Rua das Dunas, 77 · Jericoacoara (CE)",
+    "mapa": "Hotel Jeri, Rua das Dunas 77, Jericoacoara CE",
+    "descricao": "Hotel bem localizado em Jeri, perto do centrinho mas sem o barulho da rua principal. Tem duas piscinas, recepção 24 horas, Wi-Fi grátis e café da manhã incluso, servido das 7h às 10h, com tapioca e omelete feitos na hora. Os hóspedes elogiam a localização, o atendimento e o café da manhã.",
     "fotos": [
-     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/bfa83b94.jpg",
-     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/41ae8022.jpg",
-     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/cb485a1a.jpg",
-     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/w1018h683x0y0-cfea9e84.jpg",
-     "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/e1eb1202.jpg"
+     "https://images.trvl-media.com/lodging/10000000/9660000/9658800/9658772/b3278056.jpg",
+     "https://images.trvl-media.com/lodging/10000000/9660000/9658800/9658772/16ae271c.jpg",
+     "https://images.trvl-media.com/lodging/10000000/9660000/9658800/9658772/cab5122c.jpg",
+     "https://pacotes.stefanelloviagens.com.br/fotos/hotel-jeri-couple.jpg",
+     "https://pacotes.stefanelloviagens.com.br/fotos/hotel-jeri-twin.jpg"
     ],
     "quarto": {
-     "nome": "Casal Clássico",
-     "descricao": "Quarto de casal com ar-condicionado e banheiro privativo, café da manhã incluso.",
+     "nome": "1 Standard Couple + 2 Twin Standard",
+     "descricao": "Um quarto de casal (Standard Couple) e dois quartos Twin Standard, com ar-condicionado, TV, frigobar e banheiro privativo.",
      "comodidades": [
       "Ar-condicionado",
+      "TV",
+      "Frigobar",
       "Banheiro privativo",
       "Wi-Fi"
      ],
      "fotos": [
-      "https://pacotes.stefanelloviagens.com.br/fotos/vila-dadiva-quarto-1.jpg",
-      "https://pacotes.stefanelloviagens.com.br/fotos/vila-dadiva-quarto-2.jpg",
-      "https://images.trvl-media.com/lodging/129000000/128890000/128887800/128887717/w1018h683x0y0-cfea9e84.jpg"
+      "https://pacotes.stefanelloviagens.com.br/fotos/hotel-jeri-couple.jpg",
+      "https://pacotes.stefanelloviagens.com.br/fotos/hotel-jeri-twin.jpg",
+      "https://images.trvl-media.com/lodging/10000000/9660000/9658800/9658772/cab5122c.jpg"
      ]
     }
    },
