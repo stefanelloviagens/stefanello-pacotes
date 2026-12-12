@@ -57912,9 +57912,9 @@
      "Check-in e suporte durante toda a viagem"
     ]
    ],
-   "pix": "6.500,00",
+   "pix": "3.250,00",
    "parcelas": 10,
-   "parcela": "678,00",
+   "parcela": "339,00",
    "outrasDatas": "",
    "publicado": "2026-12-11",
    "orcamento": "",
@@ -58093,12 +58093,6 @@
    "pagamento": {
     "outras": [
      {
-      "icone": "👫",
-      "nome": "Por casal",
-      "resumo": "R$ 6.500,00 no PIX ou 10x de R$ 678,00 no cartão (total R$ 6.780,00)",
-      "texto": "Valor para 2 pessoas."
-     },
-     {
       "icone": "🙋",
       "nome": "Por pessoa",
       "resumo": "R$ 3.250,00 no PIX ou 10x de R$ 339,00 no cartão (total R$ 3.390,00)",
@@ -58112,7 +58106,7 @@
    },
    "cod": 231,
    "inicial": false,
-   "precoUnid": "por casal"
+   "precoUnid": "por pessoa"
   },
   {
    "slug": "santiago-do-chile-1-semana-neve-farellones-ski-day-valle-nevado-1-a-8-ago",
