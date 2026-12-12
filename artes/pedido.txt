@@ -1,7 +1,7 @@
-ads-patagonia/feed.html ads-patagonia-228_feed.png 1350
-ads-patagonia/story.html ads-patagonia-228_story.png 1920
-ads-patagonia/car1.html ads-patagonia-228_car1.png 1080
-ads-patagonia/car2.html ads-patagonia-228_car2.png 1080
-ads-patagonia/car3.html ads-patagonia-228_car3.png 1080
-ads-patagonia/car4.html ads-patagonia-228_car4.png 1080
-# 1797004594
+ads-santiago/feed.html ads-santiago_feed.png 1350
+ads-santiago/story.html ads-santiago_story.png 1920
+ads-santiago/car1.html ads-santiago_car1.png 1080
+ads-santiago/car2.html ads-santiago_car2.png 1080
+ads-santiago/car3.html ads-santiago_car3.png 1080
+ads-santiago/car4.html ads-santiago_car4.png 1080
+# 1797034622
