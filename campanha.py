@@ -48,6 +48,7 @@ CP_CSS = """
 .cp-faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px}
 .cp-faq summary{font-weight:800;cursor:pointer}.cp-faq p{margin-top:8px;color:var(--muted)}
 .cp-det .det{margin-top:34px}
+.cp-vh{font:800 18px Archivo,sans-serif;margin:18px 0 10px}
 .cp-final{margin:34px 0 10px;background:var(--ink);color:#fff;border-radius:26px;padding:28px 22px;text-align:center}
 .cp-final h2{font:800 clamp(26px,5vw,38px)/1.1 Archivo,sans-serif}.cp-final h2 em{font-style:normal;color:var(--sun)}
 .cp-final p{opacity:.9;margin:10px auto 18px;max-width:560px}
@@ -74,7 +75,7 @@ def pagina_campanha(c, pacs):
         msg = f"Oi! Vi o anúncio de {c['nomeCurto']} e quero a data de {p['idaTxt'].split(', ')[-1]} a {p['voltaTxt'].split(', ')[-1]} (pacote #{p['cod']})."
         datas += f"""<div class="cp-dt{' top' if tag else ''}">{f'<span class="cp-tag">{e(tag)}</span>' if tag else ''}
 <h3>{e(p['idaTxt'].split(', ')[-1])} a {e(p['voltaTxt'].split(', ')[-1])}</h3><div class="q">{e(p['idaTxt'].split(',')[0].capitalize())} a {e(p['voltaTxt'].split(',')[0])} · {p['noites']} noites · 2 pessoas</div>
-<div class="v">R$ {e(p['pix'])} <small>no PIX</small></div><div class="p">ou {p['parcelas']}x de R$ {e(p['parcela'])} sem juros</div>
+<div class="q">✈️ {e(p['voos'][0]['cia'])} direto · ida às {e(p['voos'][0]['trechos'][0]['saida']['hora'])}</div><div class="v">R$ {e(p['pix'])} <small>no PIX</small></div><div class="p">ou {p['parcelas']}x de R$ {e(p['parcela'])} sem juros</div>
 <a class="btn btn-wa" data-wa="{e(c['slug'])}-{p['cod']}" href="{e(wa_link(msg))}" target="_blank" rel="noopener">{WA_ICON}Quero essa data</a>
 <a class="lk" href="/{e(p['slug'])}">Ver todos os detalhes →</a></div>"""
     meses = "".join(f'<a data-wa="{e(c["slug"])}-mes-{m.lower()}" href="{e(wa_link(f"Oi! Vi o anúncio de {c[chr(110)+"omeCurto"]} e quero ver datas em {m.lower()}."))}" target="_blank" rel="noopener">{m}</a>' for m in c['meses'])
@@ -84,15 +85,25 @@ def pagina_campanha(c, pacs):
     det_p = _cp.deepcopy(base)
     for _k in ("pagamento", "black", "grupo", "rota", "itinerario"):
         det_p.pop(_k, None)
-    datas_txt = " ou ".join(x['idaTxt'].split(', ')[-1] for x in ps)
-    voltas_txt = " ou ".join(x['voltaTxt'].split(', ')[-1] for x in ps)
-    for v in det_p.get("voos", []):
-        v["data"] = (datas_txt if v["tipo"] == "Ida" else voltas_txt)
-        for t in v["trechos"]:
-            t["saida"].pop("data", None); t["chegada"].pop("data", None)
+    grupos = {}
+    for x in ps:
+        k = tuple(t.get("voo", "") for v in x.get("voos", []) for t in v["trechos"])
+        grupos.setdefault(k, []).append(x)
+    voos_html = ""
+    for k, xs in grupos.items():
+        vv = _cp.deepcopy(xs[0]["voos"])
+        for v in vv:
+            v["data"] = " ou ".join((x['idaTxt'] if v["tipo"] == "Ida" else x['voltaTxt']).split(', ')[-1] for x in xs)
+            for t in v["trechos"]:
+                t["saida"].pop("data", None); t["chegada"].pop("data", None)
+        quando = " e ".join(x['idaTxt'].split(', ')[-1] for x in xs)
+        voos_html += f'<h3 class="cp-vh">✈️ {e(vv[0]["cia"])} · saída{"s" if len(xs) > 1 else ""} {e(quando)}</h3><div class="voos">' + "".join(bloco_voo(v) for v in vv) + '</div>'
+    voos_html = '<section class="det" id="voos"><h2>✈️ Voos diretos de Porto Alegre</h2>' + voos_html + '<p class="aviso">Horários e números de voo da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>'
+    det_p.pop("voos", None)
+    det_p["hotel"]["noites"] = " ou ".join(sorted({str(x["noites"]) for x in ps}))
     det_p["hotel"]["checkin"] = det_p["hotel"].get("checkin", "").split("(")[-1].rstrip(")") or ""
     det_p["hotel"]["checkout"] = det_p["hotel"].get("checkout", "").split("(")[-1].rstrip(")") or ""
-    detalhes_html = detalhes(det_p).replace("✈️ Voos do pacote", "✈️ Voos (os mesmos nas duas datas)")
+    detalhes_html = voos_html + detalhes(det_p)
     inc = "".join(f'<div><span>{i}</span>{e(t)}</div>' for i, t in base['inclui'])
     dias = "".join(f'<div class="cp-dia"><div class="n">DIA<b>{d[0]}</b></div><div><h3>{e(d[1])}</h3><p>{e(d[2])}</p></div></div>' for d in c['dias'])
     fotos = "".join(f'<img loading="lazy" src="https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w=700" alt="{e(a)}">' for i, a in c['fotos'])
