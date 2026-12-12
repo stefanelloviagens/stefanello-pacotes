@@ -81,6 +81,7 @@ WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 
 CSS = """
 .opc{display:block;margin:14px 0 4px;background:#fff8d6;border:2px solid #ffd400;border-radius:16px;padding:12px 14px}.opc span{display:block;font-weight:800;font-size:14px;margin-bottom:8px}.opc select{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis;font:inherit;font-weight:700;font-size:15px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#fff}
 [hidden]{display:none!important}
+.cp-link{display:block;text-decoration:none;color:inherit;border:2px solid var(--ink)}.cp-link b{display:block;margin-top:4px}
 
 
 /* rota (mapa interativo), itinerário e vários hotéis */
@@ -994,7 +995,7 @@ def pagina(p):
     media = fake_art(p, 1400)
     inc = "".join(f"<li><span>{i}</span><span>{e(t)}</span></li>" for i, t in p["inclui"])
     selo = f'<span class="selo">{e(p["selo"])}</span>' if p.get("selo") else ""
-    outras = f'<div class="outras">📆 {e(p["outrasDatas"])} Me chama que eu te mando as opções.</div>' if p.get("outrasDatas") else ""
+    outras = (f'<a class="outras cp-link" href="/{e(p["campanha"])}#datas">📆 {e(p["outrasDatas"])} <b>Ver todas as datas →</b></a>' if p.get("campanha") else f'<div class="outras">📆 {e(p["outrasDatas"])} Me chama que eu te mando as opções.</div>') if p.get("outrasDatas") else ""
     desc = f"{p['titulo']}: {p['dias']} dias / {p['noites']} noites para {pess(p)}. R$ {p['pix']} {(UN(p)+" ") if UN(p) else ""}no PIX ou {p['parcelas']}x de R$ {p['parcela']} sem juros."
     vc = f"fbq('track','ViewContent',{{content_name:{json.dumps(p['titulo'])},content_ids:[{json.dumps(p['slug'])}],content_type:'product'}});"
     body = f"""<body class="has-sticky">{topo()}
@@ -1022,6 +1023,11 @@ for f in ROOT.glob("*.html"):
 (ROOT / "index.html").write_text(index(), encoding="utf-8")
 for p in ativos:
     (ROOT / f"{p['slug']}.html").write_text(pagina(p), encoding="utf-8")
+for _c in cfg.get("campanhas", []):
+    _ps = [p for p in ativos if p.get("cod") in _c["pacotes"]]
+    if _ps:
+        exec(open(ROOT / "campanha.py", encoding="utf-8").read())
+        (ROOT / f"{_c['slug']}.html").write_text(pagina_campanha(_c, _ps), encoding="utf-8")
 (ROOT / "api" / "og-map.json").write_text(json.dumps(OG_MAP, ensure_ascii=False, indent=0), encoding="utf-8")
 print("ativos:", [p["slug"] for p in ativos])
 print("so por link:", [p["slug"] for p in ativos if not p.get("inicial", True)])
