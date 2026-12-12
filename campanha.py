@@ -47,6 +47,7 @@ CP_CSS = """
 .cp-why div{background:var(--ink);color:#fff;border-radius:18px;padding:18px}.cp-why b{display:block;color:var(--sun);font-size:17px;margin:6px 0 4px}
 .cp-faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px}
 .cp-faq summary{font-weight:800;cursor:pointer}.cp-faq p{margin-top:8px;color:var(--muted)}
+.cp-det .det{margin-top:34px}
 .cp-final{margin:34px 0 10px;background:var(--ink);color:#fff;border-radius:26px;padding:28px 22px;text-align:center}
 .cp-final h2{font:800 clamp(26px,5vw,38px)/1.1 Archivo,sans-serif}.cp-final h2 em{font-style:normal;color:var(--sun)}
 .cp-final p{opacity:.9;margin:10px auto 18px;max-width:560px}
@@ -79,6 +80,19 @@ def pagina_campanha(c, pacs):
     meses = "".join(f'<a data-wa="{e(c["slug"])}-mes-{m.lower()}" href="{e(wa_link(f"Oi! Vi o anúncio de {c[chr(110)+"omeCurto"]} e quero ver datas em {m.lower()}."))}" target="_blank" rel="noopener">{m}</a>' for m in c['meses'])
     datas += f"""<div class="cp-dt outra"><span class="cp-tag">Sob medida</span><h3>Outra data?</h3><div class="q">{e(c['outrasTxt'])}</div>
 <div class="cp-meses">{meses}</div><a class="btn btn-wa" data-wa="{e(c['slug'])}-outra" href="{e(wa_link(f"Oi! Vi o anúncio de {c['nomeCurto']} e quero ver outras datas."))}" target="_blank" rel="noopener">{WA_ICON}Montar minha data</a></div>"""
+    import copy as _cp
+    det_p = _cp.deepcopy(base)
+    for _k in ("pagamento", "black", "grupo", "rota", "itinerario"):
+        det_p.pop(_k, None)
+    datas_txt = " ou ".join(x['idaTxt'].split(', ')[-1] for x in ps)
+    voltas_txt = " ou ".join(x['voltaTxt'].split(', ')[-1] for x in ps)
+    for v in det_p.get("voos", []):
+        v["data"] = (datas_txt if v["tipo"] == "Ida" else voltas_txt)
+        for t in v["trechos"]:
+            t["saida"].pop("data", None); t["chegada"].pop("data", None)
+    det_p["hotel"]["checkin"] = det_p["hotel"].get("checkin", "").split("(")[-1].rstrip(")") or ""
+    det_p["hotel"]["checkout"] = det_p["hotel"].get("checkout", "").split("(")[-1].rstrip(")") or ""
+    detalhes_html = detalhes(det_p).replace("✈️ Voos do pacote", "✈️ Voos (os mesmos nas duas datas)")
     inc = "".join(f'<div><span>{i}</span>{e(t)}</div>' for i, t in base['inclui'])
     dias = "".join(f'<div class="cp-dia"><div class="n">DIA<b>{d[0]}</b></div><div><h3>{e(d[1])}</h3><p>{e(d[2])}</p></div></div>' for d in c['dias'])
     fotos = "".join(f'<img loading="lazy" src="https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w=700" alt="{e(a)}">' for i, a in c['fotos'])
@@ -97,14 +111,14 @@ def pagina_campanha(c, pacs):
 <section class="cp-sec" id="datas"><h2>📅 Escolhe a tua data</h2><p class="sub2">{e(c['datasSub'])}</p><div class="cp-datas">{datas}</div></section>
 <section class="cp-sec"><h2>✅ O que já está incluso</h2><p class="sub2">Tu só escolhe a data. O resto a gente organiza.</p><div class="cp-inc">{inc}</div></section>
 <section class="cp-sec"><h2>🗓️ Como é a semana</h2><p class="sub2">{e(c['diasSub'])}</p><div class="cp-dias">{dias}</div></section>
-<section class="cp-sec"><div class="cp-fotos">{fotos}</div></section>
+<div class="cp-det">{detalhes_html}</div>
 <section class="cp-sec"><h2>🤝 Por que fechar com a Stefanello</h2><div class="cp-why">{why}</div></section>
 <section class="cp-sec cp-faq"><h2>❓ Perguntas frequentes</h2>{faq}</section>
 <div class="cp-final"><h2>{c['finalH2']}</h2><p>{e(c['finalP'])}</p><div class="cp-ctas"><a class="btn btn-wa" data-wa="{e(c['slug'])}-final" href="{e(wa_link(msg_geral))}" target="_blank" rel="noopener">{WA_ICON}Quero minha cotação</a><a class="btn btn-sun" href="#datas">Ver as datas de novo</a></div></div>
 <p class="aviso">*Valores para 2 pessoas, sujeitos a disponibilidade e alteração a qualquer momento. O valor só fica garantido na reserva.</p>
 </main>
 <div class="sticky"><div class="t">{e(c['nomeCurto'])}<br><b>R$ {e(menor['pix'])}</b> no PIX</div><a class="btn btn-wa" data-wa="{e(c['slug'])}-barra" href="{e(wa_link(msg_geral))}" target="_blank" rel="noopener">{WA_ICON}Quero</a></div>
-{rodape()}{JS}</body></html>"""
+{rodape()}{JS}{LB_JS}{PT_JS}</body></html>"""
     h = head(f"{c['titulo']} | Stefanello Viagens", c['desc'], url, fh.replace('w=1800', 'w=1200&h=630&fit=crop'))
     h = h.replace('</style>', CP_CSS + '</style>', 1)
     return h + pixel(vc) + "</head>" + body
