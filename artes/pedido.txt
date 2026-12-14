@@ -26,3 +26,8 @@ passaporte-passos2/c6.html passaporte-passos2_6.png
 passaporte-passos2/c7.html passaporte-passos2_7.png
 passaporte-passos2/c8.html passaporte-passos2_8.png
 # 1797259101
+passaporte-passos2/c3.html passaporte-passos2_3.png
+passaporte-passos2/c4.html passaporte-passos2_4.png
+passaporte-passos2/c5.html passaporte-passos2_5.png
+passaporte-passos2/c6.html passaporte-passos2_6.png
+# 1797259293
