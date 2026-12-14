@@ -15,3 +15,5 @@ passaporte-passos/c6.html passaporte-passos_6.png
 passaporte-passos/c7.html passaporte-passos_7.png
 passaporte-passos/c8.html passaporte-passos_8.png
 # 1797258024
+passaporte-passos/c7.html passaporte-passos_7.png
+# 1797258216
