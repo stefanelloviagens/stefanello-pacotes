@@ -434,6 +434,458 @@
    "inicial": true
   },
   {
+   "slug": "aracaju-makai-resort-all-inclusive-24-a-31-mar-transfer-gratis",
+   "destino": "Aracaju",
+   "titulo": "All Inclusive no Makai Resort Aracaju: 7 noites pé na areia, com transfer GRÁTIS",
+   "chamada": "Sete noites no Makai Resort, pé na areia em Aracaju, com comida e bebida à vontade, mais de 10 atrações de lazer e transfer de presente.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.omnibees.com/Images/6758/Property/1684939.jpg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-24",
+   "volta": "2027-03-31",
+   "idaTxt": "qua, 24 de mar",
+   "voltaTxt": "qua, 31 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Makai Resort, pé na areia, apto Superior (ALL INCLUSIVE)"
+    ],
+    [
+     "🍹",
+     "Comida e bebida à vontade, na hora que quiser"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto GRÁTIS"
+    ]
+   ],
+   "pix": "9.790,75",
+   "parcelas": 10,
+   "parcela": "1.050,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-14",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1Mzg5MjN8MMwJECg1ONgoOAFVykLLE5w",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 24 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "24/03",
+        "hora": "11:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "24/03",
+        "hora": "13:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1235",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "24/03",
+        "hora": "15:25",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "24/03",
+        "hora": "18:05",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "voo": "G3 1654",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h15 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 31 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "31/03",
+        "hora": "12:35",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "chegada": {
+        "data": "31/03",
+        "hora": "15:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1653",
+       "duracao": "2h40"
+      },
+      {
+       "saida": {
+        "data": "31/03",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "31/03",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1238",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h55 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Makai Resort Aracaju",
+    "regime": "All Inclusive",
+    "noites": 7,
+    "checkin": "24/03 (14h30)",
+    "checkout": "31/03 (12h)",
+    "tarifa": "Cancelamento até 15/03/2027",
+    "destaque": "🏖️ Pé na areia em Aracaju · 🚐 transfer GRÁTIS",
+    "endereco": "Orla de Aracaju (SE), a 6 km do centro",
+    "descricao": "Resort ALL INCLUSIVE pé na areia, a 6 km do centro de Aracaju: comida e bebida à vontade, na hora que quiser. São 208 apartamentos amplos e mais de 10 atrações de lazer, como piscinas, paintball, quadras poliesportivas e slackline, além de clube infantil, jantares temáticos e danceteria à noite.",
+    "fotos": [
+     "https://media.omnibees.com/Images/6758/Property/1684939.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684914.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684917.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684916.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684934.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684944.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684937.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684964.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684928.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684945.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684972.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685057.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685104.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685234.jpg"
+    ],
+    "quarto": {
+     "nome": "Superior",
+     "descricao": "Apartamento de 30 m² com varanda e vista para o jardim, cama de casal e possibilidade de cama extra. Acomoda até 3 pessoas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Varanda",
+      "TV a cabo",
+      "Wi-Fi",
+      "Cofre",
+      "Secador de cabelo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685264.jpg",
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685256.jpg",
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685255.jpg"
+     ]
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE incluído",
+     "resumo": "Comida e bebida à vontade no resort, na hora que quiser, com jantares temáticos à noite.",
+     "inclui": [
+      "Café da manhã, almoço e jantar",
+      "Lanches ao longo do dia",
+      "Bebidas à vontade",
+      "Jantares temáticos"
+     ],
+     "naoInclui": [
+      "Passeios fora do resort"
+     ]
+    },
+    "refeicoes": "All inclusive: comida e bebida à vontade",
+    "mapa": "Makai Resort Aracaju"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado entre o Aeroporto de Aracaju e o Makai Resort, na ida e na volta, de presente.",
+     "info": [
+      "Serviço regular"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "10.497,42",
+     "por": "9.790,75",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 10x de R$ 1.049,74 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.497,42",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 2,
+        "valor": "5.248,71",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 3,
+        "valor": "3.499,14",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 4,
+        "valor": "2.624,36",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 5,
+        "valor": "2.099,48",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 6,
+        "valor": "1.749,57",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 7,
+        "valor": "1.499,63",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 8,
+        "valor": "1.312,18",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 9,
+        "valor": "1.166,38",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 10,
+        "valor": "1.049,74",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.749,57 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.497,42",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 2,
+        "valor": "5.248,71",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 3,
+        "valor": "3.499,14",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 4,
+        "valor": "2.624,36",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 5,
+        "valor": "2.099,48",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 6,
+        "valor": "1.749,57",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 7,
+        "valor": "1.529,62",
+        "obs": "com acréscimo",
+        "total": "10.707,37"
+       },
+       {
+        "n": 8,
+        "valor": "1.344,98",
+        "obs": "com acréscimo",
+        "total": "10.759,86"
+       },
+       {
+        "n": 9,
+        "valor": "1.201,37",
+        "obs": "com acréscimo",
+        "total": "10.812,34"
+       },
+       {
+        "n": 10,
+        "valor": "1.086,48",
+        "obs": "com acréscimo",
+        "total": "10.864,83"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.749,57 sem acréscimo ou até 10x com acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.497,42",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 2,
+        "valor": "5.248,71",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 3,
+        "valor": "3.499,14",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 4,
+        "valor": "2.624,36",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 5,
+        "valor": "2.099,48",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 6,
+        "valor": "1.749,57",
+        "obs": "sem acréscimo",
+        "total": "10.497,42"
+       },
+       {
+        "n": 7,
+        "valor": "1.529,62",
+        "obs": "com acréscimo",
+        "total": "10.707,37"
+       },
+       {
+        "n": 8,
+        "valor": "1.344,98",
+        "obs": "com acréscimo",
+        "total": "10.759,86"
+       },
+       {
+        "n": 9,
+        "valor": "1.201,37",
+        "obs": "com acréscimo",
+        "total": "10.812,34"
+       },
+       {
+        "n": 10,
+        "valor": "1.086,48",
+        "obs": "com acréscimo",
+        "total": "10.864,83"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 237,
+   "inicial": true
+  },
+  {
    "slug": "maragogi-pousada-ponta-de-mangue-28-fev-a-6-mar",
    "destino": "Maragogi",
    "titulo": "Maragogi: pousada pé no verde, a 1 km das piscinas naturais de Galés",
