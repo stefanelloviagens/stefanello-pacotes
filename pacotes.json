@@ -53256,7 +53256,827 @@
    },
    "inicial": true,
    "pessoasTxt": "2 adultos",
-   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NDc1MjN8MFjOsZioknbUlnTkbXFCUhE"
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NDc1MjN8MFjOsZioknbUlnTkbXFCUhE",
+   "grupo": "natal-19-a-26-jan-2027",
+   "opcao": 1,
+   "opcaoNome": "GB Hotéis Natal · Ponta Negra (econômico)",
+   "comparar": true
+  },
+  {
+   "slug": "natal-sirius-beach-pipa-genipabu-19-a-26-jan",
+   "destino": "Natal",
+   "titulo": "Natal no Sirius Beach + City Tour, Pipa e Genipabu",
+   "chamada": "Sete noites a poucos passos da Praia do Meio, perto do Forte dos Reis Magos, com transfer, city tour com Praia de Camurupim e passeios a Pipa e Genipabu.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-19",
+   "volta": "2027-01-26",
+   "idaTxt": "ter, 19 de jan",
+   "voltaTxt": "ter, 26 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Azul saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Sirius Beach Hotel, na Praia do Meio, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour com Praia de Camurupim"
+    ],
+    [
+     "🐬",
+     "Passeio à Praia de Pipa"
+    ],
+    [
+     "🏜️",
+     "Passeio às Dunas de Genipabu"
+    ]
+   ],
+   "pix": "9.336,27",
+   "parcelas": 15,
+   "parcela": "669,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-15",
+   "foto": "31021957",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 19 de jan",
+     "cia": "Azul",
+     "resumo": "1 conexão em Campinas (Viracopos) · 6h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/01",
+        "hora": "10:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "19/01",
+        "hora": "12:05",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "voo": "AD 2688",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "19/01",
+        "hora": "13:50",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "chegada": {
+        "data": "19/01",
+        "hora": "17:05",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "voo": "AD 4291",
+       "duracao": "3h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Viracopos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 26 de jan",
+     "cia": "Azul",
+     "resumo": "1 conexão em Recife · 8h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "26/01",
+        "hora": "13:00",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "chegada": {
+        "data": "26/01",
+        "hora": "14:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto dos Guararapes"
+       },
+       "voo": "AD 2989",
+       "duracao": "1h"
+      },
+      {
+       "saida": {
+        "data": "26/01",
+        "hora": "17:25",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto dos Guararapes"
+       },
+       "chegada": {
+        "data": "26/01",
+        "hora": "21:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 4150",
+       "duracao": "4h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h25 em Recife"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Sirius Beach Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "19/01 (14h)",
+    "checkout": "26/01 (12h)",
+    "endereco": "Av. Presidente Café Filho, 750 · Praia do Meio, Natal (RN)",
+    "descricao": "Hotel 3 estrelas a poucos passos da Praia do Meio, perto do Forte dos Reis Magos e do Museu Popular da Cultura. Quartos com ar-condicionado, TV de tela plana, banheiro privativo e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/22082/Property/2209783.jpg",
+     "https://media.omnibees.com/Images/22082/Property/5439952.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209795.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209787.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209781.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209791.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209786.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209812.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209811.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209800.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209805.jpg",
+     "https://media.omnibees.com/Images/22082/Property/2209818.jpg"
+    ],
+    "quarto": {
+     "nome": "Apartamento Standard",
+     "descricao": "Apartamento com 1 cama de casal e 1 de solteiro, ar-condicionado, Wi-Fi e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Wi-Fi",
+      "TV de tela plana",
+      "Banheiro privativo",
+      "Chuveiro"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/22082/Property/2209758.jpg",
+      "https://media.omnibees.com/Images/22082/Property/2209763.jpg",
+      "https://media.omnibees.com/Images/22082/Property/2209769.jpg"
+     ]
+    },
+    "tarifa": "Reembolsável até 12/01/2027",
+    "destaque": "🏖️ A poucos passos da Praia do Meio, perto do Forte dos Reis Magos",
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer entre o Aeroporto de Natal e o hotel, na ida e na volta.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour com Praia de Camurupim",
+     "quando": "Saídas diárias",
+     "descricao": "Via Costeira, praias urbanas, Fortaleza dos Reis Magos, centro histórico e artesanato, com parada na Praia de Camurupim.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🐬",
+     "nome": "Passeio à Praia de Pipa",
+     "quando": "Seg, qui e sáb",
+     "descricao": "Dia na Pipa, com suas falésias, a Baía dos Golfinhos e o centrinho cheio de restaurantes e lojinhas.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Passeio às Dunas de Genipabu",
+     "quando": "Ter, qui e sáb",
+     "descricao": "As dunas e lagoas de Genipabu, no litoral norte, com opcionais de buggy e dromedário.",
+     "info": []
+    }
+   ],
+   "cod": 242,
+   "pagamento": {
+    "pix": {
+     "de": "10.021,16",
+     "por": "9.336,27",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 668,08 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.021,16",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 2,
+        "valor": "5.010,58",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 3,
+        "valor": "3.340,39",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 4,
+        "valor": "2.505,29",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 5,
+        "valor": "2.004,23",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 6,
+        "valor": "1.670,19",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 7,
+        "valor": "1.431,59",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 8,
+        "valor": "1.252,64",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 9,
+        "valor": "1.113,46",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 10,
+        "valor": "1.002,12",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 11,
+        "valor": "911,01",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 12,
+        "valor": "835,10",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 13,
+        "valor": "770,86",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 14,
+        "valor": "715,80",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 15,
+        "valor": "668,08",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 1.670,19 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "10.021,16",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 2,
+        "valor": "5.010,58",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 3,
+        "valor": "3.340,39",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 4,
+        "valor": "2.505,29",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 5,
+        "valor": "2.004,23",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       },
+       {
+        "n": 6,
+        "valor": "1.670,19",
+        "obs": "sem acréscimo",
+        "total": "10.021,16"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NDc3MjV8MBcU1Hu5POxvBzmLZdQrPVo&option=2",
+   "grupo": "natal-19-a-26-jan-2027",
+   "opcao": 2,
+   "opcaoNome": "Sirius Beach Hotel · Praia do Meio",
+   "comparar": true
+  },
+  {
+   "slug": "natal-majestic-ponta-negra-pipa-genipabu-19-a-26-jan",
+   "destino": "Natal",
+   "titulo": "Natal no Majestic Ponta Negra + City Tour, Pipa e Genipabu",
+   "chamada": "Sete noites no Majestic, hotel superior em Ponta Negra, com transfer, city tour com Praia de Camurupim e passeios a Pipa e Genipabu.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-19",
+   "volta": "2027-01-26",
+   "idaTxt": "ter, 19 de jan",
+   "voltaTxt": "ter, 26 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Azul saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Hotel Majestic Ponta Negra Beach, apto Luxo (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour com Praia de Camurupim"
+    ],
+    [
+     "🐬",
+     "Passeio à Praia de Pipa"
+    ],
+    [
+     "🏜️",
+     "Passeio às Dunas de Genipabu"
+    ]
+   ],
+   "pix": "11.860,44",
+   "parcelas": 15,
+   "parcela": "850,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-15",
+   "foto": "31021957",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 19 de jan",
+     "cia": "Azul",
+     "resumo": "1 conexão em Campinas (Viracopos) · 6h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "19/01",
+        "hora": "10:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "19/01",
+        "hora": "12:05",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "voo": "AD 2688",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "19/01",
+        "hora": "13:50",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "chegada": {
+        "data": "19/01",
+        "hora": "17:05",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "voo": "AD 4291",
+       "duracao": "3h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Viracopos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 26 de jan",
+     "cia": "Azul",
+     "resumo": "1 conexão em Recife · 8h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "26/01",
+        "hora": "13:00",
+        "iata": "NAT",
+        "cidade": "Natal",
+        "aeroporto": "Aeroporto de Natal"
+       },
+       "chegada": {
+        "data": "26/01",
+        "hora": "14:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto dos Guararapes"
+       },
+       "voo": "AD 2989",
+       "duracao": "1h"
+      },
+      {
+       "saida": {
+        "data": "26/01",
+        "hora": "17:25",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto dos Guararapes"
+       },
+       "chegada": {
+        "data": "26/01",
+        "hora": "21:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 4150",
+       "duracao": "4h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h25 em Recife"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Hotel Majestic Ponta Negra Beach",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "19/01 (14h)",
+    "checkout": "26/01 (12h)",
+    "tarifa": "Reembolsável até 15/01/2027",
+    "destaque": "🏖️ Em Ponta Negra, a praia mais famosa de Natal",
+    "endereco": "Ponta Negra · Natal (RN)",
+    "mapa": "Hotel Majestic Ponta Negra Beach Natal",
+    "descricao": "Hotel clássico de categoria superior em Ponta Negra, perto dos melhores restaurantes, bares e feiras de artesanato. Tem piscina, academia, salão de jogos, lobby bar, estacionamento privativo e o restaurante francês La Brasserie de La Mer, com cardápio assinado pelo chef Erick Jacquin.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/3125/Property/164779.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164781.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164786.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164788.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164789.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164793.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164794.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164795.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164905.jpg",
+     "https://media.omnibees.com/Images/3125/Property/164906.jpg",
+     "https://media.omnibees.com/Images/3125/Property/963398.jpg",
+     "https://media.omnibees.com/Images/3125/Property/963400.jpg",
+     "https://media.omnibees.com/Images/3125/Property/1351433.jpg",
+     "https://media.omnibees.com/Images/3125/Property/1351434.jpg"
+    ],
+    "quarto": {
+     "nome": "Luxo",
+     "descricao": "Apartamento Luxo com ar-condicionado central, Smart TV, cafeteira, frigobar, cofre, secador de cabelo e roupão.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Smart TV",
+      "Cafeteira",
+      "Frigobar",
+      "Cofre",
+      "Secador de cabelo",
+      "Roupão",
+      "Wi-Fi"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/3125/Property/164908.jpg",
+      "https://media.omnibees.com/Images/3125/Property/164909.jpg",
+      "https://media.omnibees.com/Images/3125/Property/164910.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer entre o Aeroporto de Natal e o hotel, na ida e na volta.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour com Praia de Camurupim",
+     "quando": "Saídas diárias",
+     "descricao": "Via Costeira, praias urbanas, Fortaleza dos Reis Magos, centro histórico e artesanato, com parada na Praia de Camurupim.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🐬",
+     "nome": "Passeio à Praia de Pipa",
+     "quando": "Seg, qui e sáb",
+     "descricao": "Dia na Pipa, com suas falésias, a Baía dos Golfinhos e o centrinho cheio de restaurantes e lojinhas.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Passeio às Dunas de Genipabu",
+     "quando": "Ter, qui e sáb",
+     "descricao": "As dunas e lagoas de Genipabu, no litoral norte, com opcionais de buggy e dromedário.",
+     "info": []
+    }
+   ],
+   "cod": 243,
+   "pagamento": {
+    "pix": {
+     "de": "12.735,32",
+     "por": "11.860,44",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 849,02 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.735,32",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 2,
+        "valor": "6.367,66",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 3,
+        "valor": "4.245,11",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 4,
+        "valor": "3.183,83",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 5,
+        "valor": "2.547,06",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 6,
+        "valor": "2.122,55",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 7,
+        "valor": "1.819,33",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 8,
+        "valor": "1.591,91",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 9,
+        "valor": "1.415,04",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 10,
+        "valor": "1.273,53",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 11,
+        "valor": "1.157,76",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 12,
+        "valor": "1.061,28",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 13,
+        "valor": "979,64",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 14,
+        "valor": "909,67",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 15,
+        "valor": "849,02",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 2.122,55 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.735,32",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 2,
+        "valor": "6.367,66",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 3,
+        "valor": "4.245,11",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 4,
+        "valor": "3.183,83",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 5,
+        "valor": "2.547,06",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       },
+       {
+        "n": 6,
+        "valor": "2.122,55",
+        "obs": "sem acréscimo",
+        "total": "12.735,32"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NDc3MjV8MBcU1Hu5POxvBzmLZdQrPVo",
+   "grupo": "natal-19-a-26-jan-2027",
+   "opcao": 3,
+   "opcaoNome": "Hotel Majestic · Ponta Negra (superior)",
+   "comparar": true
   },
   {
    "slug": "natal-gb-hoteis-ponta-negra-pipa-genipabu-7-a-14-mai",
