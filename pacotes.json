@@ -2728,8 +2728,8 @@
     ]
    ],
    "pix": "7.206,64",
-   "parcelas": 10,
-   "parcela": "772,00",
+   "parcelas": 15,
+   "parcela": "515,00",
    "outrasDatas": "",
    "publicado": "2026-12-15",
    "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NDcyMTZ8MPCFbJoXQ4yztP4tVbzrCuQ",
@@ -2944,7 +2944,7 @@
     "cartoes": [
      {
       "nome": "Visa e Mastercard",
-      "resumo": "Até 10x de R$ 771,88 sem acréscimo",
+      "resumo": "Até 15x de R$ 514,59 sem acréscimo",
       "bandeiras": [
        "Visa",
        "Mastercard"
@@ -3007,6 +3007,36 @@
        {
         "n": 10,
         "valor": "771,88",
+        "obs": "sem acréscimo",
+        "total": "7.718,81"
+       },
+       {
+        "n": 11,
+        "valor": "701,71",
+        "obs": "sem acréscimo",
+        "total": "7.718,81"
+       },
+       {
+        "n": 12,
+        "valor": "643,23",
+        "obs": "sem acréscimo",
+        "total": "7.718,81"
+       },
+       {
+        "n": 13,
+        "valor": "593,75",
+        "obs": "sem acréscimo",
+        "total": "7.718,81"
+       },
+       {
+        "n": 14,
+        "valor": "551,34",
+        "obs": "sem acréscimo",
+        "total": "7.718,81"
+       },
+       {
+        "n": 15,
+        "valor": "514,59",
         "obs": "sem acréscimo",
         "total": "7.718,81"
        }
@@ -52879,8 +52909,8 @@
     ]
    ],
    "pix": "5.272,87",
-   "parcelas": 10,
-   "parcela": "564,00",
+   "parcelas": 15,
+   "parcela": "376,00",
    "outrasDatas": "",
    "publicado": "2026-12-15",
    "foto": "31021957",
@@ -53064,7 +53094,7 @@
     "cartoes": [
      {
       "nome": "Visa e Mastercard",
-      "resumo": "Até 10x de R$ 563,74 sem acréscimo",
+      "resumo": "Até 15x de R$ 375,83 sem acréscimo",
       "bandeiras": [
        "Visa",
        "Mastercard"
@@ -53127,6 +53157,36 @@
        {
         "n": 10,
         "valor": "563,74",
+        "obs": "sem acréscimo",
+        "total": "5.637,39"
+       },
+       {
+        "n": 11,
+        "valor": "512,49",
+        "obs": "sem acréscimo",
+        "total": "5.637,39"
+       },
+       {
+        "n": 12,
+        "valor": "469,78",
+        "obs": "sem acréscimo",
+        "total": "5.637,39"
+       },
+       {
+        "n": 13,
+        "valor": "433,65",
+        "obs": "sem acréscimo",
+        "total": "5.637,39"
+       },
+       {
+        "n": 14,
+        "valor": "402,67",
+        "obs": "sem acréscimo",
+        "total": "5.637,39"
+       },
+       {
+        "n": 15,
+        "valor": "375,83",
         "obs": "sem acréscimo",
         "total": "5.637,39"
        }
