@@ -307,7 +307,8 @@ dialog.dmapa::backdrop{background:rgba(0,0,0,.6)}
 .pt{display:flex;flex-direction:column;min-width:0}.pt.fim{text-align:right;align-items:flex-end}
 .pt b{font-family:Archivo,sans-serif;font-size:24px;line-height:1}
 .quebra{grid-column:1/-1;background:#fff7ed;border:2px dashed #fb923c;color:#9a3412;border-radius:14px;padding:12px 16px;font-weight:700;font-size:15px;text-align:center}
-.pt .dia{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px}.pt .dia.mud{color:#c2410c}
+.voos.linear{grid-template-columns:1fr!important;max-width:760px}
+.pt .dia{border:0!important;background:none!important;padding:0!important;align-self:auto;width:auto;font-style:normal;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px}.pt .dia.mud{color:#c2410c}
 .pt .iata{font-weight:800;color:var(--sea);font-size:14px;margin-top:2px}
 .pt span{font-size:14px}.pt small{font-size:12px;color:var(--muted);line-height:1.3}
 .linha{text-align:center;color:var(--muted);font-size:11.5px;line-height:1.3;position:relative}
@@ -872,7 +873,7 @@ def detalhes(p):
     out.append(bloco_rota(p))
     out.append(bloco_itinerario(p))
     if p.get("voos"):
-        out.append('<section class="det" id="voos"><h2>✈️ Voos do pacote</h2><div class="voos">' + "".join(bloco_voo(v, ano_voo(p, v)) for v in p["voos"]) + '</div><p class="aviso">Horários e números de voo da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>')
+        out.append('<section class="det" id="voos"><h2>✈️ Voos do pacote</h2><div class="voos' + (' linear' if any(v.get('conexaoAntes') for v in p['voos']) else '') + '">' + "".join(bloco_voo(v, ano_voo(p, v)) for v in p["voos"]) + '</div><p class="aviso">Horários e números de voo da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>')
     out.append(bloco_hoteis(p))
     h = p.get("hotel")
     if h:
@@ -1002,7 +1003,7 @@ def pagina_roteiro(p):
 <section class="det" id="roteiro"><h2>🗓️ Roteiro dia a dia</h2><div class="dias">{''.join(dias)}</div><p class="aviso">Horários de referência; podem ser ajustados conforme o agendamento das visitas.</p></section>
 <section class="det" id="atracoes"><h2>⛪ Os passeios do roteiro</h2><div class="atr">{atr}</div></section>
 <section class="det" id="galeria"><h2>📸 Visitas monitoradas no Santuário</h2><p>{e(p.get('galeriaTxt',''))}</p>{galeria(p.get('galeria', []), 'Visita monitorada no Santuário Nacional', 'gv')}</section>
-<section class="det" id="voos"><h2>✈️ Voos</h2><div class="voos">{''.join(bloco_voo(v, ano_voo(p, v)) for v in p['voos'])}</div><p class="aviso">Horários da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>
+<section class="det" id="voos"><h2>✈️ Voos</h2><div class="voos{' linear' if any(v.get('conexaoAntes') for v in p['voos']) else ''}">{''.join(bloco_voo(v, ano_voo(p, v)) for v in p['voos'])}</div><p class="aviso">Horários da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>
 <section class="det" id="hotel"><h2>🏨 Hospedagem</h2><div class="hot"><div><h3>{e(h['nome'])}</h3><p class="hmeta">{e(h.get('endereco',''))}{mapa_hotel(h)[0]}</p>{mapa_hotel(h)[1]}
 <div class="hfacts"><span><b>{h['noites']}</b> noites</span>{f'<span>🛏️ {e(h["acomodacao"])}</span>' if h.get('acomodacao') else ''}<span>Check-in {e(h['checkin'])}</span><span>Check-out {e(h['checkout'])}</span>{f'<span class="refs">🍽️ <b>{e(h["refeicoes"])}</b></span>' if h.get('refeicoes') else ''}</div><p>{e(h.get('descricao',''))}</p></div></div>{galeria(h.get('fotos', []), h['nome'], 'gh')}</section>
 {f'<section class="det" id="info"><div class="box"><h2>ℹ️ Informações importantes das visitas</h2><ul class="pg-info">{"".join(f"<li>{e(x)}</li>" for x in p["infoVisitas"])}</ul></div></section>' if p.get('infoVisitas') else ''}
