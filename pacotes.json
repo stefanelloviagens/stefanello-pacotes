@@ -6,6 +6,335 @@
  "site": "https://pacotes.stefanelloviagens.com.br",
  "pacotes": [
   {
+   "cod": 249,
+   "slug": "passagem-porto-alegre-kansas-city-31-jan-a-30-jul",
+   "destino": "Kansas City (EUA)",
+   "titulo": "Passagem Porto Alegre → Kansas City (EUA), ida e volta",
+   "chamada": "Ida em 31/01 e volta em 30/07/2027 para 1 pessoa: GOL (operado pela Avianca) até Orlando e Southwest direto Orlando ⇄ Kansas City, com conexões folgadas e sempre no mesmo aeroporto.",
+   "black": false,
+   "selo": "✈️ Orçamento de passagem",
+   "img": "",
+   "foto": "349506",
+   "pessoas": 1,
+   "dias": 181,
+   "noites": null,
+   "ida": "2027-01-31",
+   "volta": "2027-07-30",
+   "idaTxt": "dom, 31 de jan",
+   "voltaTxt": "sex, 30 de jul",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta Porto Alegre ⇄ Kansas City (GOL/Avianca + Southwest)"
+    ],
+    [
+     "🎒",
+     "Mala de mão e item pessoal"
+    ],
+    [
+     "👨‍💻",
+     "Check-in, suporte e atendimento do início ao fim da viagem"
+    ]
+   ],
+   "pix": "8.300,00",
+   "parcelas": 10,
+   "parcela": "866,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-16",
+   "inicial": false,
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 31 de jan",
+     "cia": "GOL (operado pela Avianca)",
+     "resumo": "POA → Orlando · conexões em São Paulo e Bogotá · 18h55",
+     "bagagem": [
+      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho",
+        "data": "31/01",
+        "hora": "19:40"
+       },
+       "chegada": {
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos",
+        "data": "31/01",
+        "hora": "21:25"
+       },
+       "voo": "G3 1239",
+       "duracao": "1h45"
+      },
+      {
+       "saida": {
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos",
+        "data": "01/02",
+        "hora": "02:25"
+       },
+       "chegada": {
+        "iata": "BOG",
+        "cidade": "Bogotá",
+        "aeroporto": "El Dorado",
+        "data": "01/02",
+        "hora": "06:25"
+       },
+       "voo": "G3 6606",
+       "duracao": "6h"
+      },
+      {
+       "saida": {
+        "iata": "BOG",
+        "cidade": "Bogotá",
+        "aeroporto": "El Dorado",
+        "data": "01/02",
+        "hora": "08:20"
+       },
+       "chegada": {
+        "iata": "MCO",
+        "cidade": "Orlando",
+        "aeroporto": "Aeroporto Internacional de Orlando",
+        "data": "01/02",
+        "hora": "12:35"
+       },
+       "voo": "G3 6648",
+       "duracao": "4h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h em Guarulhos",
+      "Espera de 1h55 em Bogotá"
+     ]
+    },
+    {
+     "tipo": "Orlando → Kansas City",
+     "data": "seg, 1 de fev",
+     "cia": "Southwest",
+     "resumo": "Voo direto · 3h25 · 7h15 de folga em Orlando",
+     "bagagem": [
+      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "iata": "MCO",
+        "cidade": "Orlando",
+        "aeroporto": "Aeroporto Internacional de Orlando",
+        "data": "01/02",
+        "hora": "19:50"
+       },
+       "chegada": {
+        "iata": "MCI",
+        "cidade": "Kansas City",
+        "aeroporto": "Aeroporto Internacional de Kansas City",
+        "data": "01/02",
+        "hora": "22:15"
+       },
+       "voo": "Southwest",
+       "duracao": "3h25"
+      }
+     ],
+     "conexoes": [
+      "Bilhete separado: em Orlando passa pela imigração e faz o novo embarque com tempo de sobra, no mesmo aeroporto"
+     ]
+    },
+    {
+     "tipo": "Kansas City → Orlando",
+     "data": "sex, 30 de jul",
+     "cia": "Southwest",
+     "resumo": "Voo direto · 2h45",
+     "bagagem": [
+      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "iata": "MCI",
+        "cidade": "Kansas City",
+        "aeroporto": "Aeroporto Internacional de Kansas City",
+        "data": "30/07",
+        "hora": "05:00"
+       },
+       "chegada": {
+        "iata": "MCO",
+        "cidade": "Orlando",
+        "aeroporto": "Aeroporto Internacional de Orlando",
+        "data": "30/07",
+        "hora": "08:45"
+       },
+       "voo": "Southwest",
+       "duracao": "2h45"
+      }
+     ],
+     "conexoes": [
+      "6h25 de folga em Orlando, no mesmo aeroporto, até o voo da GOL"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 30 de jul",
+     "cia": "GOL (operado pela Avianca)",
+     "resumo": "Orlando → POA · conexões em Bogotá e Rio de Janeiro · 21h25",
+     "bagagem": [
+      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "iata": "MCO",
+        "cidade": "Orlando",
+        "aeroporto": "Aeroporto Internacional de Orlando",
+        "data": "30/07",
+        "hora": "15:10"
+       },
+       "chegada": {
+        "iata": "BOG",
+        "cidade": "Bogotá",
+        "aeroporto": "El Dorado",
+        "data": "30/07",
+        "hora": "18:15"
+       },
+       "voo": "G3 6650",
+       "duracao": "4h05"
+      },
+      {
+       "saida": {
+        "iata": "BOG",
+        "cidade": "Bogotá",
+        "aeroporto": "El Dorado",
+        "data": "30/07",
+        "hora": "21:55"
+       },
+       "chegada": {
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão",
+        "data": "31/07",
+        "hora": "06:15"
+       },
+       "voo": "G3 6609",
+       "duracao": "6h20"
+      },
+      {
+       "saida": {
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão",
+        "data": "31/07",
+        "hora": "11:25"
+       },
+       "chegada": {
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho",
+        "data": "31/07",
+        "hora": "13:35"
+       },
+       "voo": "G3 1864",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h40 em Bogotá",
+      "Espera de 5h10 no Rio de Janeiro (Galeão)"
+     ]
+    }
+   ],
+   "servicos": [],
+   "pagamento": {
+    "pix": {
+     "de": "8.660,00",
+     "por": "8.300,00",
+     "texto": "Valor à vista no PIX ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 866,00",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.660,00",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 2,
+        "valor": "4.330,00",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 3,
+        "valor": "2.886,67",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 4,
+        "valor": "2.165,00",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 5,
+        "valor": "1.732,00",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 6,
+        "valor": "1.443,33",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 7,
+        "valor": "1.237,14",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 8,
+        "valor": "1.082,50",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 9,
+        "valor": "962,22",
+        "obs": "",
+        "total": "8.660,00"
+       },
+       {
+        "n": 10,
+        "valor": "866,00",
+        "obs": "",
+        "total": "8.660,00"
+       }
+      ]
+     }
+    ],
+    "info": [
+     "Valores para 1 pessoa, sujeitos a disponibilidade até a emissão.",
+     "Os trechos Orlando ⇄ Kansas City são em bilhete separado, com conexões longas e no mesmo aeroporto."
+    ]
+   }
+  },
+  {
    "slug": "aracaju-makai-resort-all-inclusive-2-a-8-abr-transfer-gratis",
    "destino": "Aracaju",
    "titulo": "Primeira oportunidade All Inclusive: Makai Resort Aracaju, pé na areia, com transfer GRÁTIS",
