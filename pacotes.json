@@ -2688,6 +2688,474 @@
    "opcaoNome": "Com transfer e 3 passeios privados (Maragogi, Milagres e Gunga)"
   },
   {
+   "slug": "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-5-a-12-abr",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas na Pousada Jardins do Porto + City Tour Recife e Olinda, Maragogi, Carneiros e Cabo",
+   "chamada": "Sete noites a 100 m da praia de Maracaípe, em Porto de Galinhas, com café da manhã, transfer e 4 passeios: Recife e Olinda, Maragogi, Praia dos Carneiros e Cabo de Santo Agostinho.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-04-05",
+   "volta": "2027-04-12",
+   "idaTxt": "seg, 5 de abr",
+   "voltaTxt": "seg, 12 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Jardins do Porto, a 100 m da praia de Maracaípe, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour Recife e Olinda"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌴",
+     "Passeio à Praia dos Carneiros"
+    ],
+    [
+     "⛰️",
+     "Passeio ao Cabo de Santo Agostinho"
+    ]
+   ],
+   "pix": "6.497,32",
+   "parcelas": 15,
+   "parcela": "464,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-16",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NTQzOTZ8MOE9dALxmSCJFBQ_wSDswzw",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 5 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 5h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/04",
+        "hora": "10:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "05/04",
+        "hora": "12:05",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2085",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "05/04",
+        "hora": "13:05",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "05/04",
+        "hora": "15:55",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1878",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 12 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/04",
+        "hora": "10:35",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "12/04",
+        "hora": "14:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1615",
+       "duracao": "3h25"
+      },
+      {
+       "saida": {
+        "data": "12/04",
+        "hora": "14:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "12/04",
+        "hora": "16:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1280",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 50min em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Jardins do Porto",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "05/04 (14h)",
+    "checkout": "12/04 (12h)",
+    "endereco": "Rua Baía de Maracaípe, 32 · Maracaípe, Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "A maior pousada de Maracaípe, com 42 apartamentos, a 100 m da praia e 2,5 km do centrinho de Porto de Galinhas. Jardim amplo, piscina adulto e infantil, restaurante à la carte, lojinha de conveniência e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4395/Property/5456640.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631955.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/887377.jpg",
+     "https://media.omnibees.com/Images/4395/Property/1036271.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631954.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/631956.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/1036276.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456623.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456625.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456641.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Apartamento para o casal, com cama de casal e tudo o que precisa pra descansar depois da praia.",
+     "comodidades": [
+      "Ar-condicionado split",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Chuveiro elétrico",
+      "Wi-Fi grátis"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4395/RoomTypes/489045.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489043.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/879747.jpg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489046.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489047.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489053.jpeg"
+     ]
+    },
+    "destaque": "🌴 A 100 m da praia de Maracaípe, com jardim e piscina",
+    "mapa": "Pousada Jardins do Porto, Rua Baía de Maracaípe 32, Porto de Galinhas",
+    "tarifa": "Reembolsável até 04/03/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour Recife e Olinda",
+     "quando": "Segunda a sábado",
+     "descricao": "Centro histórico de Recife e as ladeiras coloridas de Olinda, patrimônio da humanidade.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Diário",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Maré: semana de maré baixíssima. Melhores manhãs 06/04 (0,02 m às 9h29), 07/04 (0,02 m às 10h01) e 08/04 (0,06 m às 10h33). O dia é combinado com o receptivo"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌴",
+     "nome": "Praia dos Carneiros",
+     "quando": "Diário",
+     "descricao": "Uma das praias mais bonitas do Brasil, com a famosa capelinha de São Benedito à beira-mar.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛰️",
+     "nome": "Cabo de Santo Agostinho",
+     "quando": "Segunda a sexta",
+     "descricao": "Praias como Calhetas e Gaibu e mirantes históricos no litoral sul de Pernambuco.",
+     "info": [
+      "Não opera em feriados nem no Carnaval"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.956,10",
+     "por": "6.497,32",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 463,74 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.956,10",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.478,05",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.318,70",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.739,03",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.391,22",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.159,35",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 7,
+        "valor": "993,73",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 8,
+        "valor": "869,51",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 9,
+        "valor": "772,90",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 10,
+        "valor": "695,61",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 11,
+        "valor": "632,37",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 12,
+        "valor": "579,68",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 13,
+        "valor": "535,08",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 14,
+        "valor": "496,86",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 15,
+        "valor": "463,74",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.159,35 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.956,10",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.478,05",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.318,70",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.739,03",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.391,22",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.159,35",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.159,35 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.956,10",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.478,05",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.318,70",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.739,03",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.391,22",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.159,35",
+        "obs": "sem acréscimo",
+        "total": "6.956,10"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 247,
+   "inicial": true
+  },
+  {
    "slug": "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-15-a-22-fev",
    "destino": "Porto de Galinhas",
    "titulo": "Porto de Galinhas na Pousada Jardins do Porto + City Tour Recife e Olinda, Maragogi, Carneiros e Cabo",
