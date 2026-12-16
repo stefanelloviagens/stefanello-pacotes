@@ -29,7 +29,11 @@
     ],
     [
      "🎒",
-     "Mala de mão e item pessoal"
+     "Item pessoal"
+    ],
+    [
+     "💼",
+     "Mala de mão"
     ],
     [
      "👨‍💻",
@@ -50,7 +54,8 @@
      "cia": "GOL (operado pela Avianca)",
      "resumo": "POA → Orlando · conexões em São Paulo e Bogotá · 18h55",
      "bagagem": [
-      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+      "Mala de mão",
+      "Item pessoal"
      ],
      "trechos": [
       {
@@ -119,7 +124,8 @@
      "cia": "Southwest",
      "resumo": "Voo direto · 3h25 · 7h15 de folga em Orlando",
      "bagagem": [
-      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+      "Mala de mão",
+      "Item pessoal"
      ],
      "trechos": [
       {
@@ -142,7 +148,7 @@
       }
      ],
      "conexoes": [],
-     "conexaoAntes": "Quebra de trecho em Orlando (MCO): 7h15 de conexão · chega seg, 01/02 às 12:35 e embarca às 19:50 no mesmo aeroporto (passa pela imigração e despacha a mala de novo)"
+     "conexaoAntes": "Quebra de trecho em Orlando (MCO)\n7h15 de conexão\nchega seg, 01/02 às 12:35\nembarca às 19:50\nmesmo aeroporto (imigração + despachar de novo)"
     },
     {
      "tipo": "Kansas City → Orlando",
@@ -150,7 +156,8 @@
      "cia": "Southwest",
      "resumo": "Voo direto · 2h45",
      "bagagem": [
-      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+      "Mala de mão",
+      "Item pessoal"
      ],
      "trechos": [
       {
@@ -180,7 +187,8 @@
      "cia": "GOL (operado pela Avianca)",
      "resumo": "Orlando → POA · conexões em Bogotá e Rio de Janeiro · 21h25",
      "bagagem": [
-      "Mala de mão e item pessoal (mala despachada: confirmar na emissão)"
+      "Mala de mão",
+      "Item pessoal"
      ],
      "trechos": [
       {
@@ -242,7 +250,7 @@
       "Espera de 3h40 em Bogotá",
       "Espera de 5h10 no Rio de Janeiro (Galeão)"
      ],
-     "conexaoAntes": "Quebra de trecho em Orlando (MCO): 6h25 de conexão · chega sex, 30/07 às 08:45 e embarca às 15:10 no mesmo aeroporto (despacha a mala de novo)"
+     "conexaoAntes": "Quebra de trecho em Orlando (MCO)\n6h25 de conexão\nchega sex, 30/07 às 08:45\nembarca às 15:10\nmesmo aeroporto"
     }
    ],
    "servicos": [],
