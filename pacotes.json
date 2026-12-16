@@ -434,6 +434,473 @@
    "inicial": true
   },
   {
+   "slug": "aracaju-real-praia-xingo-mangue-seco-24-a-31-mar",
+   "destino": "Aracaju",
+   "titulo": "Aracaju completo: Real Praia Hotel + City Tour, Cânion do Xingó e Mangue Seco",
+   "chamada": "Sete noites na Orla de Atalaia, em frente aos Lagos e ao Oceanário, com café da manhã, transfer, city tour com praia e dois passeios clássicos: o Cânion do Xingó de catamarã e Mangue Seco.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · 3 passeios inclusos",
+   "foto": "37993631",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-24",
+   "volta": "2027-03-31",
+   "idaTxt": "qua, 24 de mar",
+   "voltaTxt": "qua, 31 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Real Praia Hotel, na Orla de Atalaia, apto Duplo Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour + praia em Aracaju"
+    ],
+    [
+     "🚤",
+     "Passeio ao Cânion do Xingó com catamarã"
+    ],
+    [
+     "🏝️",
+     "Passeio a Mangue Seco"
+    ]
+   ],
+   "pix": "6.994,78",
+   "parcelas": 15,
+   "parcela": "499,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-16",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NTQyOTR8MEBwK5Cw3RErs6ESyjYX7lw",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 24 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "24/03",
+        "hora": "11:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "24/03",
+        "hora": "13:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1235",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "24/03",
+        "hora": "15:25",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "24/03",
+        "hora": "18:05",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "voo": "G3 1654",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h15 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 31 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "31/03",
+        "hora": "12:35",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "chegada": {
+        "data": "31/03",
+        "hora": "15:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1653",
+       "duracao": "2h40"
+      },
+      {
+       "saida": {
+        "data": "31/03",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "31/03",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1238",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h55 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Real Praia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "24/03 (14h)",
+    "checkout": "31/03 (12h)",
+    "tarifa": "Reembolsável até 20/02/2027",
+    "destaque": "🏖️ Na Orla de Atalaia, em frente aos Lagos e ao Oceanário",
+    "endereco": "Orla de Atalaia · Aracaju (SE)",
+    "mapa": "Real Praia Hotel Aracaju",
+    "descricao": "Hotel na Orla de Atalaia, em frente aos Lagos e ao Oceanário, a 5 km do aeroporto. Tem piscina externa com bar, restaurante, salão de jogos com bilhar, espaço fitness, room service 24h e estacionamento fechado.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/3186/Property/874972.jpeg",
+     "https://media.omnibees.com/Images/3186/Property/1403448.jpg",
+     "https://media.omnibees.com/Images/3186/Property/1116143.jpeg",
+     "https://media.omnibees.com/Images/3186/Property/233181.jpg",
+     "https://media.omnibees.com/Images/3186/Property/292648.jpg",
+     "https://media.omnibees.com/Images/3186/Property/292690.jpg",
+     "https://media.omnibees.com/Images/3186/Property/874942.jpg",
+     "https://media.omnibees.com/Images/3186/Property/292649.jpg",
+     "https://media.omnibees.com/Images/3186/Property/292650.jpg",
+     "https://media.omnibees.com/Images/3186/Property/292651.jpg",
+     "https://media.omnibees.com/Images/3186/Property/292652.jpg"
+    ],
+    "quarto": {
+     "nome": "Duplo Casal",
+     "descricao": "Apartamento com cama de casal, ar-condicionado, TV a cabo, cofre, frigobar e Wi-Fi grátis.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV a cabo",
+      "Cofre",
+      "Frigobar",
+      "Wi-Fi",
+      "Room service 24h"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/3186/Property/292695.jpg",
+      "https://media.omnibees.com/Images/3186/Property/292694.jpg",
+      "https://media.omnibees.com/Images/3186/Property/292697.jpg",
+      "https://media.omnibees.com/Images/3186/Property/292698.jpg",
+      "https://media.omnibees.com/Images/3186/Property/292696.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado do Aeroporto de Aracaju até a hospedagem e de volta no último dia.",
+     "info": [
+      "Válido para hotéis da orla de Aracaju",
+      "Datas dos passeios combinadas com o receptivo na chegada"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour + praia em Aracaju",
+     "quando": "Diário · 9h30 às 16h30",
+     "descricao": "Três horas pelos pontos turísticos da capital, como a Colina de Santo Antônio, a Catedral, a Orla de Atalaia e os mercados, e depois tarde na Praia de Aruana.",
+     "info": [
+      "Alimentação não inclusa",
+      "Já sair do hotel com roupa de praia"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🚤",
+     "nome": "Cânion do Xingó com catamarã",
+     "quando": "Dia inteiro",
+     "descricao": "Navegação de catamarã entre os paredões do 5º maior cânion navegável do mundo, no Rio São Francisco, cenário de novelas como Velho Chico.",
+     "info": [
+      "Catamarã incluso"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Mangue Seco",
+     "quando": "Diário · 7h às 18h",
+     "descricao": "Travessia de barco pelos rios Piauitinga e Real até o vilarejo onde foi gravada Tieta do Agreste, com dunas e praia acessadas de buggy.",
+     "info": [
+      "Barco incluso",
+      "Buggy pago à parte, em dinheiro, na associação de bugueiros",
+      "Alimentação não inclusa"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/377ED0074D625C061879A6B097857E24.jpg"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.474,08",
+     "por": "6.994,78",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 498,27 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.474,08",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 2,
+        "valor": "3.737,04",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 3,
+        "valor": "2.491,36",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 4,
+        "valor": "1.868,52",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 5,
+        "valor": "1.494,82",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 6,
+        "valor": "1.245,68",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 7,
+        "valor": "1.067,73",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 8,
+        "valor": "934,26",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 9,
+        "valor": "830,45",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 10,
+        "valor": "747,41",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 11,
+        "valor": "679,46",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 12,
+        "valor": "622,84",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 13,
+        "valor": "574,93",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 14,
+        "valor": "533,86",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 15,
+        "valor": "498,27",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.245,68 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.474,08",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 2,
+        "valor": "3.737,04",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 3,
+        "valor": "2.491,36",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 4,
+        "valor": "1.868,52",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 5,
+        "valor": "1.494,82",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 6,
+        "valor": "1.245,68",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.245,68 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.474,08",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 2,
+        "valor": "3.737,04",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 3,
+        "valor": "2.491,36",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 4,
+        "valor": "1.868,52",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 5,
+        "valor": "1.494,82",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       },
+       {
+        "n": 6,
+        "valor": "1.245,68",
+        "obs": "sem acréscimo",
+        "total": "7.474,08"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 14x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 246,
+   "inicial": true
+  },
+  {
    "slug": "aracaju-makai-resort-all-inclusive-24-a-31-mar-transfer-gratis",
    "destino": "Aracaju",
    "titulo": "All Inclusive no Makai Resort Aracaju: 7 noites pé na areia, com transfer GRÁTIS",
