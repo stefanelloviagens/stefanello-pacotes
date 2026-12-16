@@ -306,6 +306,7 @@ dialog.dmapa::backdrop{background:rgba(0,0,0,.6)}
 .trecho{display:grid;grid-template-columns:1fr 90px 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px dashed var(--line)}
 .pt{display:flex;flex-direction:column;min-width:0}.pt.fim{text-align:right;align-items:flex-end}
 .pt b{font-family:Archivo,sans-serif;font-size:24px;line-height:1}
+.quebra{grid-column:1/-1;background:#fff7ed;border:2px dashed #fb923c;color:#9a3412;border-radius:14px;padding:12px 16px;font-weight:700;font-size:15px;text-align:center}
 .pt .dia{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px}.pt .dia.mud{color:#c2410c}
 .pt .iata{font-weight:800;color:var(--sea);font-size:14px;margin-top:2px}
 .pt span{font-size:14px}.pt small{font-size:12px;color:var(--muted);line-height:1.3}
@@ -719,7 +720,8 @@ def bloco_voo(v, ano=None):
 <div class="linha"><span>{PLANE}</span><small>{e(t['duracao'])}<br>{e(t.get('voo',''))}</small></div>
 <div class="pt fim">{dc}<b>{e(c['hora'])}</b><span class="iata">{e(c['iata'])}</span><span>{e(c['cidade'])}</span><small>{e(c['aeroporto'])}</small></div></div>""")
     bag = "".join(f"<li>🧳 {e(b)}</li>" for b in v.get("bagagem", []))
-    return f"""<article class="voo"><header><span class="tag-voo">{e(v['tipo'])}</span><b>{e(v['data'])}</b><span class="cia">{e(v['cia'])}</span></header>
+    pre = f'<div class="quebra">🔁 {e(v["conexaoAntes"])}</div>' if v.get("conexaoAntes") else ""
+    return pre + f"""<article class="voo"><header><span class="tag-voo">{e(v['tipo'])}</span><b>{e(v['data'])}</b><span class="cia">{e(v['cia'])}</span></header>
 <p class="resumo">{e(v.get('resumo',''))}</p>{''.join(trechos)}<ul class="bag">{bag}</ul></article>"""
 
 

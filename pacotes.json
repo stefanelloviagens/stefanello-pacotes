@@ -141,9 +141,8 @@
        "duracao": "3h25"
       }
      ],
-     "conexoes": [
-      "Bilhete separado: em Orlando passa pela imigração e faz o novo embarque com tempo de sobra, no mesmo aeroporto"
-     ]
+     "conexoes": [],
+     "conexaoAntes": "Quebra de trecho em Orlando (MCO): 7h15 de conexão · chega seg, 01/02 às 12:35 e embarca às 19:50 no mesmo aeroporto (passa pela imigração e despacha a mala de novo)"
     },
     {
      "tipo": "Kansas City → Orlando",
@@ -173,9 +172,7 @@
        "duracao": "2h45"
       }
      ],
-     "conexoes": [
-      "6h25 de folga em Orlando, no mesmo aeroporto, até o voo da GOL"
-     ]
+     "conexoes": []
     },
     {
      "tipo": "Volta",
@@ -244,7 +241,8 @@
      "conexoes": [
       "Espera de 3h40 em Bogotá",
       "Espera de 5h10 no Rio de Janeiro (Galeão)"
-     ]
+     ],
+     "conexaoAntes": "Quebra de trecho em Orlando (MCO): 6h25 de conexão · chega sex, 30/07 às 08:45 e embarca às 15:10 no mesmo aeroporto (despacha a mala de novo)"
     }
    ],
    "servicos": [],
