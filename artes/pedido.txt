@@ -31,3 +31,6 @@ passaporte-passos2/c4.html passaporte-passos2_4.png
 passaporte-passos2/c5.html passaporte-passos2_5.png
 passaporte-passos2/c6.html passaporte-passos2_6.png
 # 1797259293
+aracaju-246/s1.html aracaju-246_s1.png 1920
+aracaju-246/s2.html aracaju-246_s2.png 1920
+# 1797435253
