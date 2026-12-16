@@ -306,6 +306,7 @@ dialog.dmapa::backdrop{background:rgba(0,0,0,.6)}
 .trecho{display:grid;grid-template-columns:1fr 90px 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px dashed var(--line)}
 .pt{display:flex;flex-direction:column;min-width:0}.pt.fim{text-align:right;align-items:flex-end}
 .pt b{font-family:Archivo,sans-serif;font-size:24px;line-height:1}
+.pt .dia{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px}.pt .dia.mud{color:#c2410c}
 .pt .iata{font-weight:800;color:var(--sea);font-size:14px;margin-top:2px}
 .pt span{font-size:14px}.pt small{font-size:12px;color:var(--muted);line-height:1.3}
 .linha{text-align:center;color:var(--muted);font-size:11.5px;line-height:1.3;position:relative}
@@ -685,16 +686,38 @@ def index():
 PLANE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg>'
 
 
-def bloco_voo(v):
+def ano_voo(p, v):
+    ida = str(p.get("ida") or "")[:4]
+    volta = str(p.get("volta") or ida)[:4]
+    try:
+        m = int(str(v["trechos"][0]["saida"]["data"]).split("/")[1])
+        mi = int(str(p.get("ida"))[5:7])
+        return int(ida) if m >= mi else int(volta)
+    except Exception:
+        return ida or None
+
+
+def dia_txt(dd, ano):
+    import datetime
+    try:
+        d_, m_ = [int(x) for x in str(dd).split("/")[:2]]
+        dt = datetime.date(int(ano), m_, d_)
+        return ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"][dt.weekday()] + ", " + f"{d_:02d}/{m_:02d}"
+    except Exception:
+        return str(dd or "")
+
+
+def bloco_voo(v, ano=None):
     trechos = []
     for i, t in enumerate(v["trechos"]):
         if i > 0 and i - 1 < len(v.get("conexoes", [])):
             trechos.append(f'<div class="conex">⏱ {e(v["conexoes"][i-1])}</div>')
         s, c = t["saida"], t["chegada"]
-        dia = f' <small>({e(c["data"])})</small>' if c.get("data") and c["data"] != s.get("data") else ""
-        trechos.append(f"""<div class="trecho"><div class="pt"><b>{e(s['hora'])}</b><span class="iata">{e(s['iata'])}</span><span>{e(s['cidade'])}</span><small>{e(s['aeroporto'])}</small></div>
+        ds = f'<em class="dia">{e(dia_txt(s.get("data"), ano))}</em>' if s.get("data") and ano else ""
+        dc = f'<em class="dia{" mud" if c.get("data") != s.get("data") else ""}">{e(dia_txt(c.get("data"), ano))}</em>' if c.get("data") and ano else (f' <small>({e(c["data"])})</small>' if c.get("data") and c["data"] != s.get("data") else "")
+        trechos.append(f"""<div class="trecho"><div class="pt">{ds}<b>{e(s['hora'])}</b><span class="iata">{e(s['iata'])}</span><span>{e(s['cidade'])}</span><small>{e(s['aeroporto'])}</small></div>
 <div class="linha"><span>{PLANE}</span><small>{e(t['duracao'])}<br>{e(t.get('voo',''))}</small></div>
-<div class="pt fim"><b>{e(c['hora'])}</b>{dia}<span class="iata">{e(c['iata'])}</span><span>{e(c['cidade'])}</span><small>{e(c['aeroporto'])}</small></div></div>""")
+<div class="pt fim">{dc}<b>{e(c['hora'])}</b><span class="iata">{e(c['iata'])}</span><span>{e(c['cidade'])}</span><small>{e(c['aeroporto'])}</small></div></div>""")
     bag = "".join(f"<li>🧳 {e(b)}</li>" for b in v.get("bagagem", []))
     return f"""<article class="voo"><header><span class="tag-voo">{e(v['tipo'])}</span><b>{e(v['data'])}</b><span class="cia">{e(v['cia'])}</span></header>
 <p class="resumo">{e(v.get('resumo',''))}</p>{''.join(trechos)}<ul class="bag">{bag}</ul></article>"""
@@ -847,7 +870,7 @@ def detalhes(p):
     out.append(bloco_rota(p))
     out.append(bloco_itinerario(p))
     if p.get("voos"):
-        out.append('<section class="det" id="voos"><h2>✈️ Voos do pacote</h2><div class="voos">' + "".join(bloco_voo(v) for v in p["voos"]) + '</div><p class="aviso">Horários e números de voo da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>')
+        out.append('<section class="det" id="voos"><h2>✈️ Voos do pacote</h2><div class="voos">' + "".join(bloco_voo(v, ano_voo(p, v)) for v in p["voos"]) + '</div><p class="aviso">Horários e números de voo da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>')
     out.append(bloco_hoteis(p))
     h = p.get("hotel")
     if h:
@@ -977,7 +1000,7 @@ def pagina_roteiro(p):
 <section class="det" id="roteiro"><h2>🗓️ Roteiro dia a dia</h2><div class="dias">{''.join(dias)}</div><p class="aviso">Horários de referência; podem ser ajustados conforme o agendamento das visitas.</p></section>
 <section class="det" id="atracoes"><h2>⛪ Os passeios do roteiro</h2><div class="atr">{atr}</div></section>
 <section class="det" id="galeria"><h2>📸 Visitas monitoradas no Santuário</h2><p>{e(p.get('galeriaTxt',''))}</p>{galeria(p.get('galeria', []), 'Visita monitorada no Santuário Nacional', 'gv')}</section>
-<section class="det" id="voos"><h2>✈️ Voos</h2><div class="voos">{''.join(bloco_voo(v) for v in p['voos'])}</div><p class="aviso">Horários da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>
+<section class="det" id="voos"><h2>✈️ Voos</h2><div class="voos">{''.join(bloco_voo(v, ano_voo(p, v)) for v in p['voos'])}</div><p class="aviso">Horários da cotação atual. A companhia pode alterar até o embarque; a gente te avisa qualquer mudança.</p></section>
 <section class="det" id="hotel"><h2>🏨 Hospedagem</h2><div class="hot"><div><h3>{e(h['nome'])}</h3><p class="hmeta">{e(h.get('endereco',''))}{mapa_hotel(h)[0]}</p>{mapa_hotel(h)[1]}
 <div class="hfacts"><span><b>{h['noites']}</b> noites</span>{f'<span>🛏️ {e(h["acomodacao"])}</span>' if h.get('acomodacao') else ''}<span>Check-in {e(h['checkin'])}</span><span>Check-out {e(h['checkout'])}</span>{f'<span class="refs">🍽️ <b>{e(h["refeicoes"])}</b></span>' if h.get('refeicoes') else ''}</div><p>{e(h.get('descricao',''))}</p></div></div>{galeria(h.get('fotos', []), h['nome'], 'gh')}</section>
 {f'<section class="det" id="info"><div class="box"><h2>ℹ️ Informações importantes das visitas</h2><ul class="pg-info">{"".join(f"<li>{e(x)}</li>" for x in p["infoVisitas"])}</ul></div></section>' if p.get('infoVisitas') else ''}
