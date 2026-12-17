@@ -65911,6 +65911,439 @@
    "internacional": true,
    "pessoasTxt": "2 adultos",
    "campanha": "neve-santiago"
+  },
+  {
+   "slug": "porto-de-galinhas-marulhos-resort-muro-alto-5-a-12-abr",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas no Marulhos Resort, pé na areia em Muro Alto",
+   "chamada": "Sete noites no Marulhos Resort, pé na areia na Praia de Muro Alto, com café da manhã, cinco piscinas, voo GOL saindo de Porto Alegre e transfer.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-04-05",
+   "volta": "2027-04-12",
+   "idaTxt": "seg, 5 de abr",
+   "voltaTxt": "seg, 12 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL, saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Marulhos Resort by MAI, apartamento Superior (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ]
+   ],
+   "pix": "7.055,23",
+   "parcelas": 15,
+   "parcela": "504,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-17",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjA1MjN8MOFAMTyXES7U3g2qFSEKYNM",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 5 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 5h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/04",
+        "hora": "10:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "05/04",
+        "hora": "12:05",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2085",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "05/04",
+        "hora": "13:05",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "05/04",
+        "hora": "15:55",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1878",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 12 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/04",
+        "hora": "10:35",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "12/04",
+        "hora": "14:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1615",
+       "duracao": "3h25"
+      },
+      {
+       "saida": {
+        "data": "12/04",
+        "hora": "14:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "12/04",
+        "hora": "16:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1280",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 50min em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Marulhos Resort by MAI",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "05/04 (14h)",
+    "checkout": "12/04 (12h)",
+    "tarifa": "Reembolsável até 28/03/2027",
+    "destaque": "Pé na areia em Muro Alto, o \"mar de piscina\" de Porto de Galinhas",
+    "endereco": "Praia de Muro Alto · Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "Resort pé na areia em frente à Praia de Muro Alto, com 40 mil m², cinco piscinas, restaurantes, bar, quadra poliesportiva, campo de futebol, tênis, kids club e salão de jogos. Fica a 6 km do centrinho de Porto de Galinhas e a 60 km do aeroporto do Recife.",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "CAFÉ DA MANHÃ",
+     "resumo": "Buffet de café da manhã todos os dias no restaurante do resort, com frutas, pães e frios.",
+     "inclui": [
+      "Café da manhã todos os dias",
+      "Uso da estrutura: 5 piscinas, quadras, kids club e salão de jogos"
+     ],
+     "naoInclui": [
+      "Almoço e jantar",
+      "Bebidas e consumo no bar"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/6022/Property/208784.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208770.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208771.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208772.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208773.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208774.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208775.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208776.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208779.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208780.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208781.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208782.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208783.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208785.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208786.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208787.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208788.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208789.jpg",
+     "https://media.omnibees.com/Images/6022/Property/208791.jpg"
+    ],
+    "quarto": {
+     "nome": "Superior",
+     "descricao": "Apartamento de 35 m² com varanda, 1 cama de casal e 1 de solteiro.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Varanda",
+      "TV a cabo",
+      "Frigobar",
+      "Wi-Fi",
+      "Secador de cabelo",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/6022/RoomTypes/1180345.jpg",
+      "https://media.omnibees.com/Images/6022/RoomTypes/1180346.jpeg",
+      "https://media.omnibees.com/Images/6022/RoomTypes/1180352.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca no hotel é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.556,01",
+     "por": "7.055,23",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 503,73 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.556,01",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 2,
+        "valor": "3.778,01",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 3,
+        "valor": "2.518,67",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 4,
+        "valor": "1.889,00",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 5,
+        "valor": "1.511,20",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 6,
+        "valor": "1.259,34",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 7,
+        "valor": "1.079,43",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 8,
+        "valor": "944,50",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 9,
+        "valor": "839,56",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 10,
+        "valor": "755,60",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 11,
+        "valor": "686,91",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 12,
+        "valor": "629,67",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 13,
+        "valor": "581,23",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 14,
+        "valor": "539,72",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 15,
+        "valor": "503,73",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.259,34 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.556,01",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 2,
+        "valor": "3.778,01",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 3,
+        "valor": "2.518,67",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 4,
+        "valor": "1.889,00",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 5,
+        "valor": "1.511,20",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 6,
+        "valor": "1.259,34",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.259,34 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.556,01",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 2,
+        "valor": "3.778,01",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 3,
+        "valor": "2.518,67",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 4,
+        "valor": "1.889,00",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 5,
+        "valor": "1.511,20",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       },
+       {
+        "n": 6,
+        "valor": "1.259,34",
+        "obs": "sem acréscimo",
+        "total": "7.556,01"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 250,
+   "inicial": true
   }
  ],
  "campanhas": [
