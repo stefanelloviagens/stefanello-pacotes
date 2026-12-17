@@ -66582,7 +66582,8 @@
    "precoUnid": "por pessoa",
    "grupo": "jericoacoara-calamarina-julho-2027-5-pessoas",
    "opcao": 1,
-   "opcaoNome": "26/07 a 02/08 (seg a seg)"
+   "opcaoNome": "26/07 a 02/08 (seg a seg)",
+   "precoPorPessoa": true
   },
   {
    "slug": "jericoacoara-pousada-calamarina-23-a-30-jul-5-pessoas",
@@ -66821,7 +66822,8 @@
    "precoUnid": "por pessoa",
    "grupo": "jericoacoara-calamarina-julho-2027-5-pessoas",
    "opcao": 2,
-   "opcaoNome": "23/07 a 30/07 (sex a sex)"
+   "opcaoNome": "23/07 a 30/07 (sex a sex)",
+   "precoPorPessoa": true
   }
  ],
  "campanhas": [
