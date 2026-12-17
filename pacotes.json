@@ -66446,7 +66446,7 @@
      "tipo": "Volta",
      "data": "seg, 2 de ago",
      "cia": "LATAM",
-     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h05",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h55",
      "bagagem": [
       "1 mala de mão",
       "1 item pessoal (mochila)"
@@ -66458,7 +66458,7 @@
         "hora": "11:10",
         "iata": "JJD",
         "cidade": "Jericoacoara",
-        "aeroporto": "Aeroporto de Jericoacoara"
+        "aeroporto": "Aeroporto Comte. Ariston Pessoa"
        },
        "chegada": {
         "data": "02/08",
@@ -66467,30 +66467,30 @@
         "cidade": "São Paulo",
         "aeroporto": "Guarulhos"
        },
-       "voo": "LATAM",
+       "voo": "LA 3659",
        "duracao": "3h35"
       },
       {
        "saida": {
         "data": "02/08",
-        "hora": "15:30",
+        "hora": "17:20",
         "iata": "GRU",
         "cidade": "São Paulo",
         "aeroporto": "Guarulhos"
        },
        "chegada": {
         "data": "02/08",
-        "hora": "17:15",
+        "hora": "19:05",
         "iata": "POA",
         "cidade": "Porto Alegre",
         "aeroporto": "Aeroporto Salgado Filho"
        },
-       "voo": "LATAM",
+       "voo": "LA 3422",
        "duracao": "1h45"
       }
      ],
      "conexoes": [
-      "Espera de 45min em Guarulhos, sem troca de aeroporto"
+      "Espera de 2h35 em Guarulhos, sem troca de aeroporto"
      ]
     }
    ],
