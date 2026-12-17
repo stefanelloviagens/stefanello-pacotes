@@ -53,3 +53,5 @@ pg-247/s1.html pg-247_s1.png 1920
 # 1797438742
 sant-248/s1.html sant-248_s1.png 1920
 # 1797439735
+sorteio-rio/p1.html sorteio-rio-p1.png 1350
+# 1797534115
