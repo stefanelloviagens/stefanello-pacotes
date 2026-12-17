@@ -66579,7 +66579,249 @@
    },
    "cod": 251,
    "inicial": false,
-   "precoUnid": "por pessoa"
+   "precoUnid": "por pessoa",
+   "grupo": "jericoacoara-calamarina-julho-2027-5-pessoas",
+   "opcao": 1,
+   "opcaoNome": "26/07 a 02/08 (seg a seg)"
+  },
+  {
+   "slug": "jericoacoara-pousada-calamarina-23-a-30-jul-5-pessoas",
+   "destino": "Jericoacoara",
+   "titulo": "Jericoacoara na Pousada Calamarina: 7 noites com café da manhã para 5 pessoas",
+   "chamada": "Sete noites em Jeri, a uns 195 m do centrinho da vila, com café da manhã, transfer e voos da LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "",
+   "foto": "https://images.unsplash.com/photo-1636651746051-d8dfe189d618?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 5,
+   "pessoasTxt": "pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-07-23",
+   "volta": "2027-07-30",
+   "idaTxt": "sex, 23 de jul",
+   "voltaTxt": "sex, 30 de jul",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "7 noites na Pousada Rede Andrade Calamarina: 2 apartamentos, uma cama para cada pessoa (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / pousada / aeroporto"
+    ],
+    [
+     "🧳",
+     "Mala de mão e item pessoal (mochila) em todos os voos"
+    ],
+    [
+     "🤝",
+     "Check-in, suporte e atendimento Stefanello Viagens"
+    ]
+   ],
+   "pix": "4.000,00",
+   "parcelas": 10,
+   "parcela": "418,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-17",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 23 de jul",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h30",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal (mochila)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/07",
+        "hora": "09:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/07",
+        "hora": "11:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LATAM",
+       "duracao": "2h00"
+      },
+      {
+       "saida": {
+        "data": "23/07",
+        "hora": "13:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "23/07",
+        "hora": "16:45",
+        "iata": "JJD",
+        "cidade": "Jericoacoara",
+        "aeroporto": "Aeroporto de Jericoacoara"
+       },
+       "voo": "LATAM",
+       "duracao": "3h25"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Guarulhos, sem troca de aeroporto"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 30 de jul",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal (mochila)"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/07",
+        "hora": "11:10",
+        "iata": "JJD",
+        "cidade": "Jericoacoara",
+        "aeroporto": "Aeroporto Comte. Ariston Pessoa"
+       },
+       "chegada": {
+        "data": "30/07",
+        "hora": "14:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3659",
+       "duracao": "3h35"
+      },
+      {
+       "saida": {
+        "data": "30/07",
+        "hora": "17:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "30/07",
+        "hora": "19:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3422",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h35 em Guarulhos, sem troca de aeroporto"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Rede Andrade Calamarina",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "23/07 (14h)",
+    "checkout": "30/07",
+    "destaque": "🌴 Na Vila de Jericoacoara, a uns 195 m do centro e poucos minutos a pé da praia",
+    "endereco": "Vila de Jericoacoara (CE) · a uns 195 m do centro",
+    "mapa": "Rede Andrade Calamarina, Jericoacoara CE",
+    "descricao": "Pousada aconchegante e cheia de verde na Vila de Jericoacoara, com caminhos de pedra entre os jardins, área de descanso com redes e café da manhã regional servido todos os dias. Fica a poucos minutos a pé da praia e da rua principal da vila, com restaurantes e bares por perto. Wi-Fi grátis.",
+    "fotos": [
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/7c18f42a.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/399853fb.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/e0ebc75c.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/f29e7465.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/dff118c7.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/fe21bff7.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/cf379454.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/1a754630.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/079c1641.jpg",
+     "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/0ff8c2af.jpg"
+    ],
+    "quarto": {
+     "nome": "2 apartamentos: Standard Triplo Twin + Standard Duplo Twin",
+     "descricao": "O grupo fica em 2 apartamentos, com uma cama para cada pessoa: o Standard Triplo Twin tem 3 camas de solteiro separadas e o Standard Duplo Twin tem 2 camas de solteiro separadas.",
+     "comodidades": [
+      "🛏️ Triplo Twin: 3 camas separadas",
+      "🛏️ Duplo Twin: 2 camas separadas",
+      "❄️ Ar-condicionado",
+      "📺 TV",
+      "🧊 Frigobar",
+      "🚿 Banheiro privativo",
+      "📶 Wi-Fi grátis"
+     ],
+     "fotos": [
+      "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/1a754630.jpg",
+      "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/fe21bff7.jpg",
+      "https://images.trvl-media.com/lodging/110000000/109450000/109442000/109441923/079c1641.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Translado entre o Aeroporto de Jericoacoara e a pousada na Vila, na ida e na volta (cerca de 1 hora de estrada).",
+     "info": []
+    }
+   ],
+   "pagamento": {
+    "outras": [
+     {
+      "icone": "💰",
+      "nome": "PIX à vista",
+      "resumo": "R$ 4.000,00 por pessoa no PIX",
+      "texto": "Pagamento à vista por PIX."
+     },
+     {
+      "icone": "🤝",
+      "nome": "Entrada + 5x no cartão",
+      "resumo": "Entrada de R$ 2.000,00 no PIX + 5x de R$ 418,00 no cartão (por pessoa)",
+      "texto": "Metade no PIX de entrada e o restante em 5 parcelas no cartão de crédito."
+     },
+     {
+      "icone": "💳",
+      "nome": "10x no cartão",
+      "resumo": "10x de R$ 418,00 no cartão (por pessoa)",
+      "texto": "Parcelamento em 10x no cartão de crédito."
+     },
+     {
+      "icone": "🙋",
+      "nome": "Por pessoa",
+      "resumo": "Cada pessoa escolhe a sua forma de pagamento",
+      "texto": "Cada pessoa pode pagar a sua parte separadamente."
+     }
+    ],
+    "info": [
+     "As passagens são emitidas após a confirmação do pagamento (ou da entrada) de todo o grupo.",
+     "Valores sujeitos à disponibilidade e alteração sem aviso prévio."
+    ]
+   },
+   "cod": 252,
+   "inicial": false,
+   "precoUnid": "por pessoa",
+   "grupo": "jericoacoara-calamarina-julho-2027-5-pessoas",
+   "opcao": 2,
+   "opcaoNome": "23/07 a 30/07 (sex a sex)"
   }
  ],
  "campanhas": [
