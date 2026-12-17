@@ -66384,9 +66384,9 @@
      "Check-in, suporte e atendimento Stefanello Viagens"
     ]
    ],
-   "pix": "4.190,81",
+   "pix": "4.000,00",
    "parcelas": 10,
-   "parcela": "438,00",
+   "parcela": "418,00",
    "outrasDatas": "",
    "publicado": "2026-12-17",
    "orcamento": "",
@@ -66548,13 +66548,32 @@
    "pagamento": {
     "outras": [
      {
+      "icone": "💰",
+      "nome": "PIX à vista",
+      "resumo": "R$ 4.000,00 por pessoa no PIX",
+      "texto": "Pagamento à vista por PIX."
+     },
+     {
+      "icone": "🤝",
+      "nome": "Entrada + 5x no cartão",
+      "resumo": "Entrada de R$ 2.000,00 no PIX + 5x de R$ 418,00 no cartão (por pessoa)",
+      "texto": "Metade no PIX de entrada e o restante em 5 parcelas no cartão de crédito."
+     },
+     {
+      "icone": "💳",
+      "nome": "10x no cartão",
+      "resumo": "10x de R$ 418,00 no cartão (por pessoa)",
+      "texto": "Parcelamento em 10x no cartão de crédito."
+     },
+     {
       "icone": "🙋",
       "nome": "Por pessoa",
-      "resumo": "R$ 4.190,81 no PIX ou 10x de R$ 438,00 no cartão (total R$ 4.380,00)",
-      "texto": "Cada pessoa pode pagar a sua parte separadamente, no PIX ou no cartão."
+      "resumo": "Cada pessoa escolhe a sua forma de pagamento",
+      "texto": "Cada pessoa pode pagar a sua parte separadamente."
      }
     ],
     "info": [
+     "As passagens são emitidas após a confirmação do pagamento (ou da entrada) de todo o grupo.",
      "Valores sujeitos à disponibilidade e alteração sem aviso prévio."
     ]
    },
