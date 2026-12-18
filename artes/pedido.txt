@@ -57,3 +57,12 @@ sorteio-rio/p1.html sorteio-rio-p1.png 1350
 # 1797534115
 sorteio-rio/p1.html sorteio-rio-p1.png 1350
 # 1797534318
+carrossel-2027/c1.html carrossel-2027-1.png 1350
+carrossel-2027/c2.html carrossel-2027-2.png 1350
+carrossel-2027/c3.html carrossel-2027-3.png 1350
+carrossel-2027/c4.html carrossel-2027-4.png 1350
+carrossel-2027/c5.html carrossel-2027-5.png 1350
+carrossel-2027/c6.html carrossel-2027-6.png 1350
+carrossel-2027/c7.html carrossel-2027-7.png 1350
+carrossel-2027/c8.html carrossel-2027-8.png 1350
+# 1797556489
