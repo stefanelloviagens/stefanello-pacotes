@@ -70860,6 +70860,940 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "slug": "punta-cana-impressive-all-inclusive-ilha-saona-3-a-11-jun",
+   "destino": "Punta Cana",
+   "titulo": "Punta Cana All Inclusive no Impressive Punta Cana + Ilha Saona",
+   "chamada": "Sete noites all inclusive em Bávaro, no Caribe, com passeio de catamarã à Ilha Saona, transfer grátis e seguro viagem incluso. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
+   "foto": "https://media.omnibees.com/Images/7865/Property/1191673.jpg",
+   "img": "",
+   "pessoas": 2,
+   "dias": 9,
+   "noites": 7,
+   "ida": "2027-06-03",
+   "volta": "2027-06-11",
+   "idaTxt": "qui, 3 de jun",
+   "voltaTxt": "sex, 11 de jun (chegada)",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas internacionais de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Impressive Punta Cana, quarto Vista Tropical, 7 noites (ALL INCLUSIVE)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto GRÁTIS"
+    ],
+    [
+     "⛵",
+     "Passeio de catamarã à Ilha Saona, com almoço e bebidas"
+    ],
+    [
+     "🛡️",
+     "Seguro viagem internacional"
+    ]
+   ],
+   "pix": "17.348,01",
+   "parcelas": 15,
+   "parcela": "1.231,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjgyMzJ8MIdwAIJqtElOEiUPnCaybr4",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 3 de jun",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima (Peru) · 12h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/06",
+        "hora": "07:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/06",
+        "hora": "10:25",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2423",
+       "duracao": "4h55"
+      },
+      {
+       "saida": {
+        "data": "03/06",
+        "hora": "12:35",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "03/06",
+        "hora": "18:50",
+        "iata": "PUJ",
+        "cidade": "Punta Cana",
+        "aeroporto": "Aeroporto Internacional de Punta Cana"
+       },
+       "voo": "LA 2450",
+       "duracao": "5h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h10 em Lima"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qui, 10 de jun",
+     "cia": "LATAM",
+     "resumo": "2 conexões (Lima e Guarulhos) · 16h10 · chega sex, 11/06 às 08:30",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/06",
+        "hora": "15:20",
+        "iata": "PUJ",
+        "cidade": "Punta Cana",
+        "aeroporto": "Aeroporto Internacional de Punta Cana"
+       },
+       "chegada": {
+        "data": "10/06",
+        "hora": "19:30",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2951",
+       "duracao": "5h10"
+      },
+      {
+       "saida": {
+        "data": "10/06",
+        "hora": "21:15",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "11/06",
+        "hora": "04:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 2418",
+       "duracao": "5h"
+      },
+      {
+       "saida": {
+        "data": "11/06",
+        "hora": "06:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "11/06",
+        "hora": "08:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 4524",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Lima",
+      "Espera de 2h30 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Impressive Punta Cana",
+    "regime": "All inclusive",
+    "noites": 7,
+    "checkin": "03/06 (15h)",
+    "checkout": "10/06 (12h)",
+    "tarifa": "Cancelamento grátis até 26/05/2027",
+    "destaque": "🌴 Resort all inclusive pé na areia na Praia de Bávaro",
+    "endereco": "Avenida Alemania · Bávaro, Punta Cana (República Dominicana)",
+    "descricao": "Resort all inclusive de frente pro mar do Caribe na Praia de Bávaro, uma das mais famosas de Punta Cana, com areia branca e água azul-turquesa. Tem piscinas, bares na piscina e na praia, restaurantes buffet e à la carte, academia e animação durante o dia e à noite.",
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE: comida, bebida e lanches à vontade",
+     "resumo": "Tudo que é servido nos restaurantes e bares do resort já está pago, o dia inteiro, além do Wi-Fi.",
+     "inclui": [
+      "Café da manhã, almoço e jantar (buffet e restaurantes à la carte)",
+      "Lanches e petiscos ao longo do dia",
+      "Bebidas à vontade, com e sem álcool, nos bares do resort",
+      "Minibar no quarto",
+      "Wi-Fi grátis",
+      "Parque aquático, piscinas, caiaque e bicicletas"
+     ],
+     "naoInclui": [
+      "Bebidas e vinhos premium",
+      "Spa e massagens",
+      "Passeios fora do resort"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/7865/Property/1191673.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191674.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191675.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191676.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191677.jpg"
+    ],
+    "quarto": {
+     "nome": "Vista Tropical",
+     "descricao": "Quarto com vista pros jardins tropicais do resort, para o casal.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Minibar",
+      "Cofre",
+      "Wi-Fi grátis"
+     ],
+     "fotos": []
+    },
+    "mapa": "Impressive Punta Cana, Bávaro, República Dominicana"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular entre o Aeroporto de Punta Cana e o resort, de cortesia na promoção Fecha Ano de Ofertas.",
+     "info": [
+      "No aeroporto, procure a equipe uniformizada da Brasil Passeios Punta Cana na área dos operadores",
+      "Permite 1 mala grande e 1 bolsa de mão por pessoa",
+      "O horário da volta é combinado com o representante no hotel"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛵",
+     "nome": "Ilha Saona de catamarã",
+     "quando": "Previsto pra 08/06 · dia inteiro",
+     "descricao": "Ida de catamarã à vela (ou lancha) até a Ilha Saona, com música típica a bordo, tempo pra nadar e relaxar na ilha e parada nas piscinas naturais em alto mar na volta.",
+     "info": [
+      "Transporte de ida e volta do hotel",
+      "Almoço buffet e bebidas durante o passeio",
+      "Guia local · das 7h30 às 18h30"
+     ]
+    },
+    {
+     "tipo": "Seguro",
+     "icone": "🛡️",
+     "nome": "Seguro viagem internacional",
+     "quando": "03/06 a 11/06",
+     "descricao": "Seguro viagem internacional (GTA, plano Bronze AL) para os 2, cobrindo toda a viagem, com assistência médica e hospitalar.",
+     "info": []
+    },
+    {
+     "tipo": "Documentos",
+     "icone": "🛂",
+     "nome": "Passaporte válido",
+     "quando": "Antes de viajar",
+     "descricao": "Brasileiro não precisa de visto para a República Dominicana, mas precisa de passaporte válido. A taxa de turismo já vem incluída na passagem.",
+     "info": [
+      "Confira a validade do passaporte com antecedência"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "18.452,50",
+     "por": "17.348,01",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.230,17 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.452,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 2,
+        "valor": "9.226,25",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 3,
+        "valor": "6.150,83",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 4,
+        "valor": "4.613,13",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 5,
+        "valor": "3.690,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 6,
+        "valor": "3.075,42",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 7,
+        "valor": "2.636,07",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 8,
+        "valor": "2.306,56",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 9,
+        "valor": "2.050,28",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 10,
+        "valor": "1.845,25",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 11,
+        "valor": "1.677,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 12,
+        "valor": "1.537,71",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 13,
+        "valor": "1.419,42",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 14,
+        "valor": "1.318,04",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 15,
+        "valor": "1.230,17",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.075,42 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.452,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 2,
+        "valor": "9.226,25",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 3,
+        "valor": "6.150,83",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 4,
+        "valor": "4.613,13",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 5,
+        "valor": "3.690,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 6,
+        "valor": "3.075,42",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.075,42 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.452,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 2,
+        "valor": "9.226,25",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 3,
+        "valor": "6.150,83",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 4,
+        "valor": "4.613,13",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 5,
+        "valor": "3.690,50",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       },
+       {
+        "n": 6,
+        "valor": "3.075,42",
+        "obs": "sem acréscimo",
+        "total": "18.452,50"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 262,
+   "inicial": true,
+   "internacional": true
+  },
+  {
+   "slug": "lisboa-vip-executive-saldanha-belem-sintra-cascais-10-a-17-mar",
+   "destino": "Lisboa",
+   "titulo": "Lisboa com Belém, Sintra, Cabo da Roca e Cascais",
+   "chamada": "Seis noites em Lisboa, no Saldanha, com café da manhã, transfer privativo, passeio por Lisboa e Belém com Pastel de Belém e dia inteiro em Sintra, Cabo da Roca, Cascais e Estoril. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Europa",
+   "foto": "https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 6,
+   "ida": "2027-03-10",
+   "volta": "2027-03-17",
+   "idaTxt": "qua, 10 de mar",
+   "voltaTxt": "qua, 17 de mar (chegada)",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas internacionais de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "VIP Executive Saldanha, 6 noites (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer privativo aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "Passeio por Lisboa e Belém em grupo pequeno, com Pastel de Belém"
+    ],
+    [
+     "🏰",
+     "Passeio a Sintra, Cabo da Roca, Cascais e Estoril"
+    ]
+   ],
+   "pix": "17.038,06",
+   "parcelas": 15,
+   "parcela": "1.217,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjgyOTJ8MOxyciYshaXNNjZcSuB2SSs",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 10 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (chega em Congonhas, sai de Guarulhos) · 14h30 · chega qui, 11/03 às 11:20",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "16:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "18:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 4613",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "22:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "11/03",
+        "hora": "11:20",
+        "iata": "LIS",
+        "cidade": "Lisboa",
+        "aeroporto": "Aeroporto de Lisboa"
+       },
+       "voo": "LA 8148",
+       "duracao": "8h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 4h10 em São Paulo, com troca de aeroporto (Congonhas → Guarulhos)"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 16 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Guarulhos · 22h40 · chega qua, 17/03 às 08:30",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/03",
+        "hora": "13:50",
+        "iata": "LIS",
+        "cidade": "Lisboa",
+        "aeroporto": "Aeroporto de Lisboa"
+       },
+       "chegada": {
+        "data": "16/03",
+        "hora": "21:05",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 8149",
+       "duracao": "11h15"
+      },
+      {
+       "saida": {
+        "data": "17/03",
+        "hora": "06:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "17/03",
+        "hora": "08:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3771",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 9h40 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "VIP Executive Saldanha",
+    "regime": "Café da manhã",
+    "noites": 6,
+    "checkin": "10/03 (chegada 11/03)",
+    "checkout": "16/03",
+    "tarifa": "Não reembolsável",
+    "destaque": "🚇 No centro de Lisboa, a 100 m do metrô Picoas",
+    "endereco": "Rua Fernão Lopes, 25 · Saldanha, Lisboa (Portugal)",
+    "mapa": "VIP Executive Saldanha Hotel, Rua Fernão Lopes 25, Lisboa",
+    "descricao": "Hotel 4 estrelas no Saldanha, centro de Lisboa, a uns 100 m da estação de metrô Picoas e perto de restaurantes, do Marquês de Pombal e da Avenida da Liberdade. Quartos contemporâneos com Wi-Fi grátis, TV de tela plana e janelas com isolamento acústico, bar e recepção 24 horas.",
+    "fotos": [
+     "https://images.trvl-media.com/lodging/1000000/180000/177000/176962/9c6076d7.jpg",
+     "https://images.trvl-media.com/lodging/1000000/180000/177000/176962/6c845560.jpg",
+     "https://images.trvl-media.com/lodging/1000000/180000/177000/176962/2580bbfd.jpg",
+     "https://images.trvl-media.com/lodging/1000000/180000/177000/176962/89541e1e.jpg",
+     "https://images.trvl-media.com/lodging/1000000/180000/177000/176962/3201b1d6.jpg"
+    ],
+    "quarto": {
+     "nome": "Duplo ou Twin Standard",
+     "descricao": "Quarto Standard com cama de casal ou duas de solteiro, com café da manhã.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Wi-Fi grátis",
+      "TV de tela plana",
+      "Janelas com isolamento acústico",
+      "Cofre"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer privativo aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Motorista exclusivo pra vocês entre o Aeroporto de Lisboa e o hotel, na ida e na volta.",
+     "info": [
+      "Na chegada, ponto de encontro 1 (estande azul) no saguão de desembarque",
+      "Na volta, o motorista busca no hotel 4h antes do voo",
+      "1 mala média + 1 item pessoal por pessoa"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "Lisboa e Belém em grupo pequeno",
+     "quando": "12/03 · meio dia",
+     "descricao": "Mirantes do centro histórico, Rossio, Baixa e Chiado de van, e caminhada por Belém: Torre de Belém, Padrão dos Descobrimentos e Mosteiro dos Jerónimos. Termina na fábrica original dos Pastéis de Belém, com degustação.",
+     "info": [
+      "Máximo de 8 pessoas por van",
+      "1 Pastel de Belém por pessoa incluso",
+      "Guia em português"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏰",
+     "nome": "Sintra, Cabo da Roca, Cascais e Estoril",
+     "quando": "14/03 · dia inteiro",
+     "descricao": "Estrada pela costa de Estoril e Cascais, Boca do Inferno e Praia do Guincho, parada no Cabo da Roca (o ponto mais a oeste da Europa continental) e tempo livre no centro histórico de Sintra.",
+     "info": [
+      "Guia em português",
+      "Saída às 9h do centro de Lisboa"
+     ]
+    },
+    {
+     "tipo": "Documentos",
+     "icone": "🛂",
+     "nome": "Passaporte válido",
+     "quando": "Antes de viajar",
+     "descricao": "Brasileiro não precisa de visto pra Portugal em viagem de turismo, mas precisa de passaporte válido. Recomendamos seguro viagem com cobertura na Europa.",
+     "info": [
+      "Confira a validade do passaporte com antecedência",
+      "Seguro viagem não incluso neste pacote"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🧳",
+     "nome": "Bagagem e conexão",
+     "quando": "Ida",
+     "descricao": "A tarifa inclui mala de mão de até 12 kg e item pessoal (sem mala despachada). Na ida, o voo chega em Congonhas e o voo pra Lisboa sai de Guarulhos: são 4h10 pra trocar de aeroporto.",
+     "info": [
+      "Mala despachada pode ser incluída à parte"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "18.243,35",
+     "por": "17.038,06",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.216,22 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.243,35",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 2,
+        "valor": "9.121,67",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 3,
+        "valor": "6.081,12",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 4,
+        "valor": "4.560,84",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 5,
+        "valor": "3.648,67",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 6,
+        "valor": "3.040,56",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 7,
+        "valor": "2.606,19",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 8,
+        "valor": "2.280,42",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 9,
+        "valor": "2.027,04",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 10,
+        "valor": "1.824,33",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 11,
+        "valor": "1.658,49",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 12,
+        "valor": "1.520,28",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 13,
+        "valor": "1.403,33",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 14,
+        "valor": "1.303,10",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 15,
+        "valor": "1.216,22",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.040,56 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.243,35",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 2,
+        "valor": "9.121,67",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 3,
+        "valor": "6.081,12",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 4,
+        "valor": "4.560,84",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 5,
+        "valor": "3.648,67",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 6,
+        "valor": "3.040,56",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.040,56 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.243,35",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 2,
+        "valor": "9.121,67",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 3,
+        "valor": "6.081,12",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 4,
+        "valor": "4.560,84",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 5,
+        "valor": "3.648,67",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       },
+       {
+        "n": 6,
+        "valor": "3.040,56",
+        "obs": "sem acréscimo",
+        "total": "18.243,35"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 263,
+   "inicial": true,
+   "internacional": true,
+   "pessoasTxt": "2 adultos"
   }
  ],
  "campanhas": [
