@@ -66824,6 +66824,1352 @@
    "opcao": 2,
    "opcaoNome": "23/07 a 30/07 (sex a sex)",
    "precoPorPessoa": true
+  },
+  {
+   "slug": "porto-seguro-trancoso-arraial-porto-geraes-31-mar-a-7-abr",
+   "destino": "Porto Seguro",
+   "titulo": "Bahia 3 em 1 no Porto Geraes Praia Hotel: Porto Seguro + Trancoso + Arraial d'Ajuda",
+   "chamada": "Sete noites em Porto Seguro na Páscoa, com café da manhã, transfer, city tour com praia, Trancoso e Arraial d'Ajuda.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-31",
+   "volta": "2027-04-07",
+   "idaTxt": "qua, 31 de mar",
+   "voltaTxt": "qua, 7 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Porto Geraes Praia Hotel, apto Duplo Deluxe (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌊",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "5.987,24",
+   "parcelas": 15,
+   "parcela": "428,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjQ4MDR8MIqpwUkAmCLNjWFJjkzDl88",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 31 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 4h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "31/03",
+        "hora": "10:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "31/03",
+        "hora": "12:05",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2085",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "31/03",
+        "hora": "12:40",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "31/03",
+        "hora": "14:15",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 2038",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 35min no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 7 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 4h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "07/04",
+        "hora": "10:30",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "07/04",
+        "hora": "12:10",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2037",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "07/04",
+        "hora": "12:55",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "07/04",
+        "hora": "15:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2088",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 45min no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Porto Geraes Praia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "31/03 (14h)",
+    "checkout": "07/04",
+    "endereco": "Rua dos Hibiscos, 260 · Praia de Taperapuã, Porto Seguro (BA)",
+    "descricao": "Hotel na Praia de Taperapuã, perto das barracas Axé Moi e Tôa Tôa e da Praia de Ponta Grande. Tem piscina externa, jardim, Wi-Fi grátis e ajuda pra organizar passeios.",
+    "fotos": [
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/d424bc44_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/2d7cff6a_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/f0bb6aa3_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/5bc61be4_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/be7afe87_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/5746b72f_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/780f35ea_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/90216dd4_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/daf874c2_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/705ab648_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/18270241_z.jpg"
+    ],
+    "quarto": {
+     "nome": "Duplo Deluxe",
+     "descricao": "Quarto para até 2 pessoas, com ar-condicionado split, Smart TV, frigobar e Wi-Fi.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/18559/RoomTypes/1184165.jpg",
+      "https://media.omnibees.com/Images/18559/RoomTypes/1177128.jpg",
+      "https://media.omnibees.com/Images/18559/RoomTypes/1177129.jpg"
+     ]
+    },
+    "tarifa": "Reembolsável até 28/02/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "No dia seguinte à chegada (01/04), já agendado pelo receptivo",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (8/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/29788767/pexels-photo-29788767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14911611/pexels-photo-14911611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30614479/pexels-photo-30614479.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/6134356/pexels-photo-6134356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742001/pexels-photo-35742001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742007/pexels-photo-35742007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.407,64",
+     "por": "5.987,24",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 427,18 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.407,64",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 2,
+        "valor": "3.203,82",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 3,
+        "valor": "2.135,88",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 4,
+        "valor": "1.601,91",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 5,
+        "valor": "1.281,53",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 6,
+        "valor": "1.067,94",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 7,
+        "valor": "915,38",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 8,
+        "valor": "800,96",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 9,
+        "valor": "711,96",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 10,
+        "valor": "640,76",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 11,
+        "valor": "582,51",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 12,
+        "valor": "533,97",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 13,
+        "valor": "492,90",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 14,
+        "valor": "457,69",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 15,
+        "valor": "427,18",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.067,94 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.407,64",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 2,
+        "valor": "3.203,82",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 3,
+        "valor": "2.135,88",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 4,
+        "valor": "1.601,91",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 5,
+        "valor": "1.281,53",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 6,
+        "valor": "1.067,94",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.067,94 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.407,64",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 2,
+        "valor": "3.203,82",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 3,
+        "valor": "2.135,88",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 4,
+        "valor": "1.601,91",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 5,
+        "valor": "1.281,53",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       },
+       {
+        "n": 6,
+        "valor": "1.067,94",
+        "obs": "sem acréscimo",
+        "total": "6.407,64"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 253
+  },
+  {
+   "slug": "maceio-acqua-inn-maragogi-milagres-gunga-27-fev-a-6-mar",
+   "destino": "Maceió",
+   "titulo": "Maceió com Maragogi, São Miguel dos Milagres, Praia do Gunga e Praia do Francês",
+   "chamada": "Sete noites em Ponta Verde, a uma quadra do mar, com city tour pela Praia do Francês e passeios a Maragogi, São Miguel dos Milagres e Praia do Gunga.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · 4 passeios inclusos",
+   "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-27",
+   "volta": "2027-03-06",
+   "idaTxt": "sáb, 27 de fev",
+   "voltaTxt": "sáb, 6 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Acqua Inn Ponta Verde, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏖️",
+     "City tour panorâmico com Praia do Francês"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ],
+    [
+     "🏖️",
+     "Passeio à Praia do Gunga"
+    ]
+   ],
+   "pix": "6.801,73",
+   "parcelas": 15,
+   "parcela": "486,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjQ4NDl8MKaKgC8n_5QPeQ4Loq8X8As",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 27 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão em Salvador · 5h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "27/02",
+        "hora": "10:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "27/02",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1979",
+       "duracao": "3h15"
+      },
+      {
+       "saida": {
+        "data": "27/02",
+        "hora": "15:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "27/02",
+        "hora": "16:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 6 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "10:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "13:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1547",
+       "duracao": "3h"
+      },
+      {
+       "saida": {
+        "data": "06/03",
+        "hora": "14:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "06/03",
+        "hora": "16:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1280",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h05 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Acqua Inn",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "27/02 (15h)",
+    "checkout": "06/03 (12h)",
+    "tarifa": "Reembolsável até 27/01/2027",
+    "destaque": "Ponta Verde, a uma quadra do mar",
+    "endereco": "Ponta Verde · Maceió (AL)",
+    "descricao": "Hotel econômico da rede MME na Praia de Ponta Verde, a uma quadra do mar, perto do letreiro \"Eu amo Maceió\", do Farol da Ponta Verde e do Caminho de Moisés. Café da manhã incluso.",
+    "fotos": [
+     "https://media.omnibees.com/Images/14140/Property/5352088.jpg",
+     "https://media.omnibees.com/Images/14140/Property/1411254.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857371.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857372.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857370.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857369.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857375.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857377.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857379.jpg",
+     "https://media.omnibees.com/Images/14140/Property/857380.jpg",
+     "https://media.omnibees.com/Images/14140/Property/1307930.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Duplo Casal",
+     "descricao": "Apartamento sem vista mar, com cama de casal, pra até 2 pessoas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Wi-Fi",
+      "Secador de cabelo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/14140/RoomTypes/1307951.jpg",
+      "https://media.omnibees.com/Images/14140/RoomTypes/930343.jpg",
+      "https://media.omnibees.com/Images/14140/RoomTypes/763106.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado regular (compartilhado) entre o Aeroporto de Maceió e o hotel em Ponta Verde.",
+     "info": [
+      "Horário da volta informado um dia antes"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "City tour panorâmico com Praia do Francês",
+     "quando": "Segundas, quartas e sextas",
+     "descricao": "Passeio pelos principais pontos de Maceió e pela orla, seguindo até a Praia do Francês.",
+     "info": [
+      "Passeio regular (compartilhado)",
+      "Refeições e opcionais pagos à parte"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto pra 28/02 (dá pra remarcar com o receptivo)",
+     "descricao": "O Caribe brasileiro, com águas cristalinas e piscinas naturais entre os corais. Acesso ao Beach Club Pontal de Maragogi sem pagar day use.",
+     "info": [
+      "Piscinas naturais, buggy e refeições pagos à parte",
+      "Melhor maré da estadia: 05/03 às 08h33 (0,24 m)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "Passeio a São Miguel dos Milagres",
+     "quando": "Previsto pra 01/03 (dá pra remarcar com o receptivo)",
+     "descricao": "Rota Ecológica dos Milagres, com praias calmas, coqueirais e piscinas naturais.",
+     "info": [
+      "Piscinas naturais e refeições pagos à parte",
+      "Boa maré também em 04/03 às 08h00 (0,37 m)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio à Praia do Gunga",
+     "quando": "Previsto pra 02/03 (dá pra remarcar com o receptivo)",
+     "descricao": "Praia de coqueiral e falésias coloridas na Barra de São Miguel, com mar calmo e mirante.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 04/03 (0,37 m às 8h) e 05/03 (0,24 m às 8h33)",
+     "descricao": "Nas datas previstas no orçamento (28/02 e 01/03) a maré baixa fica acima de 0,6 m, e as piscinas naturais ficam menos bonitas. Sugerimos remarcar Maragogi e Milagres para 04 e 05/03 com o receptivo.",
+     "info": [
+      "Fonte: tábua de marés de Maceió (Météo Consult)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.283,42",
+     "por": "6.801,73",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 485,56 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.283,42",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 2,
+        "valor": "3.641,71",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 3,
+        "valor": "2.427,81",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 4,
+        "valor": "1.820,86",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 5,
+        "valor": "1.456,68",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 6,
+        "valor": "1.213,90",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 7,
+        "valor": "1.040,49",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 8,
+        "valor": "910,43",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 9,
+        "valor": "809,27",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 10,
+        "valor": "728,34",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 11,
+        "valor": "662,13",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 12,
+        "valor": "606,95",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 13,
+        "valor": "560,26",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 14,
+        "valor": "520,24",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 15,
+        "valor": "485,56",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       }
+      ]
+     },
+     {
+      "nome": "Elo, Amex e Hipercard",
+      "resumo": "Até 6x de R$ 1.213,90 sem acréscimo",
+      "bandeiras": [
+       "Elo",
+       "Amex",
+       "Hipercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.283,42",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 2,
+        "valor": "3.641,71",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 3,
+        "valor": "2.427,81",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 4,
+        "valor": "1.820,86",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 5,
+        "valor": "1.456,68",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       },
+       {
+        "n": 6,
+        "valor": "1.213,90",
+        "obs": "sem acréscimo",
+        "total": "7.283,42"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 254,
+   "inicial": true,
+   "fotoOg": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+   "slug": "porto-de-galinhas-jardins-do-porto-maragogi-23-fev-a-2-mar",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas na Pousada Jardins do Porto + Maragogi",
+   "chamada": "Sete noites a 100 m da praia de Maracaípe, com café da manhã, transfer e passeio a Maragogi no dia de maré baixa.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-23",
+   "volta": "2027-03-02",
+   "idaTxt": "ter, 23 de fev",
+   "voltaTxt": "ter, 2 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Jardins do Porto, a 100 m da praia de Maracaípe, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ]
+   ],
+   "pix": "5.240,45",
+   "parcelas": 15,
+   "parcela": "374,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjQ4NzF8MNCJK_eFHYf3LkNNwXrfecI",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 23 de fev",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 8h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/02",
+        "hora": "16:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/02",
+        "hora": "18:10",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2089",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "23/02",
+        "hora": "22:05",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "24/02",
+        "hora": "00:55",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1884",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h55 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 2 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 9h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "02/03",
+        "hora": "05:30",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "02/03",
+        "hora": "08:30",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1871",
+       "duracao": "3h"
+      },
+      {
+       "saida": {
+        "data": "02/03",
+        "hora": "12:55",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "02/03",
+        "hora": "15:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2088",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 4h25 no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Jardins do Porto",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "23/02, 14:00",
+    "checkout": "02/03",
+    "endereco": "Rua Baía de Maracaípe, 32 · Maracaípe, Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "A maior pousada de Maracaípe, com 42 apartamentos, a 100 m da praia e 2,5 km do centrinho de Porto de Galinhas. Jardim amplo, piscina adulto e infantil, restaurante à la carte, lojinha de conveniência e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4395/Property/5456640.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631955.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/887377.jpg",
+     "https://media.omnibees.com/Images/4395/Property/1036271.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631954.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/631956.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/1036276.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456623.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456625.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456641.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Apartamento para o casal, com cama de casal e tudo o que precisa pra descansar depois da praia.",
+     "comodidades": [
+      "Ar-condicionado split",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Chuveiro elétrico",
+      "Wi-Fi grátis"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4395/RoomTypes/489045.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489043.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/879747.jpg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489046.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489047.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489053.jpeg"
+     ]
+    },
+    "destaque": "🌴 A 100 m da praia de Maracaípe, com jardim e piscina",
+    "mapa": "Pousada Jardins do Porto, Rua Baía de Maracaípe 32, Porto de Galinhas",
+    "tarifa": "Reembolsável até 23/01/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto pra 24/02",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Maré: semana de maré baixíssima. Melhores manhãs 06/04 (0,02 m às 9h29), 07/04 (0,02 m às 10h01) e 08/04 (0,06 m às 10h33). O dia é combinado com o receptivo"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Maré a favor nas piscinas naturais",
+     "quando": "24/02: maré baixa de 0,10 m às 12h01",
+     "descricao": "O passeio a Maragogi já cai num dos melhores dias de maré do mês, com as piscinas naturais bem rasas e cristalinas.",
+     "info": [
+      "Fonte: tábua de marés de Maceió (Météo Consult)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "5.604,63",
+     "por": "5.240,45",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 373,64 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.604,63",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 2,
+        "valor": "2.802,32",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 3,
+        "valor": "1.868,21",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 4,
+        "valor": "1.401,16",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 5,
+        "valor": "1.120,93",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 6,
+        "valor": "934,11",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 7,
+        "valor": "800,66",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 8,
+        "valor": "700,58",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 9,
+        "valor": "622,74",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 10,
+        "valor": "560,46",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 11,
+        "valor": "509,51",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 12,
+        "valor": "467,05",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 13,
+        "valor": "431,13",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 14,
+        "valor": "400,33",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 15,
+        "valor": "373,64",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 934,11 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.604,63",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 2,
+        "valor": "2.802,32",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 3,
+        "valor": "1.868,21",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 4,
+        "valor": "1.401,16",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 5,
+        "valor": "1.120,93",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 6,
+        "valor": "934,11",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 934,11 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.604,63",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 2,
+        "valor": "2.802,32",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 3,
+        "valor": "1.868,21",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 4,
+        "valor": "1.401,16",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 5,
+        "valor": "1.120,93",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       },
+       {
+        "n": 6,
+        "valor": "934,11",
+        "obs": "sem acréscimo",
+        "total": "5.604,63"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 255,
+   "inicial": true
   }
  ],
  "campanhas": [
