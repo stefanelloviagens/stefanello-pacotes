@@ -68170,6 +68170,1829 @@
    },
    "cod": 255,
    "inicial": true
+  },
+  {
+   "slug": "porto-seguro-trancoso-arraial-porto-geraes-3-a-10-mar-latam",
+   "destino": "Porto Seguro",
+   "titulo": "Bahia 3 em 1 no Porto Geraes Praia Hotel: Porto Seguro + Trancoso + Arraial d'Ajuda",
+   "chamada": "Sete noites em Porto Seguro em março, com café da manhã, transfer, city tour com praia, Trancoso e Arraial d'Ajuda. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-03",
+   "volta": "2027-03-10",
+   "idaTxt": "qua, 3 de mar",
+   "voltaTxt": "qua, 10 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Porto Geraes Praia Hotel, apto Duplo Deluxe (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌊",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "6.145,12",
+   "parcelas": 15,
+   "parcela": "440,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjUxMTl8MLc3lUCsaPs94x-5saWQiqs",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 3 de mar",
+     "cia": "LATAM",
+     "resumo": "2 conexões (Congonhas e Brasília) · 11h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "06:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "07:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3151",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "12:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "13:50",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "LA 3008",
+       "duracao": "1h45"
+      },
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "15:40",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "17:25",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "LA 4752",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 4h15 em Congonhas",
+      "Espera de 1h50 em Brasília"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 10 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "11:05",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "13:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3431",
+       "duracao": "2h15"
+      },
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "16:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "17:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3156",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h40 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Porto Geraes Praia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "03/03 (14h)",
+    "checkout": "10/03",
+    "endereco": "Rua dos Hibiscos, 260 · Praia de Taperapuã, Porto Seguro (BA)",
+    "descricao": "Hotel na Praia de Taperapuã, perto das barracas Axé Moi e Tôa Tôa e da Praia de Ponta Grande. Tem piscina externa, jardim, Wi-Fi grátis e ajuda pra organizar passeios.",
+    "fotos": [
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/d424bc44_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/2d7cff6a_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/f0bb6aa3_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/5bc61be4_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/be7afe87_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/5746b72f_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/780f35ea_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/90216dd4_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/daf874c2_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/705ab648_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/18270241_z.jpg"
+    ],
+    "quarto": {
+     "nome": "Duplo Deluxe",
+     "descricao": "Quarto para até 2 pessoas, com ar-condicionado split, Smart TV, frigobar e Wi-Fi.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/18559/RoomTypes/1184165.jpg",
+      "https://media.omnibees.com/Images/18559/RoomTypes/1177128.jpg",
+      "https://media.omnibees.com/Images/18559/RoomTypes/1177129.jpg"
+     ]
+    },
+    "tarifa": "Reembolsável até 31/01/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "No dia seguinte à chegada (04/03), já agendado pelo receptivo",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (8/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/29788767/pexels-photo-29788767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14911611/pexels-photo-14911611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30614479/pexels-photo-30614479.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/6134356/pexels-photo-6134356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742001/pexels-photo-35742001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742007/pexels-photo-35742007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.589,32",
+     "por": "6.145,12",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 439,29 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.589,32",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 2,
+        "valor": "3.294,66",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 3,
+        "valor": "2.196,44",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 4,
+        "valor": "1.647,33",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 5,
+        "valor": "1.317,86",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 6,
+        "valor": "1.098,22",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 7,
+        "valor": "941,33",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 8,
+        "valor": "823,66",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 9,
+        "valor": "732,15",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 10,
+        "valor": "658,93",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 11,
+        "valor": "599,03",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 12,
+        "valor": "549,11",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 13,
+        "valor": "506,87",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 14,
+        "valor": "470,67",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 15,
+        "valor": "439,29",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.098,22 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.589,32",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 2,
+        "valor": "3.294,66",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 3,
+        "valor": "2.196,44",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 4,
+        "valor": "1.647,33",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 5,
+        "valor": "1.317,86",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 6,
+        "valor": "1.098,22",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.098,22 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.589,32",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 2,
+        "valor": "3.294,66",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 3,
+        "valor": "2.196,44",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 4,
+        "valor": "1.647,33",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 5,
+        "valor": "1.317,86",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       },
+       {
+        "n": 6,
+        "valor": "1.098,22",
+        "obs": "sem acréscimo",
+        "total": "6.589,32"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 256
+  },
+  {
+   "slug": "porto-de-galinhas-jardins-do-porto-maragogi-16-a-23-fev-azul",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas na Pousada Jardins do Porto + Maragogi",
+   "chamada": "Sete noites a 100 m da praia de Maracaípe, com café da manhã, transfer e passeio a Maragogi. Voos Azul saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-02-16",
+   "volta": "2027-02-23",
+   "idaTxt": "ter, 16 de fev",
+   "voltaTxt": "ter, 23 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Azul saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Jardins do Porto, a 100 m da praia de Maracaípe, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ]
+   ],
+   "pix": "5.393,03",
+   "parcelas": 15,
+   "parcela": "386,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjUxNDJ8MFbdnwlcq4FdhYPoO7ILPz4",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 16 de fev",
+     "cia": "Azul",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 8h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/02",
+        "hora": "08:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/02",
+        "hora": "10:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "AD 2854",
+       "duracao": "1h45"
+      },
+      {
+       "saida": {
+        "data": "16/02",
+        "hora": "14:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "16/02",
+        "hora": "17:15",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "AD 2959",
+       "duracao": "3h05"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h50 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 23 de fev",
+     "cia": "Azul",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h25",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/02",
+        "hora": "10:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "23/02",
+        "hora": "13:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "AD 2748",
+       "duracao": "3h15"
+      },
+      {
+       "saida": {
+        "data": "23/02",
+        "hora": "14:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "23/02",
+        "hora": "16:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 2914",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h30 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Jardins do Porto",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "16/02, 14:00",
+    "checkout": "23/02",
+    "endereco": "Rua Baía de Maracaípe, 32 · Maracaípe, Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "A maior pousada de Maracaípe, com 42 apartamentos, a 100 m da praia e 2,5 km do centrinho de Porto de Galinhas. Jardim amplo, piscina adulto e infantil, restaurante à la carte, lojinha de conveniência e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4395/Property/5456640.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631955.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/887377.jpg",
+     "https://media.omnibees.com/Images/4395/Property/1036271.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631954.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/631956.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/1036276.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456623.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456625.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456641.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Apartamento para o casal, com cama de casal e tudo o que precisa pra descansar depois da praia.",
+     "comodidades": [
+      "Ar-condicionado split",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Chuveiro elétrico",
+      "Wi-Fi grátis"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4395/RoomTypes/489045.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489043.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/879747.jpg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489046.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489047.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489053.jpeg"
+     ]
+    },
+    "destaque": "🌴 A 100 m da praia de Maracaípe, com jardim e piscina",
+    "mapa": "Pousada Jardins do Porto, Rua Baía de Maracaípe 32, Porto de Galinhas",
+    "tarifa": "Reembolsável até 16/01/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto pra 17/02",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Maré: semana de maré baixíssima. Melhores manhãs 06/04 (0,02 m às 9h29), 07/04 (0,02 m às 10h01) e 08/04 (0,06 m às 10h33). O dia é combinado com o receptivo"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "17/02: maré baixa de 0,29 m às 7h11 · melhores manhãs: 20 e 21/02 (abaixo de zero)",
+     "descricao": "No dia previsto a maré já é boa. Se quiser as piscinas ainda mais rasas, dá pra remarcar Maragogi com o receptivo para 19, 20 ou 21/02, com maré negativa pela manhã.",
+     "info": [
+      "Fonte: tábua de marés de Maceió (Météo Consult)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "5.778,35",
+     "por": "5.393,03",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 385,22 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.778,35",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 2,
+        "valor": "2.889,18",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 3,
+        "valor": "1.926,12",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 4,
+        "valor": "1.444,59",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 5,
+        "valor": "1.155,67",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 6,
+        "valor": "963,06",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 7,
+        "valor": "825,48",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 8,
+        "valor": "722,29",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 9,
+        "valor": "642,04",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 10,
+        "valor": "577,84",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 11,
+        "valor": "525,30",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 12,
+        "valor": "481,53",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 13,
+        "valor": "444,49",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 14,
+        "valor": "412,74",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 15,
+        "valor": "385,22",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 963,06 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.778,35",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 2,
+        "valor": "2.889,18",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 3,
+        "valor": "1.926,12",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 4,
+        "valor": "1.444,59",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 5,
+        "valor": "1.155,67",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 6,
+        "valor": "963,06",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 963,06 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.778,35",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 2,
+        "valor": "2.889,18",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 3,
+        "valor": "1.926,12",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 4,
+        "valor": "1.444,59",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 5,
+        "valor": "1.155,67",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       },
+       {
+        "n": 6,
+        "valor": "963,06",
+        "obs": "sem acréscimo",
+        "total": "5.778,35"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 257,
+   "inicial": true
+  },
+  {
+   "slug": "porto-seguro-nauticomar-all-inclusive-3-a-10-mar",
+   "destino": "Porto Seguro",
+   "titulo": "Porto Seguro All Inclusive no Nauticomar Resort & Beach Club",
+   "chamada": "Sete noites all inclusive no Nauticomar, a 200 m da Praia de Taperapuã, com transfer e city tour em Porto Seguro. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-03",
+   "volta": "2027-03-10",
+   "idaTxt": "qua, 3 de mar",
+   "voltaTxt": "qua, 10 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Nauticomar Resort & Beach Club, apto Standard (ALL INCLUSIVE)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City tour em Porto Seguro"
+    ]
+   ],
+   "pix": "12.442,40",
+   "parcelas": 15,
+   "parcela": "891,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjUxOTJ8MOWRUYoDbsdWvyEO91bYdJA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 3 de mar",
+     "cia": "LATAM",
+     "resumo": "2 conexões (Congonhas e Brasília) · 8h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "08:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "10:15",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3153",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "12:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "13:50",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "LA 3008",
+       "duracao": "1h45"
+      },
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "15:40",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "17:25",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "LA 4752",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h50 em Congonhas",
+      "Espera de 1h50 em Brasília"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 10 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h35",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "11:05",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "13:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3431",
+       "duracao": "2h15"
+      },
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "16:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "17:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3156",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h40 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Nauticomar Resort All Inclusive & Beach Club",
+    "regime": "All Inclusive",
+    "noites": 7,
+    "checkin": "03/03 (14h)",
+    "checkout": "10/03 (12h)",
+    "endereco": "Orla norte de Porto Seguro · 200 m da Praia de Taperapuã",
+    "destaque": "🍹 All inclusive com Beach Club exclusivo na Praia de Taperapuã",
+    "descricao": "Resort all inclusive a 200 m da Praia de Taperapuã, na orla norte de Porto Seguro. São 184 apartamentos, ilhas gastronômicas com jantares temáticos, área de lazer completa, programação de shows e atividades e um Beach Club exclusivo para os hóspedes.",
+    "fotos": [
+     "https://media.omnibees.com/Images/1325/Property/632019.jpeg",
+     "https://media.omnibees.com/Images/1325/Property/166764.jpg",
+     "https://media.omnibees.com/Images/1325/Property/257885.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616877.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616878.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616879.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616881.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616882.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616883.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616885.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616886.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616887.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616888.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616889.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616890.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616891.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616893.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616895.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616896.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616899.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616901.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616903.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616906.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616907.jpg",
+     "https://media.omnibees.com/Images/1325/Property/638560.jpeg",
+     "https://media.omnibees.com/Images/1325/Property/638561.jpeg",
+     "https://media.omnibees.com/Images/1325/Property/638581.jpg",
+     "https://media.omnibees.com/Images/1325/Property/638582.jpg"
+    ],
+    "quarto": {
+     "nome": "Apartamento Standard",
+     "descricao": "Apartamento para 2 pessoas com ar-condicionado, TV, frigobar e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/1325/Property/616877.jpg",
+      "https://media.omnibees.com/Images/1325/Property/616878.jpg",
+      "https://media.omnibees.com/Images/1325/Property/616879.jpg"
+     ]
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE",
+     "resumo": "Café da manhã, almoço, jantar e bebidas inclusos nos restaurantes e bares do resort.",
+     "inclui": [
+      "Todas as refeições nas ilhas gastronômicas",
+      "Bebidas nos bares do resort",
+      "Jantares temáticos",
+      "Acesso ao Beach Club"
+     ],
+     "naoInclui": [
+      "Bebidas importadas e premium",
+      "Serviços de spa"
+     ]
+    },
+    "tarifa": "Reembolsável até 23/02/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "No dia seguinte à chegada (01/04), já agendado pelo receptivo",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (8/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "13.360,59",
+     "por": "12.442,40",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 890,71 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.360,59",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 2,
+        "valor": "6.680,30",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 3,
+        "valor": "4.453,53",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 4,
+        "valor": "3.340,15",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 5,
+        "valor": "2.672,12",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 6,
+        "valor": "2.226,76",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 7,
+        "valor": "1.908,66",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 8,
+        "valor": "1.670,07",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 9,
+        "valor": "1.484,51",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 10,
+        "valor": "1.336,06",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 11,
+        "valor": "1.214,60",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 12,
+        "valor": "1.113,38",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 13,
+        "valor": "1.027,74",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 14,
+        "valor": "954,33",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 15,
+        "valor": "890,71",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.226,76 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.360,59",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 2,
+        "valor": "6.680,30",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 3,
+        "valor": "4.453,53",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 4,
+        "valor": "3.340,15",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 5,
+        "valor": "2.672,12",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 6,
+        "valor": "2.226,76",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.226,76 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.360,59",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 2,
+        "valor": "6.680,30",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 3,
+        "valor": "4.453,53",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 4,
+        "valor": "3.340,15",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 5,
+        "valor": "2.672,12",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       },
+       {
+        "n": 6,
+        "valor": "2.226,76",
+        "obs": "sem acréscimo",
+        "total": "13.360,59"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 258,
+   "fotoOg": "https://media.omnibees.com/Images/1325/Property/632019.jpeg"
+  },
+  {
+   "slug": "santiago-hub-providencia-city-tour-8-a-13-jun",
+   "destino": "Santiago do Chile",
+   "titulo": "Santiago do Chile no Hub Providencia + City Tour",
+   "chamada": "Cinco noites em Providencia, com transfer e city tour em Santiago. Voos LATAM saindo de Porto Alegre, com volta direta.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "39436814",
+   "img": "",
+   "pessoas": 2,
+   "dias": 6,
+   "noites": 5,
+   "ida": "2027-06-08",
+   "volta": "2027-06-13",
+   "idaTxt": "ter, 8 de jun",
+   "voltaTxt": "dom, 13 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre, volta direta)"
+    ],
+    [
+     "🏨",
+     "Hub Providencia, studio (café da manhã, 5 noites)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour Santiago"
+    ]
+   ],
+   "pix": "9.002,44",
+   "parcelas": 15,
+   "parcela": "641,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-18",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NjUyMDd8MMlaCGu2B7ol5Z5fYiLrHdA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 8 de jun",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 8h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "08/06",
+        "hora": "04:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "08/06",
+        "hora": "06:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3479",
+       "duracao": "2h"
+      },
+      {
+       "saida": {
+        "data": "08/06",
+        "hora": "09:00",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "08/06",
+        "hora": "12:20",
+        "iata": "SCL",
+        "cidade": "Santiago",
+        "aeroporto": "Aeroporto de Santiago"
+       },
+       "voo": "LA 8154",
+       "duracao": "4h20"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h20 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "dom, 13 de jun",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 3h03",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "13/06",
+        "hora": "13:55",
+        "iata": "SCL",
+        "cidade": "Santiago",
+        "aeroporto": "Aeroporto de Santiago"
+       },
+       "chegada": {
+        "data": "13/06",
+        "hora": "17:58",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 712",
+       "duracao": "3h03"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Hub Providencia",
+    "regime": "Café da manhã",
+    "noites": 5,
+    "checkin": "08/06 (15h)",
+    "checkout": "13/06",
+    "destaque": "🏙️ Em Providencia, bairro seguro e cheio de restaurantes, com piscina na cobertura e vista pros Andes",
+    "endereco": "Providencia, Santiago (Chile)",
+    "mapa": "Hub Providencia, Santiago, Chile",
+    "descricao": "Hotel moderno no coração de Providencia, a 4 minutos a pé do Mercado de Providencia e perto do metrô, de restaurantes e cafés. Tem piscina na cobertura com vista pra cidade e pra Cordilheira, academia 24 horas, Wi-Fi grátis, lavanderia e restaurante português (Lusitano) com bar.",
+    "fotos": [
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_039_20250331_234544.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_007_20250331_234539.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_008_20260909_181639.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_044_20260922_193239.png",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_046_20260922_193841.png",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_003.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_021.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_011_20260909_182930.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_048_20260922_195247.png",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_ro_031.jpg"
+    ],
+    "quarto": {
+     "nome": "Office Wallbed Studio",
+     "descricao": "Studio com cama de casal e cozinha equipada, ótimo pra preparar um café ou um lanche e economizar nas refeições.",
+     "comodidades": [
+      "Cozinha equipada",
+      "Ar-condicionado / calefação",
+      "Wi-Fi grátis",
+      "TV",
+      "Lava e seca"
+     ],
+     "fotos": [
+      "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_044_20260922_193239.png",
+      "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_045_20260922_193559.png",
+      "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_003.jpg"
+     ]
+    },
+    "refeicoes": "Sem refeições (studio com cozinha equipada)",
+    "tarifa": "Não reembolsável"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular entre o Aeroporto Internacional de Santiago e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço compartilhado",
+      "Disponível 24 horas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour Santiago",
+     "quando": "Meio dia",
+     "descricao": "Passeio panorâmico pelos principais pontos de Santiago, terminando no Mercado Central.",
+     "info": [
+      "Guia em português"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/37309391/pexels-photo-37309391.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/37184336/pexels-photo-37184336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17347192/pexels-photo-17347192.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "9.600,81",
+     "por": "9.002,44",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 640,05 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.600,81",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 2,
+        "valor": "4.800,40",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 3,
+        "valor": "3.200,27",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 4,
+        "valor": "2.400,20",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 5,
+        "valor": "1.920,16",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 6,
+        "valor": "1.600,13",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 7,
+        "valor": "1.371,54",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 8,
+        "valor": "1.200,10",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 9,
+        "valor": "1.066,76",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 10,
+        "valor": "960,08",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 11,
+        "valor": "872,80",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 12,
+        "valor": "800,07",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 13,
+        "valor": "738,52",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 14,
+        "valor": "685,77",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 15,
+        "valor": "640,05",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.600,13 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.600,81",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 2,
+        "valor": "4.800,40",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 3,
+        "valor": "3.200,27",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 4,
+        "valor": "2.400,20",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 5,
+        "valor": "1.920,16",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 6,
+        "valor": "1.600,13",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.600,13 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.600,81",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 2,
+        "valor": "4.800,40",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 3,
+        "valor": "3.200,27",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 4,
+        "valor": "2.400,20",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 5,
+        "valor": "1.920,16",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       },
+       {
+        "n": 6,
+        "valor": "1.600,13",
+        "obs": "sem acréscimo",
+        "total": "9.600,81"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 259,
+   "inicial": true,
+   "internacional": true,
+   "pessoasTxt": "2 adultos"
   }
  ],
  "campanhas": [
