@@ -72,3 +72,5 @@ pg-255/s1.html pg-255_s1.png 1920
 # 1797598950
 mcz-254/s1.html mcz-254_s1.png 1920
 # 1797599219
+stgo-261/s1.html stgo-261_s1.png 1920
+# 1797610883
