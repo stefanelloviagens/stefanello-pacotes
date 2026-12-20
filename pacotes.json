@@ -71794,6 +71794,393 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "tipo": "roteiro",
+   "slug": "aparecida-roteiro-visitas-monitoradas-saida-nova-palma-faxinal-sao-joao-do-polesine",
+   "cod": 264,
+   "inicial": false,
+   "black": false,
+   "destino": "Aparecida (SP)",
+   "titulo": "Aparecida: roteiro de fé com Visitas Monitoradas no Santuário Nacional",
+   "chamada": "Três dias em Aparecida com Jornada Bíblica Noturna, Trem do Devoto até o Porto Itaguaçu, Bondinho Aéreo e o circuito completo do Santuário, com café, almoço e jantar na pousada, voo direto de Porto Alegre pra Campinas e transporte de Nova Palma, Faxinal do Soturno e São João do Polêsine até Porto Alegre.",
+   "etiqueta": "ROTEIRO PERSONALIZADO",
+   "selo": "Visitas monitoradas",
+   "capa": "img/aparecida/santuario-entrada.jpg",
+   "fotoOg": "https://pacotes.stefanelloviagens.com.br/img/aparecida/og.jpg",
+   "foto": "",
+   "img": "",
+   "pessoas": 1,
+   "pessoasTxt": "por pessoa",
+   "dias": 3,
+   "noites": 2,
+   "ida": "2027-05-14",
+   "volta": "2027-05-16",
+   "idaTxt": "sex, 14 de mai",
+   "voltaTxt": "dom, 16 de mai",
+   "datasCurto": "14 a 16/05",
+   "ano": "2027",
+   "pix": "2.830,00",
+   "parcelas": 4,
+   "parcela": "757,50",
+   "outrasDatas": "",
+   "publicado": "2026-12-20",
+   "orcamento": "",
+   "inclui": [
+    [
+     "🚌",
+     "Transporte de Nova Palma, Faxinal do Soturno e São João do Polêsine até o aeroporto de Porto Alegre (ida e volta)"
+    ],
+    [
+     "✈️",
+     "Passagens aéreas Porto Alegre ⇄ Campinas (LATAM, voo direto)"
+    ],
+    [
+     "🏨",
+     "2 noites na Pousada do Bom Jesus, em quartos duplos"
+    ],
+    [
+     "🍽️",
+     "Café da manhã, almoço e jantar incluídos na pousada"
+    ],
+    [
+     "🚐",
+     "Transfers Campinas ⇄ Aparecida e pousada ⇄ Santuário"
+    ],
+    [
+     "🌙",
+     "Roteiro Jornada Bíblica Noturna (monitorado)"
+    ],
+    [
+     "🚂",
+     "Trem do Devoto ida e volta até o Porto Itaguaçu"
+    ],
+    [
+     "🚡",
+     "Bondinho Aéreo + Mirante Morro do Cruzeiro"
+    ],
+    [
+     "⛪",
+     "Circuito de Visitação completo: Mirante, Museu, Fachadas e Cúpula Central"
+    ]
+   ],
+   "naoInclui": "",
+   "videos": [
+    {
+     "src": "video/aparecida-roteiro.mp4",
+     "poster": "img/aparecida/aereo.jpg",
+     "titulo": "Aparecida: Santuário, Trem do Devoto e Caminho do Rosário"
+    },
+    {
+     "src": "video/aparecida-visitas-monitoradas.mp4",
+     "poster": "img/aparecida/poster-cit.jpg",
+     "titulo": "Visitas Monitoradas do Santuário Nacional"
+    }
+   ],
+   "roteiro": [
+    {
+     "n": 1,
+     "data": "Sexta, 14/05",
+     "titulo": "Chegada e Jornada Bíblica",
+     "foto": "img/aparecida/fachada-noite.jpg",
+     "itens": [
+      [
+       "Madrugada",
+       "Saída de Nova Palma, Faxinal do Soturno e São João do Polêsine rumo ao aeroporto de Porto Alegre",
+       "Incluso"
+      ],
+      [
+       "06h30",
+       "Voo direto Porto Alegre → Campinas (chegada 08h20)"
+      ],
+      [
+       "08h50",
+       "Transfer de Campinas até Aparecida"
+      ],
+      [
+       "12h00",
+       "Almoço no Pousada do Bom Jesus",
+       "Incluso"
+      ],
+      [
+       "13h30",
+       "Check-in no Pousada do Bom Jesus"
+      ],
+      [
+       "15h00",
+       "Transfer da pousada para o Santuário Nacional"
+      ],
+      [
+       "16h00",
+       "Missa no Santuário"
+      ],
+      [
+       "18h00",
+       "Roteiro Jornada Bíblica Noturna",
+       "Monitorado"
+      ],
+      [
+       "19h30",
+       "Transfer de retorno ao Pousada do Bom Jesus"
+      ],
+      [
+       "20h00",
+       "Jantar no Pousada do Bom Jesus",
+       "Incluso"
+      ]
+     ]
+    },
+    {
+     "n": 2,
+     "data": "Sábado, 15/05",
+     "titulo": "Porto Itaguaçu e Morro do Cruzeiro",
+     "foto": "img/aparecida/trem-caminho-rosario.jpg",
+     "itens": [
+      [
+       "08h30",
+       "Embarque no Trem do Devoto (ida)"
+      ],
+      [
+       "09h00",
+       "Visita livre ao Porto Itaguaçu e Capela da Pesca Milagrosa"
+      ],
+      [
+       "10h15",
+       "Retorno no Trem do Devoto para a pousada"
+      ],
+      [
+       "12h00",
+       "Almoço no Pousada do Bom Jesus",
+       "Incluso"
+      ],
+      [
+       "14h30",
+       "Traslado da pousada para o Santuário Nacional"
+      ],
+      [
+       "15h00",
+       "Passeio de Bondinho Aéreo + Mirante Morro do Cruzeiro"
+      ],
+      [
+       "16h00",
+       "Tempo livre no complexo do Santuário"
+      ],
+      [
+       "17h45",
+       "Traslado de retorno ao Pousada do Bom Jesus"
+      ],
+      [
+       "19h00",
+       "Jantar no Pousada do Bom Jesus",
+       "Incluso"
+      ]
+     ]
+    },
+    {
+     "n": 3,
+     "data": "Domingo, 16/05",
+     "titulo": "Circuito de Visitação e retorno",
+     "foto": "img/aparecida/cupula-central.jpg",
+     "itens": [
+      [
+       "09h00",
+       "Circuito de Visitação completo (Mirante, Museu, Fachadas e Cúpula Central)",
+       "Monitorado"
+      ],
+      [
+       "11h00",
+       "Visita livre à Sala das Promessas (subsolo)"
+      ],
+      [
+       "12h30",
+       "Almoço no Pousada do Bom Jesus",
+       "Incluso"
+      ],
+      [
+       "14h00",
+       "Check-out no Pousada do Bom Jesus"
+      ],
+      [
+       "15h00",
+       "Transfer de retorno para Campinas"
+      ],
+      [
+       "21h00",
+       "Voo direto Campinas → Porto Alegre (chegada 22h50)"
+      ],
+      [
+       "23h00",
+       "Transporte do aeroporto de Porto Alegre de volta pra Nova Palma, Faxinal do Soturno e São João do Polêsine",
+       "Incluso"
+      ]
+     ]
+    }
+   ],
+   "atracoes": [
+    {
+     "nome": "Jornada Bíblica Noturna",
+     "foto": "/img/aparecida/jornada-noturna.jpg",
+     "texto": "Cerca de 1 hora pelas fachadas do Santuário, a maior Bíblia a céu aberto do mundo, contemplando a História da Salvação nos mosaicos do Centro Aletti, com monitor e fone de ouvido.",
+     "link": "https://www.a12.com/cit"
+    },
+    {
+     "nome": "Trem do Devoto",
+     "foto": "https://tremdodevoto.com.br/wp-content/uploads/2021/03/IMG_3183.jpg",
+     "texto": "Trem estilo Maria Fumaça que sai da Cidade do Romeiro e segue pelo Caminho do Rosário, com 20 cenas da vida de Jesus, até o Porto Itaguaçu.",
+     "link": "https://tremdodevoto.com.br/#tremdodevoto"
+    },
+    {
+     "nome": "Porto Itaguaçu e Capela da Pesca Milagrosa",
+     "foto": "https://images.a12.com/source/files/c/343272/Porto_Itaguacu_2024__Thiago_Leon_8-689568_725-483-0-0.jpg",
+     "texto": "Na curva do Rio Paraíba do Sul, onde os pescadores encontraram a imagem de Nossa Senhora Aparecida em 1717. Tem a capela revitalizada, o primeiro oratório à Padroeira e o relógio de sol.",
+     "link": "https://www.a12.com/santuario/circuito-de-visitacao/porto-itaguacu"
+    },
+    {
+     "nome": "Bondinho Aéreo e Mirante Morro do Cruzeiro",
+     "foto": "https://bondinhoaparecida.com.br/wp-content/uploads/2024/05/01.png",
+     "texto": "Subida de bondinho até o Morro do Cruzeiro, com acesso à Torre Mirante e vista do Santuário e do Vale do Paraíba.",
+     "link": "https://bondinhoaparecida.com.br/"
+    },
+    {
+     "nome": "Circuito de Visitação do Santuário",
+     "foto": "/img/aparecida/museu.jpg",
+     "texto": "Mirante, Museu Nossa Senhora Aparecida, fachadas e Cúpula Central, com explicações históricas, arquitetônicas e religiosas."
+    },
+    {
+     "nome": "Sala das Promessas",
+     "foto": "/img/aparecida/nicho-imagem.jpg",
+     "texto": "No subsolo do Santuário, reúne milhares de ex-votos e agradecimentos deixados pelos devotos."
+    }
+   ],
+   "galeriaTxt": "Monitores especializados, rádios transmissores e fones de ouvido: cada passo é uma oportunidade de aprendizado e encantamento.",
+   "galeria": [
+    "/img/aparecida/cupula-grupo.jpg",
+    "/img/aparecida/passarela-mosaicos.jpg",
+    "/img/aparecida/mosaico-detalhe.jpg",
+    "/img/aparecida/arcos-mosaicos.jpg",
+    "/img/aparecida/fachada-mosaico-familia.jpg",
+    "/img/aparecida/basilica-historica.jpg",
+    "/img/aparecida/basilica-historica-grupo.jpg",
+    "/img/aparecida/santuario-entrada.jpg",
+    "/img/aparecida/jornada-noturna.jpg",
+    "/img/aparecida/museu.jpg",
+    "/img/aparecida/cupula-central.jpg",
+    "/img/aparecida/nicho-imagem.jpg"
+   ],
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 14 de mai",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h50",
+     "bagagem": [],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/05",
+        "hora": "06:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "14/05",
+        "hora": "08:20",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Aeroporto de Viracopos"
+       },
+       "voo": "",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "dom, 16 de mai",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h50",
+     "bagagem": [],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/05",
+        "hora": "21:00",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Aeroporto de Viracopos"
+       },
+       "chegada": {
+        "data": "16/05",
+        "hora": "22:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada do Bom Jesus",
+    "regime": "Café da manhã, almoço e jantar",
+    "noites": 2,
+    "checkin": "14/05 (a partir das 14h)",
+    "checkout": "16/05 (até 12h)",
+    "endereco": "Rua Barão do Rio Branco, 412 · Centro, Aparecida (SP)",
+    "mapa": "Pousada do Bom Jesus, Rua Barão do Rio Branco 412, Aparecida",
+    "descricao": "Pousada no antigo Seminário Bom Jesus, um prédio histórico de tijolinhos cercado de jardins, bosques e capelas, no Centro de Aparecida, a menos de 2 km do Santuário Nacional. Os apartamentos são mais amplos que os convencionais, com ar-condicionado, frigobar, TV com canais a cabo, Wi-Fi e secador de cabelo. Tem restaurante com buffet, recepção 24 horas, capelas internas e externas e traslado para o Santuário. A hospedagem é em quartos duplos, com café da manhã, almoço e jantar incluídos.",
+    "fotos": [
+     "https://www.pousadadobomjesus.com/source/files/c/104/Area_Externa_-_vertical_-_POUSADA_1-718177_900-1600-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/102/Area_Externa_-_vertical_-_POUSADA_7-961039_576-1024-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/107/Area_Externa_-_vertical_-_POUSADA_6-094044_900-1600-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/115/IMG_3441-966865_3744-5616-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/105/Area_Externa_-_vertical_-_POUSADA_9-402230_576-1024-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/101/Area_Externa_-_vertical_-_POUSADA_5_editada-107360_428-796-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/106/Area_Externa_-_vertical_-_POUSADA_3-111252_900-1600-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/103/Area_Externa_-_vertical_-_POUSADA_2-806436_900-1600-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/114/IMG_3355-328795_3744-5616-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/324/duplo-599304_5988-3992-0-0.jpg",
+     "https://www.pousadadobomjesus.com/source/files/c/370/banheiro-606682_836-557-0-0.jpg"
+    ],
+    "acomodacao": "Quartos duplos",
+    "refeicoes": "Todas as refeições inclusas: café da manhã, almoço e jantar"
+   },
+   "pagamento": {
+    "opcoes": [
+     {
+      "rotulo": "À vista",
+      "valor": "1x de R$ 2.830,00",
+      "obs": "por pessoa, no PIX ou dinheiro, até 10/01"
+     },
+     {
+      "rotulo": "Parcelado",
+      "valor": "4x de R$ 757,50",
+      "obs": "por pessoa (total R$ 3.030,00), no PIX, dinheiro ou cartão de crédito: 10/01, 10/02, 10/03 e 10/04"
+     }
+    ],
+    "info": [
+     "Valores por pessoa.",
+     "Inclui o transporte de Nova Palma, Faxinal do Soturno e São João do Polêsine até Porto Alegre.",
+     "Café da manhã, almoço e jantar inclusos na pousada.",
+     "Total de vagas ainda a ser definido, inicialmente focado em 15 vagas."
+    ]
+   },
+   "reembolso": {
+    "titulo": "Imprevistos acontecem: cancelamento com reembolso até 31/03/2027",
+    "texto": "Se surgir um motivo sério que impeça sua ida (por exemplo, questões de saúde ou familiares), é possível cancelar até 31/03/2027 com reembolso integral. Como as vagas e as reservas do grupo são planejadas com antecedência, contamos com a sua ajuda para encontrar outra pessoa interessada em ir no seu lugar."
+   },
+   "notasInternas": [
+    "Grupo máximo de 40 pessoas por visita monitorada.",
+    "Chegar com pelo menos 10 minutos de antecedência no ponto inicial de cada visita.",
+    "Cadeirante ou pessoa com mobilidade reduzida: avise na reserva pra gente garantir a acessibilidade.",
+    "Não comparecer sem avisar com pelo menos 12 horas de antecedência cancela a visita, sem estorno."
+   ],
+   "pixChave": "stefanelloviagens@gmail.com"
   }
  ],
  "campanhas": [
