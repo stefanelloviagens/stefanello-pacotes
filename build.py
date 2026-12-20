@@ -34,12 +34,39 @@ def wa_link(msg):
 
 
 
+def pix_payload(chave, nome="STEFANELLO VIAGENS", cidade="S J DO POLESINE", txid="***"):
+    """BR Code (Pix copia e cola) estático, sem valor fixo."""
+    f = lambda i, v: f"{i}{len(v):02d}{v}"
+    mai = f("00", "br.gov.bcb.pix") + f("01", chave)
+    pl = (f("00", "01") + f("26", mai) + f("52", "0000") + f("53", "986") + f("58", "BR")
+          + f("59", nome[:25]) + f("60", cidade[:15]) + f("62", f("05", txid)) + "6304")
+    crc = 0xFFFF
+    for ch in pl.encode():
+        crc ^= ch << 8
+        for _ in range(8):
+            crc = ((crc << 1) ^ 0x1021) if crc & 0x8000 else (crc << 1)
+            crc &= 0xFFFF
+    return pl + f"{crc:04X}"
+
+
 def pixbox(p):
     k = p.get("pixChave")
     if not k:
         return ""
+    pl = pix_payload(k)
     return (f'<div class="pixk"><span>🔑 Chave PIX (e-mail)</span><b id="pixk">{e(k)}</b>'
-            f'<button type="button" onclick="navigator.clipboard.writeText(\'{e(k)}\').then(()=>{{this.textContent=\'Copiada ✓\';setTimeout(()=>this.textContent=\'Copiar\',2000)}})">Copiar</button></div>')
+            f'<button type="button" onclick="navigator.clipboard.writeText(\'{e(k)}\').then(()=>{{this.textContent=\'Copiada ✓\';setTimeout(()=>this.textContent=\'Copiar\',2000)}})">Copiar</button></div>'
+            f'<div class="pixqr"><div id="pixqr" aria-label="QR Code PIX"></div><div class="pixqr-t"><b>Pague com QR Code PIX</b>'
+            f'<span>Abre o app do banco, escolhe <b>Pix › Ler QR Code</b> e digita o valor da tua opção de pagamento.</span>'
+            f'<button type="button" onclick="navigator.clipboard.writeText(\'{pl}\').then(()=>{{this.textContent=\'Pix copia e cola copiado ✓\';setTimeout(()=>this.textContent=\'Copiar Pix copia e cola\',2500)}})">Copiar Pix copia e cola</button></div></div>'
+            f'<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>'
+            f'<script>(function(){{try{{var q=qrcode(0,"M");q.addData("{pl}");q.make();document.getElementById("pixqr").innerHTML=q.createSvgTag({{cellSize:5,margin:2,scalable:true}});}}catch(x){{}}}})();</script>'
+            '<style>.pixqr{display:flex;gap:18px;align-items:center;margin:14px 0;padding:16px;border:1px solid rgba(0,0,0,.08);border-radius:16px;background:#fff}'
+            '.pixqr #pixqr{width:170px;height:170px;flex:0 0 170px;background:#fff}.pixqr #pixqr svg{width:100%;height:100%}'
+            '.pixqr-t{display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.35;color:#1d1747}'
+            '.pixqr-t button{align-self:flex-start;border:0;background:#5B4CF5;color:#fff;font-weight:700;padding:10px 16px;border-radius:999px;cursor:pointer}'
+            '@media(max-width:520px){.pixqr{flex-direction:column;text-align:center}.pixqr-t button{align-self:center}}</style>')
+
 
 def cod_txt(p):
     return f"#{p['cod']}" if p.get('cod') else ""
