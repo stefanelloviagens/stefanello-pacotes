@@ -74516,6 +74516,461 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "slug": "fortaleza-atlas-beach-cumbuco-canoa-quebrada-lagoinha-3-a-10-mar",
+   "destino": "Fortaleza",
+   "titulo": "Fortaleza com City Tour + Cumbuco, Canoa Quebrada e Lagoinha",
+   "chamada": "Sete noites na Praia do Futuro, a 150 m das barracas, com café da manhã, transfer, city tour com Praia de Cumbuco e passeios de dia inteiro a Canoa Quebrada e Lagoinha. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-03",
+   "volta": "2027-03-10",
+   "idaTxt": "qua, 3 de mar",
+   "voltaTxt": "qua, 10 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Atlas Beach Hotel, na Praia do Futuro, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia de Cumbuco"
+    ],
+    [
+     "🏜️",
+     "Passeio de dia inteiro a Canoa Quebrada"
+    ],
+    [
+     "🏝️",
+     "Passeio de dia inteiro à Praia de Lagoinha"
+    ]
+   ],
+   "pix": "6.197,86",
+   "parcelas": 15,
+   "parcela": "443,00",
+   "publicado": "2026-12-21",
+   "foto": "8032816",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 3 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Belo Horizonte (Confins) · 8h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "05:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "07:30",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "voo": "LA 4574",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "10:30",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "13:15",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "voo": "LA 4508",
+       "duracao": "2h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h em Confins"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 10 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Belo Horizonte (Confins) · 6h45",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "14:15",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "17:05",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "voo": "LA 4509",
+       "duracao": "2h50"
+      },
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "18:45",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "21:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 4573",
+       "duracao": "2h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h40 em Confins"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Atlas Beach Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "03/03 (14h)",
+    "checkout": "10/03 (12h)",
+    "destaque": "🏖️ Na Praia do Futuro, a 150 m das principais barracas de praia",
+    "endereco": "Avenida Dioguinho, 3100 · Praia do Futuro, Fortaleza (CE)",
+    "mapa": "Atlas Beach Hotel, Avenida Dioguinho 3100, Fortaleza",
+    "descricao": "Hotel na Praia do Futuro, a apenas 150 metros das principais barracas de praia e a uns 13 km de Iracema e Meireles. Tem piscina, recepção 24 horas, elevador e café da manhã incluído na diária. Simples e com ótimo custo-benefício.",
+    "fotos": [
+     "https://media.omnibees.com/Images/51852/Property/5953813.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383308.png",
+     "https://media.omnibees.com/Images/51852/Property/5383323.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383318.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383321.png",
+     "https://media.omnibees.com/Images/51852/Property/5383325.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383314.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383327.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383313.png"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Apartamento Standard com café da manhã incluído.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/51852/Property/5383315.jpg",
+      "https://media.omnibees.com/Images/51852/Property/5417504.jpeg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso",
+    "tarifa": "Reembolsável até 24/02/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Fortaleza e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia de Cumbuco",
+     "quando": "Seg, qua e sex",
+     "descricao": "Passeio pelos principais pontos de Fortaleza (Beira Mar, Estátua de Iracema, Mucuripe, Praia do Futuro, Dragão do Mar, Mercado Central, Catedral e Centro de Artesanato) e depois o dia na Praia de Cumbuco.",
+     "info": [
+      "Saída dos hotéis entre 7h e 8h, volta da praia entre 16h e 16h30",
+      "Passeio compartilhado"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/39049825/pexels-photo-39049825.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18056778/pexels-photo-18056778.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/39531464/pexels-photo-39531464.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏜️",
+     "nome": "Canoa Quebrada",
+     "quando": "Dia inteiro · todos os dias",
+     "descricao": "A praia do \"alto astral\", a 145 km de Fortaleza: falésias, dunas, vila de pescadores e mar de águas mornas. Cerca de 5 horas de praia.",
+     "info": [
+      "Buggy, jangada e parapente são opcionais"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/28155288/pexels-photo-28155288.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/16196245/pexels-photo-16196245.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8032804/pexels-photo-8032804.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Praia de Lagoinha",
+     "quando": "Dia inteiro",
+     "descricao": "Uma das praias mais bonitas do litoral oeste do Ceará, com coqueirais, dunas e mar calmo.",
+     "info": [
+      "Passeio compartilhado"
+     ]
+    }
+   ],
+   "cod": 270,
+   "pagamento": {
+    "pix": {
+     "de": "6.644,30",
+     "por": "6.197,86",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.644,30."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 442,95 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.644,30",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 2,
+        "valor": "3.322,15",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 3,
+        "valor": "2.214,77",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 4,
+        "valor": "1.661,08",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 5,
+        "valor": "1.328,86",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 6,
+        "valor": "1.107,38",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 7,
+        "valor": "949,19",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 8,
+        "valor": "830,54",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 9,
+        "valor": "738,26",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 10,
+        "valor": "664,43",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 11,
+        "valor": "604,03",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 12,
+        "valor": "553,69",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 13,
+        "valor": "511,10",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 14,
+        "valor": "474,59",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 15,
+        "valor": "442,95",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.107,38 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.644,30",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 2,
+        "valor": "3.322,15",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 3,
+        "valor": "2.214,77",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 4,
+        "valor": "1.661,08",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 5,
+        "valor": "1.328,86",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 6,
+        "valor": "1.107,38",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.107,38 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.644,30",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 2,
+        "valor": "3.322,15",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 3,
+        "valor": "2.214,77",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 4,
+        "valor": "1.661,08",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 5,
+        "valor": "1.328,86",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       },
+       {
+        "n": 6,
+        "valor": "1.107,38",
+        "obs": "sem acréscimo",
+        "total": "6.644,30"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzQ0NjF8MG_VnIzJ213Q5HtZ-w4jDuw"
   }
  ],
  "campanhas": [
