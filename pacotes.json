@@ -73087,6 +73087,1435 @@
    "opcaoNome": "Só transfer, sem passeios",
    "pessoasTxt": "5 adultos e 2 crianças",
    "saida": "Brasília"
+  },
+  {
+   "slug": "porto-seguro-trancoso-arraial-porto-geraes-23-a-30-mar",
+   "destino": "Porto Seguro",
+   "titulo": "Bahia 3 em 1 no Porto Geraes Praia Hotel: Porto Seguro + Trancoso + Arraial d'Ajuda",
+   "chamada": "Sete noites em Porto Seguro na Páscoa, com café da manhã, transfer, city tour com praia, Trancoso e Arraial d'Ajuda.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-23",
+   "volta": "2027-03-30",
+   "idaTxt": "ter, 23 de mar",
+   "voltaTxt": "ter, 30 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Porto Geraes Praia Hotel, apto Duplo Econômico (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌊",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "7.424,88",
+   "parcelas": 15,
+   "parcela": "531,00",
+   "publicado": "2026-12-21",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzM4MzF8MJh6OyQrhfz4Ip0H4hbtxVw",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 23 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/03",
+        "hora": "07:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "23/03",
+        "hora": "11:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "13:05",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 1502",
+       "duracao": "2h"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 30 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "13:35",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "15:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1503",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "17:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1282",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Porto Geraes Praia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "23/03 (14h)",
+    "checkout": "30/03 (12h)",
+    "endereco": "Rua dos Hibiscos, 260 · Praia de Taperapuã, Porto Seguro (BA)",
+    "descricao": "Hotel na Praia de Taperapuã, perto das barracas Axé Moi e Tôa Tôa e da Praia de Ponta Grande. Tem piscina externa, jardim, Wi-Fi grátis e ajuda pra organizar passeios.",
+    "fotos": [
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/d424bc44_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/2d7cff6a_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/f0bb6aa3_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/5bc61be4_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/be7afe87_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/5746b72f_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/780f35ea_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/90216dd4_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/daf874c2_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/705ab648_z.jpg",
+     "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/18270241_z.jpg"
+    ],
+    "quarto": {
+     "nome": "Duplo Econômico",
+     "descricao": "Quarto para 2 pessoas, com ar-condicionado, TV, frigobar e Wi-Fi.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/18559/RoomTypes/1184165.jpg",
+      "https://media.omnibees.com/Images/18559/RoomTypes/1177128.jpg",
+      "https://media.omnibees.com/Images/18559/RoomTypes/1177129.jpg"
+     ]
+    },
+    "tarifa": "Reembolsável até 19/02/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "24/03, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/29788767/pexels-photo-29788767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14911611/pexels-photo-14911611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30614479/pexels-photo-30614479.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/6134356/pexels-photo-6134356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742001/pexels-photo-35742001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742007/pexels-photo-35742007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.953,48",
+     "por": "7.424,88",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.604,63."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 530,23 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.953,48",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 2,
+        "valor": "3.976,74",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 3,
+        "valor": "2.651,16",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 4,
+        "valor": "1.988,37",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 5,
+        "valor": "1.590,70",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 6,
+        "valor": "1.325,58",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 7,
+        "valor": "1.136,21",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 8,
+        "valor": "994,19",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 9,
+        "valor": "883,72",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 10,
+        "valor": "795,35",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 11,
+        "valor": "723,04",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 12,
+        "valor": "662,79",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 13,
+        "valor": "611,81",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 14,
+        "valor": "568,11",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 15,
+        "valor": "530,23",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.325,58 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.953,48",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 2,
+        "valor": "3.976,74",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 3,
+        "valor": "2.651,16",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 4,
+        "valor": "1.988,37",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 5,
+        "valor": "1.590,70",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 6,
+        "valor": "1.325,58",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.325,58 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.953,48",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 2,
+        "valor": "3.976,74",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 3,
+        "valor": "2.651,16",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 4,
+        "valor": "1.988,37",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 5,
+        "valor": "1.590,70",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       },
+       {
+        "n": 6,
+        "valor": "1.325,58",
+        "obs": "sem acréscimo",
+        "total": "7.953,48"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 267
+  },
+  {
+   "slug": "maceio-verano-pajucara-maragogi-milagres-gunga-7-a-13-jun",
+   "destino": "Maceió",
+   "titulo": "Maceió com Maragogi, Milagres e Gunga no Verano Pajuçara",
+   "chamada": "Seis noites em Pajuçara, pertinho das piscinas naturais, com café da manhã, transfer e 4 passeios: city tour com Praia do Francês, Maragogi, São Miguel dos Milagres e Praia do Gunga. Voos LATAM saindo de Porto Alegre, com mala despachada.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · 4 passeios inclusos",
+   "foto": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-06-07",
+   "volta": "2027-06-13",
+   "idaTxt": "seg, 7 de jun",
+   "voltaTxt": "dom, 13 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre, com mala de 23 kg)"
+    ],
+    [
+     "🏨",
+     "Verano Pajuçara by Tropicalis, quarto Econômico (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏖️",
+     "City tour panorâmico com Praia do Francês"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ],
+    [
+     "🏖️",
+     "Passeio à Praia do Gunga"
+    ]
+   ],
+   "pix": "7.142,62",
+   "parcelas": 15,
+   "parcela": "510,00",
+   "publicado": "2026-12-21",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzM5MTR8MLsS6CSyyw_HXlWsmGqCyck",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 7 de jun",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Guarulhos · 7h40",
+     "bagagem": [
+      "1 mala despachada de 23 kg",
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "07/06",
+        "hora": "04:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "07/06",
+        "hora": "06:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3479",
+       "duracao": "2h"
+      },
+      {
+       "saida": {
+        "data": "07/06",
+        "hora": "09:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "07/06",
+        "hora": "12:20",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "LA 3450",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h50 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "dom, 13 de jun",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Guarulhos · 6h",
+     "bagagem": [
+      "1 mala despachada de 23 kg",
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "13/06",
+        "hora": "13:05",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "13/06",
+        "hora": "16:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3451",
+       "duracao": "3h15"
+      },
+      {
+       "saida": {
+        "data": "13/06",
+        "hora": "17:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "13/06",
+        "hora": "19:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3422",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Verano Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 6,
+    "checkin": "07/06 (14h)",
+    "checkout": "13/06 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🌊 Em Pajuçara, pertinho das piscinas naturais",
+    "endereco": "Rua Jangadeiros Alagoanos, 1071 · Pajuçara, Maceió (AL)",
+    "mapa": "Verano Pajuçara by Tropicalis, Maceió",
+    "descricao": "Hotel em Pajuçara, pertinho da praia e das famosas piscinas naturais, com piscina, cobertura pra ver o pôr do sol, restaurante de frutos do mar, Wi-Fi e estacionamento grátis. Café da manhã com frutas, sucos naturais, pães e bolos.",
+    "fotos": [
+     "https://images.trvl-media.com/lodging/72000000/71120000/71115500/71115444/v2/ff1e55c2_edited_4a46.jpg",
+     "https://images.trvl-media.com/lodging/72000000/71120000/71115500/71115444/v2/c4cfcf4b.jpg",
+     "https://images.trvl-media.com/lodging/72000000/71120000/71115500/71115444/2aac16dc.jpg",
+     "https://images.trvl-media.com/lodging/72000000/71120000/71115500/71115444/v2/1f8e82b3.jpg",
+     "https://images.trvl-media.com/lodging/72000000/71120000/71115500/71115444/4b5c0fa8.jpg"
+    ],
+    "quarto": {
+     "nome": "Econômico (cama de casal)",
+     "descricao": "Quarto para o casal, com ar-condicionado, TV a cabo, cofre e cama queen.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV a cabo",
+      "Cofre digital",
+      "Wi-Fi grátis",
+      "Isolamento acústico"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado regular (compartilhado) entre o Aeroporto de Maceió e o hotel em Ponta Verde.",
+     "info": [
+      "Horário da volta informado um dia antes"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "City tour panorâmico com Praia do Francês",
+     "quando": "Dia combinado com o receptivo",
+     "descricao": "Passeio pelos principais pontos de Maceió e pela orla, seguindo até a Praia do Francês.",
+     "info": [
+      "Passeio regular (compartilhado)",
+      "Refeições e opcionais pagos à parte"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "08/06 · saída a partir das 6h20",
+     "descricao": "O Caribe brasileiro, com águas cristalinas e piscinas naturais entre os corais. Acesso ao Beach Club Pontal de Maragogi sem pagar day use.",
+     "info": [
+      "Maré baixa no dia: 0,26 m às 12h49, boa pras piscinas naturais",
+      "Sem taxa de day use no beach club",
+      "Catamarã, buggy e refeições pagos à parte",
+      "Passeio compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "Passeio a São Miguel dos Milagres",
+     "quando": "09/06 · saída a partir das 6h20",
+     "descricao": "Rota Ecológica dos Milagres, com praias calmas, coqueirais e piscinas naturais.",
+     "info": [
+      "Maré baixa no dia: 0,37 m às 13h47, dá pra ir às piscinas naturais de jangada",
+      "Jangada e refeições pagos à parte",
+      "Passeio compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio à Praia do Gunga",
+     "quando": "10/06 · saída a partir das 7h20",
+     "descricao": "Praia de coqueiral e falésias coloridas na Barra de São Miguel, com mar calmo e mirante.",
+     "info": [
+      "Barco pela Lagoa do Roteiro: cerca de R$ 55 por pessoa, pago no local",
+      "Passeio compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Maré boa pras piscinas naturais",
+     "quando": "08/06 e 09/06",
+     "descricao": "Nos dias de Maragogi e Milagres a maré baixa fica perto do meio-dia (0,26 m e 0,37 m), bom pras piscinas naturais.",
+     "info": [
+      "Fonte: tábua da maré de Maragogi (maragogialagoas.com)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "7.647,86",
+     "por": "7.142,62",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.604,63."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 509,86 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.647,86",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 2,
+        "valor": "3.823,93",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 3,
+        "valor": "2.549,29",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 4,
+        "valor": "1.911,97",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 5,
+        "valor": "1.529,57",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 6,
+        "valor": "1.274,64",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 7,
+        "valor": "1.092,55",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 8,
+        "valor": "955,98",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 9,
+        "valor": "849,76",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 10,
+        "valor": "764,79",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 11,
+        "valor": "695,26",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 12,
+        "valor": "637,32",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 13,
+        "valor": "588,30",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 14,
+        "valor": "546,28",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 15,
+        "valor": "509,86",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.274,64 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.647,86",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 2,
+        "valor": "3.823,93",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 3,
+        "valor": "2.549,29",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 4,
+        "valor": "1.911,97",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 5,
+        "valor": "1.529,57",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 6,
+        "valor": "1.274,64",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.274,64 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.647,86",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 2,
+        "valor": "3.823,93",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 3,
+        "valor": "2.549,29",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 4,
+        "valor": "1.911,97",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 5,
+        "valor": "1.529,57",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       },
+       {
+        "n": 6,
+        "valor": "1.274,64",
+        "obs": "sem acréscimo",
+        "total": "7.647,86"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 268,
+   "inicial": true,
+   "fotoOg": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+   "slug": "ushuaia-neve-altos-ushuaia-tierra-del-fuego-ski-cerro-castor-3-a-9-jul",
+   "destino": "Ushuaia",
+   "titulo": "Ushuaia na neve: Parque Tierra del Fuego e dia de esqui no Cerro Castor",
+   "chamada": "Cinco noites no fim do mundo, no Altos Ushuaia, com café da manhã, transfer, passeio ao Parque Nacional Tierra del Fuego e um dia de esqui no Cerro Castor com equipamento e passe. Seguro viagem incluso, saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · Temporada de neve",
+   "foto": "https://images.pexels.com/photos/16232765/pexels-photo-16232765.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "img": "",
+   "pessoas": 2,
+   "dias": 7,
+   "noites": 5,
+   "ida": "2027-07-03",
+   "volta": "2027-07-09",
+   "idaTxt": "sáb, 3 de jul",
+   "voltaTxt": "sex, 9 de jul (chegada)",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas internacionais de ida e volta (saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Altos Ushuaia Hotel & Restó, 5 noites (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🌲",
+     "Passeio ao Parque Nacional Tierra del Fuego (com ingresso)"
+    ],
+    [
+     "⛷️",
+     "1 dia de esqui no Cerro Castor: transporte, passe e aluguel de equipamento"
+    ],
+    [
+     "🛡️",
+     "Seguro viagem internacional"
+    ]
+   ],
+   "pix": "16.451,11",
+   "parcelas": 15,
+   "parcela": "1.172,00",
+   "publicado": "2026-12-21",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzM5NDh8MH9apYXViHyjsz73-VfzCy8",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 3 de jul",
+     "cia": "LATAM e Aerolíneas Argentinas",
+     "resumo": "2 conexões (Guarulhos e Buenos Aires) · chega dom, 4/07 às 08:45",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/07",
+        "hora": "13:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/07",
+        "hora": "15:35",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4671",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "03/07",
+        "hora": "17:05",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "03/07",
+        "hora": "20:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8138",
+       "duracao": "2h55"
+      },
+      {
+       "saida": {
+        "data": "04/07",
+        "hora": "05:05",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "04/07",
+        "hora": "08:45",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto Malvinas Argentinas"
+       },
+       "voo": "AR 1872",
+       "duracao": "3h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h30 em Guarulhos",
+      "Espera de 9h05 no Aeroparque, em Buenos Aires (madrugada)"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qui, 8 de jul",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Guarulhos · chega sex, 9/07 às 00:35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "08/07",
+        "hora": "15:10",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto Malvinas Argentinas"
+       },
+       "chegada": {
+        "data": "08/07",
+        "hora": "20:35",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 8175",
+       "duracao": "5h25"
+      },
+      {
+       "saida": {
+        "data": "08/07",
+        "hora": "22:50",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "09/07",
+        "hora": "00:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 4678",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h15 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Altos Ushuaia Hotel & Restó",
+    "regime": "Café da manhã",
+    "noites": 5,
+    "checkin": "03/07 (chegada 04/07, 8h45)",
+    "checkout": "08/07",
+    "tarifa": "Cancelamento grátis até 15/06/2027",
+    "destaque": "🏔️ Vista pra baía e pra floresta da Patagônia",
+    "endereco": "Luis F. Martial, 1441 · Ushuaia (Argentina)",
+    "mapa": "Altos Ushuaia Hotel & Resto, Ushuaia",
+    "descricao": "Hotel a cerca de 3 km do centro de Ushuaia, no caminho do Cerro Martial, cercado de montanhas, com vista pra baía e pra floresta da Patagônia. Quartos com móveis de madeira, TV de tela plana e janelões, restaurante e café da manhã completo.",
+    "fotos": [
+     "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/3455eb43.jpg",
+     "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/4f1a5bd0.jpg",
+     "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/af51f131.jpg",
+     "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/54aecb5a.jpg",
+     "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/d0f76387.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Duplo com vista pra floresta",
+     "descricao": "Quarto Standard pro casal, com vista pra floresta e café da manhã.",
+     "comodidades": [
+      "Calefação",
+      "TV de tela plana",
+      "Wi-Fi grátis",
+      "Frigobar",
+      "Cofre"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Recepção no aeroporto de Ushuaia e transfer até o hotel, e de volta no dia do voo.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌲",
+     "nome": "Parque Nacional Tierra del Fuego",
+     "quando": "Meio dia · com ingresso",
+     "descricao": "Parada na estação do Trem do Fim do Mundo, estrada pela margem do Rio Pipo e passeio pelo Parque Nacional, com caminhadas, represas de castores e chegada à Baía Lapataia.",
+     "info": [
+      "Ingresso do parque incluso",
+      "Bilhete do Trem do Fim do Mundo é opcional, pago à parte",
+      "Passeio compartilhado (regular)"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛷️",
+     "nome": "Ski Day no Cerro Castor",
+     "quando": "1 dia",
+     "descricao": "Dia inteiro na estação de esqui Cerro Castor, com transporte de ida e volta, passe de 1 dia pros meios de elevação e aluguel do equipamento de esqui.",
+     "info": [
+      "Aulas e roupa de neve não inclusas",
+      "Transporte compartilhado"
+     ]
+    },
+    {
+     "tipo": "Seguro",
+     "icone": "🛡️",
+     "nome": "Seguro viagem internacional",
+     "quando": "03/07 a 09/07",
+     "descricao": "Seguro viagem (plano Hero 30) pros 2, com até USD 30 mil em despesas médicas e hospitalares, inclusive prática de esportes amadores.",
+     "info": [
+      "Inclui cobertura de bagagem e atraso de voo"
+     ]
+    },
+    {
+     "tipo": "Documentos",
+     "icone": "🛂",
+     "nome": "RG ou passaporte",
+     "quando": "Antes de viajar",
+     "descricao": "Pra Argentina, brasileiro pode viajar com RG em bom estado (emitido há menos de 10 anos) ou passaporte válido.",
+     "info": [
+      "Leve roupa de frio: em julho Ushuaia fica abaixo de zero"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🧳",
+     "nome": "Bagagem e conexão",
+     "quando": "Ida",
+     "descricao": "A tarifa inclui mala de mão de até 12 kg e item pessoal (sem mala despachada). Na ida, a espera em Buenos Aires é de madrugada: chega no Aeroparque às 20h e o voo pra Ushuaia sai às 5h05.",
+     "info": [
+      "Mala despachada pode ser incluída à parte"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "17.574,70",
+     "por": "16.451,11",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.604,63."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.171,65 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "17.574,70",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 2,
+        "valor": "8.787,35",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 3,
+        "valor": "5.858,23",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 4,
+        "valor": "4.393,68",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 5,
+        "valor": "3.514,94",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 6,
+        "valor": "2.929,12",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 7,
+        "valor": "2.510,67",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 8,
+        "valor": "2.196,84",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 9,
+        "valor": "1.952,74",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 10,
+        "valor": "1.757,47",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 11,
+        "valor": "1.597,70",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 12,
+        "valor": "1.464,56",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 13,
+        "valor": "1.351,90",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 14,
+        "valor": "1.255,34",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 15,
+        "valor": "1.171,65",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.929,12 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "17.574,70",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 2,
+        "valor": "8.787,35",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 3,
+        "valor": "5.858,23",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 4,
+        "valor": "4.393,68",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 5,
+        "valor": "3.514,94",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 6,
+        "valor": "2.929,12",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.929,12 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "17.574,70",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 2,
+        "valor": "8.787,35",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 3,
+        "valor": "5.858,23",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 4,
+        "valor": "4.393,68",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 5,
+        "valor": "3.514,94",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       },
+       {
+        "n": 6,
+        "valor": "2.929,12",
+        "obs": "sem acréscimo",
+        "total": "17.574,70"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 269,
+   "inicial": true,
+   "internacional": true,
+   "pessoasTxt": "2 adultos"
   }
  ],
  "campanhas": [
