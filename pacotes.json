@@ -258,7 +258,7 @@
     "pix": {
      "de": "8.660,00",
      "por": "8.300,00",
-     "texto": "Valor à vista no PIX ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.660,00."
     },
     "cartoes": [
      {
@@ -562,7 +562,7 @@
     "pix": {
      "de": "9.534,26",
      "por": "8.895,01",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.534,26."
     },
     "cartoes": [
      {
@@ -1023,7 +1023,7 @@
     "pix": {
      "de": "7.474,08",
      "por": "6.994,78",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.474,08."
     },
     "cartoes": [
      {
@@ -1457,7 +1457,7 @@
     "pix": {
      "de": "10.497,42",
      "por": "9.790,75",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 10.497,42."
     },
     "cartoes": [
      {
@@ -1896,7 +1896,7 @@
     "pix": {
      "de": "7.380,70",
      "por": "6.900,60",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.380,70."
     },
     "cartoes": [
      {
@@ -2315,7 +2315,7 @@
     "pix": {
      "de": "5.067,22",
      "por": "4.740,66",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.067,22."
     },
     "cartoes": [
      {
@@ -2704,7 +2704,7 @@
     "pix": {
      "de": "3.860,00",
      "por": "3.700,00",
-     "texto": "Valor por pessoa. Pagamento à vista por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 3.860,00."
     },
     "cartoes": [
      {
@@ -2992,7 +2992,7 @@
     "pix": {
      "de": "4.540,00",
      "por": "4.350,00",
-     "texto": "Valor por pessoa. Pagamento à vista por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 4.540,00."
     },
     "cartoes": [
      {
@@ -3278,7 +3278,7 @@
     "pix": {
      "de": "6.956,10",
      "por": "6.497,32",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.956,10."
     },
     "cartoes": [
      {
@@ -3746,7 +3746,7 @@
     "pix": {
      "de": "7.770,00",
      "por": "7.245,27",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.770,00."
     },
     "cartoes": [
      {
@@ -4215,7 +4215,7 @@
     "pix": {
      "de": "7.758,00",
      "por": "7.234,10",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.758,00."
     },
     "cartoes": [
      {
@@ -4682,7 +4682,7 @@
     "pix": {
      "de": "7.116,38",
      "por": "6.636,98",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.116,38."
     },
     "cartoes": [
      {
@@ -5147,7 +5147,7 @@
     "pix": {
      "de": "7.718,81",
      "por": "7.206,64",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.718,81."
     },
     "cartoes": [
      {
@@ -5614,7 +5614,7 @@
     "pix": {
      "de": "6.587,43",
      "por": "6.154,46",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.587,43."
     },
     "cartoes": [
      {
@@ -6075,7 +6075,7 @@
     "pix": {
      "de": "8.534,02",
      "por": "7.964,78",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.534,02."
     },
     "cartoes": [
      {
@@ -6534,7 +6534,7 @@
     "pix": {
      "de": "6.862,10",
      "por": "6.400,41",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.862,10."
     },
     "cartoes": [
      {
@@ -6938,7 +6938,7 @@
     "pix": {
      "de": "7.451,21",
      "por": "6.950,17",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.451,21."
     },
     "cartoes": [
      {
@@ -7438,7 +7438,7 @@
     "pix": {
      "de": "7.664,24",
      "por": "7.144,34",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.664,24."
     },
     "cartoes": [
      {
@@ -7936,7 +7936,7 @@
     "pix": {
      "de": "15.121,16",
      "por": "14.093,38",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.121,16."
     },
     "cartoes": [
      {
@@ -8394,7 +8394,7 @@
     "pix": {
      "de": "11.878,94",
      "por": "11.064,89",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 11.878,94."
     },
     "cartoes": [
      {
@@ -8874,7 +8874,7 @@
     "pix": {
      "de": "13.518,44",
      "por": "12.587,64",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 13.518,44."
     },
     "cartoes": [
      {
@@ -9355,7 +9355,7 @@
     "pix": {
      "de": "7.019,93",
      "por": "6.544,03",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.019,93."
     },
     "cartoes": [
      {
@@ -9827,7 +9827,7 @@
     "pix": {
      "de": "15.035,17",
      "por": "14.061,10",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.035,17."
     },
     "cartoes": [
      {
@@ -10299,7 +10299,7 @@
     "pix": {
      "de": "19.399,13",
      "por": "18.127,27",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.399,13."
     },
     "cartoes": [
      {
@@ -10771,7 +10771,7 @@
     "pix": {
      "de": "19.399,13",
      "por": "18.127,27",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.399,13."
     },
     "cartoes": [
      {
@@ -11243,7 +11243,7 @@
     "pix": {
      "de": "19.624,97",
      "por": "18.337,30",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.624,97."
     },
     "cartoes": [
      {
@@ -11699,7 +11699,7 @@
     "pix": {
      "de": "10.305,00",
      "por": "9.611,61",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 10.305,00."
     },
     "cartoes": [
      {
@@ -12134,7 +12134,7 @@
     "pix": {
      "de": "15.079,55",
      "por": "14.061,18",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.079,55."
     },
     "cartoes": [
      {
@@ -12588,7 +12588,7 @@
     "pix": {
      "de": "16.999,95",
      "por": "15.873,89",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.999,95."
     },
     "cartoes": [
      {
@@ -13069,7 +13069,7 @@
     "pix": {
      "de": "17.736,06",
      "por": "16.525,23",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.736,06."
     },
     "cartoes": [
      {
@@ -13554,7 +13554,7 @@
     "pix": {
      "de": "21.196,37",
      "por": "19.996,03",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 21.196,37."
     },
     "cartoes": [
      {
@@ -14004,7 +14004,7 @@
     "pix": {
      "de": "12.265,06",
      "por": "11.443,71",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 12.265,06."
     },
     "cartoes": [
      {
@@ -14385,7 +14385,7 @@
     "pix": {
      "de": "10.274,18",
      "por": "9.587,43",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 10.274,18."
     },
     "cartoes": [
      {
@@ -14876,7 +14876,7 @@
     "pix": {
      "de": "9.150,08",
      "por": "8.579,19",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.150,08."
     },
     "cartoes": [
      {
@@ -15277,7 +15277,7 @@
     "pix": {
      "de": "7.022,24",
      "por": "6.589,87",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.022,24."
     },
     "cartoes": [
      {
@@ -15725,7 +15725,7 @@
     "pix": {
      "de": "8.929,96",
      "por": "8.333,01",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.929,96."
     },
     "cartoes": [
      {
@@ -16206,7 +16206,7 @@
     "pix": {
      "de": "6.123,24",
      "por": "5.722,76",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.123,24."
     },
     "cartoes": [
      {
@@ -16655,7 +16655,7 @@
     "pix": {
      "de": "10.302,09",
      "por": "9.622,56",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 10.302,09."
     },
     "cartoes": [
      {
@@ -17112,7 +17112,7 @@
     "pix": {
      "de": "9.816,91",
      "por": "9.152,81",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.816,91."
     },
     "cartoes": [
      {
@@ -17566,7 +17566,7 @@
     "pix": {
      "de": "9.908,92",
      "por": "9.243,26",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.908,92."
     },
     "cartoes": [
      {
@@ -18017,7 +18017,7 @@
     "pix": {
      "de": "10.555,96",
      "por": "9.842,97",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 10.555,96."
     },
     "cartoes": [
      {
@@ -18476,7 +18476,7 @@
     "pix": {
      "de": "15.275,86",
      "por": "14.229,64",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.275,86."
     },
     "cartoes": [
      {
@@ -18943,7 +18943,7 @@
     "pix": {
      "de": "16.596,13",
      "por": "15.457,49",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.596,13."
     },
     "cartoes": [
      {
@@ -19409,7 +19409,7 @@
     "pix": {
      "de": "17.978,22",
      "por": "16.742,84",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.978,22."
     },
     "cartoes": [
      {
@@ -19872,7 +19872,7 @@
     "pix": {
      "de": "21.450,63",
      "por": "19.972,18",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 21.450,63."
     },
     "cartoes": [
      {
@@ -20286,7 +20286,7 @@
     "pix": {
      "de": "5.844,42",
      "por": "5.463,46",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.844,42."
     },
     "cartoes": [
      {
@@ -20770,7 +20770,7 @@
     "pix": {
      "de": "7.315,79",
      "por": "6.831,55",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.315,79."
     },
     "cartoes": [
      {
@@ -21179,7 +21179,7 @@
     "pix": {
      "de": "5.396,69",
      "por": "5.046,78",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.396,69."
     },
     "cartoes": [
      {
@@ -21588,7 +21588,7 @@
     "pix": {
      "de": "5.484,94",
      "por": "5.128,86",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.484,94."
     },
     "cartoes": [
      {
@@ -22004,7 +22004,7 @@
     "pix": {
      "de": "6.632,18",
      "por": "6.186,39",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.632,18."
     },
     "cartoes": [
      {
@@ -22451,7 +22451,7 @@
     "pix": {
      "de": "7.265,05",
      "por": "6.774,96",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.265,05."
     },
     "cartoes": [
      {
@@ -22945,7 +22945,7 @@
     "pix": {
      "de": "14.116,11",
      "por": "13.143,20",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.116,11."
     },
     "cartoes": [
      {
@@ -23411,7 +23411,7 @@
     "pix": {
      "de": "16.244,78",
      "por": "15.126,11",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.244,78."
     },
     "cartoes": [
      {
@@ -23900,7 +23900,7 @@
     "pix": {
      "de": "6.937,15",
      "por": "6.469,88",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.937,15."
     },
     "cartoes": [
      {
@@ -24366,7 +24366,7 @@
     "pix": {
      "de": "5.546,13",
      "por": "5.186,04",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.546,13."
     },
     "cartoes": [
      {
@@ -24899,7 +24899,7 @@
     "pix": {
      "de": "11.338,85",
      "por": "10.573,27",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 11.338,85."
     },
     "cartoes": [
      {
@@ -25331,7 +25331,7 @@
     "pix": {
      "de": "14.972,43",
      "por": "13.943,10",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.972,43."
     },
     "cartoes": [
      {
@@ -25787,7 +25787,7 @@
     "pix": {
      "de": "13.153,19",
      "por": "12.247,96",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 13.153,19."
     },
     "cartoes": [
      {
@@ -26232,7 +26232,7 @@
     "pix": {
      "de": "31.111,93",
      "por": "28.962,06",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 31.111,93."
     },
     "cartoes": [
      {
@@ -26667,7 +26667,7 @@
     "pix": {
      "de": "19.916,47",
      "por": "18.550,28",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.916,47."
     },
     "cartoes": [
      {
@@ -27124,7 +27124,7 @@
     "pix": {
      "de": "16.737,91",
      "por": "15.604,75",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.737,91."
     },
     "cartoes": [
      {
@@ -27626,7 +27626,7 @@
     "pix": {
      "de": "12.300,61",
      "por": "11.536,75",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 12.300,61."
     },
     "cartoes": [
      {
@@ -28110,7 +28110,7 @@
     "pix": {
      "de": "34.579,92",
      "por": "32.621,03",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 34.579,92."
     },
     "cartoes": [
      {
@@ -28570,7 +28570,7 @@
     "pix": {
      "de": "18.529,76",
      "por": "17.258,74",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 18.529,76."
     },
     "cartoes": [
      {
@@ -29022,7 +29022,7 @@
     "pix": {
      "de": "30.215,91",
      "por": "28.181,73",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 30.215,91."
     },
     "cartoes": [
      {
@@ -29478,7 +29478,7 @@
     "pix": {
      "de": "19.670,48",
      "por": "18.316,64",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.670,48."
     },
     "cartoes": [
      {
@@ -29970,7 +29970,7 @@
     "pix": {
      "de": "21.028,38",
      "por": "19.582,32",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 21.028,38."
     },
     "cartoes": [
      {
@@ -30469,7 +30469,7 @@
     "pix": {
      "de": "7.963,67",
      "por": "7.434,37",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.963,67."
     },
     "cartoes": [
      {
@@ -30965,7 +30965,7 @@
     "pix": {
      "de": "8.093,52",
      "por": "7.555,13",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.093,52."
     },
     "cartoes": [
      {
@@ -31372,7 +31372,7 @@
     "pix": {
      "de": "16.031,19",
      "por": "14.939,10",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.031,19."
     },
     "cartoes": [
      {
@@ -31785,7 +31785,7 @@
     "pix": {
      "de": "17.944,29",
      "por": "16.733,18",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.944,29."
     },
     "cartoes": [
      {
@@ -32198,7 +32198,7 @@
     "pix": {
      "de": "19.857,40",
      "por": "18.527,28",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.857,40."
     },
     "cartoes": [
      {
@@ -33058,7 +33058,7 @@
     "pix": {
      "de": "7.509,80",
      "por": "7.014,21",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.509,80."
     },
     "cartoes": [
      {
@@ -33527,7 +33527,7 @@
     "pix": {
      "de": "6.546,16",
      "por": "6.118,03",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.546,16."
     },
     "cartoes": [
      {
@@ -34009,7 +34009,7 @@
     "pix": {
      "de": "6.631,11",
      "por": "6.195,08",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.631,11."
     },
     "cartoes": [
      {
@@ -34434,7 +34434,7 @@
     "pix": {
      "de": "5.798,61",
      "por": "5.422,79",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.798,61."
     },
     "cartoes": [
      {
@@ -34930,7 +34930,7 @@
     "pix": {
      "de": "7.911,78",
      "por": "7.386,11",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.911,78."
     },
     "cartoes": [
      {
@@ -35410,7 +35410,7 @@
     "pix": {
      "de": "7.766,57",
      "por": "7.251,06",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.766,57."
     },
     "cartoes": [
      {
@@ -35901,7 +35901,7 @@
     "pix": {
      "de": "7.660,78",
      "por": "7.152,68",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.660,78."
     },
     "cartoes": [
      {
@@ -36283,7 +36283,7 @@
     "pix": {
      "de": "7.504,26",
      "por": "7.007,11",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.504,26."
     },
     "cartoes": [
      {
@@ -36751,7 +36751,7 @@
     "pix": {
      "de": "6.006,74",
      "por": "5.606,92",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.006,74."
     },
     "cartoes": [
      {
@@ -37188,7 +37188,7 @@
     "pix": {
      "de": "7.056,00",
      "por": "6.592,17",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.056,00."
     },
     "cartoes": [
      {
@@ -37652,7 +37652,7 @@
     "pix": {
      "de": "17.362,81",
      "por": "16.203,42",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.362,81."
     },
     "cartoes": [
      {
@@ -38104,7 +38104,7 @@
     "pix": {
      "de": "7.620,00",
      "por": "7.300,00",
-     "texto": "Pagamento à vista por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.620,00."
     },
     "cartoes": [
      {
@@ -38713,7 +38713,7 @@
     "pix": {
      "de": "14.904,53",
      "por": "13.895,04",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.904,53."
     },
     "cartoes": [
      {
@@ -39175,7 +39175,7 @@
     "pix": {
      "de": "15.470,28",
      "por": "14.421,19",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.470,28."
     },
     "cartoes": [
      {
@@ -39577,7 +39577,7 @@
     "pix": {
      "de": "18.657,71",
      "por": "17.379,82",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 18.657,71."
     },
     "cartoes": [
      {
@@ -40036,7 +40036,7 @@
     "pix": {
      "de": "17.192,99",
      "por": "16.045,49",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.192,99."
     },
     "cartoes": [
      {
@@ -40496,7 +40496,7 @@
     "pix": {
      "de": "15.972,80",
      "por": "14.910,72",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.972,80."
     },
     "cartoes": [
      {
@@ -40960,7 +40960,7 @@
     "pix": {
      "de": "15.972,80",
      "por": "14.910,72",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.972,80."
     },
     "cartoes": [
      {
@@ -41445,7 +41445,7 @@
     "pix": {
      "de": "9.799,11",
      "por": "9.138,60",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.799,11."
     },
     "cartoes": [
      {
@@ -41945,7 +41945,7 @@
     "pix": {
      "de": "14.834,08",
      "por": "13.829,52",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.834,08."
     },
     "cartoes": [
      {
@@ -42445,7 +42445,7 @@
     "pix": {
      "de": "24.629,21",
      "por": "22.964,16",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 24.629,21."
     },
     "cartoes": [
      {
@@ -42913,7 +42913,7 @@
     "pix": {
      "de": "14.996,93",
      "por": "14.074,99",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.996,93."
     },
     "cartoes": [
      {
@@ -43394,7 +43394,7 @@
     "pix": {
      "de": "6.394,05",
      "por": "5.974,60",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.394,05."
     },
     "cartoes": [
      {
@@ -43795,7 +43795,7 @@
     "pix": {
      "de": "14.871,28",
      "por": "13.858,43",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.871,28."
     },
     "cartoes": [
      {
@@ -44276,7 +44276,7 @@
     "pix": {
      "de": "5.411,43",
      "por": "5.060,77",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.411,43."
     },
     "cartoes": [
      {
@@ -44738,7 +44738,7 @@
     "pix": {
      "de": "21.906,18",
      "por": "20.570,29",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 21.906,18."
     },
     "cartoes": [
      {
@@ -45221,7 +45221,7 @@
     "pix": {
      "de": "9.064,84",
      "por": "8.453,39",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.064,84."
     },
     "cartoes": [
      {
@@ -45717,7 +45717,7 @@
     "pix": {
      "de": "7.620,90",
      "por": "7.130,93",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.620,90."
     },
     "cartoes": [
      {
@@ -46188,7 +46188,7 @@
     "pix": {
      "de": "9.190,82",
      "por": "8.589,54",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.190,82."
     },
     "cartoes": [
      {
@@ -46660,7 +46660,7 @@
     "pix": {
      "de": "6.680,04",
      "por": "6.240,59",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.680,04."
     },
     "cartoes": [
      {
@@ -47115,7 +47115,7 @@
     "pix": {
      "de": "6.623,92",
      "por": "6.215,14",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.623,92."
     },
     "cartoes": [
      {
@@ -47443,7 +47443,7 @@
     "pix": {
      "de": "8.824,00",
      "por": "8.206,60",
-     "texto": "Desconto à vista sobre a hospedagem. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.824,00."
     },
     "cartoes": [
      {
@@ -47771,7 +47771,7 @@
     "pix": {
      "de": "11.911,00",
      "por": "11.077,51",
-     "texto": "Desconto à vista sobre a hospedagem. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 11.911,00."
     },
     "cartoes": [
      {
@@ -48214,7 +48214,7 @@
     "pix": {
      "de": "25.117,28",
      "por": "23.392,58",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 25.117,28."
     },
     "cartoes": [
      {
@@ -48657,7 +48657,7 @@
     "pix": {
      "de": "18.713,30",
      "por": "17.428,58",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 18.713,30."
     },
     "cartoes": [
      {
@@ -49158,7 +49158,7 @@
     "pix": {
      "de": "5.522,74",
      "por": "5.166,24",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.522,74."
     },
     "cartoes": [
      {
@@ -49665,7 +49665,7 @@
     "pix": {
      "de": "12.672,07",
      "por": "11.815,12",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 12.672,07."
     },
     "cartoes": [
      {
@@ -50106,7 +50106,7 @@
     "pix": {
      "de": "17.939,61",
      "por": "16.746,01",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.939,61."
     },
     "cartoes": [
      {
@@ -50508,7 +50508,7 @@
     "pix": {
      "de": "19.985,70",
      "por": "18.616,79",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.985,70."
     },
     "cartoes": [
      {
@@ -50988,7 +50988,7 @@
     "pix": {
      "de": "5.525,64",
      "por": "5.168,94",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.525,64."
     },
     "cartoes": [
      {
@@ -51474,7 +51474,7 @@
     "pix": {
      "de": "5.391,99",
      "por": "5.042,69",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.391,99."
     },
     "cartoes": [
      {
@@ -51916,7 +51916,7 @@
     "pix": {
      "de": "6.177,96",
      "por": "5.777,53",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.177,96."
     },
     "cartoes": [
      {
@@ -52358,7 +52358,7 @@
     "pix": {
      "de": "6.077,96",
      "por": "5.684,53",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.077,96."
     },
     "cartoes": [
      {
@@ -52837,7 +52837,7 @@
     "pix": {
      "de": "8.388,85",
      "por": "7.829,79",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.388,85."
     },
     "cartoes": [
      {
@@ -53261,7 +53261,7 @@
     "pix": {
      "de": "7.606,04",
      "por": "7.114,94",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.606,04."
     },
     "cartoes": [
      {
@@ -53729,7 +53729,7 @@
     "pix": {
      "de": "6.087,20",
      "por": "5.689,24",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.087,20."
     },
     "cartoes": [
      {
@@ -54165,7 +54165,7 @@
     "pix": {
      "de": "6.588,55",
      "por": "6.183,44",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.588,55."
     },
     "cartoes": [
      {
@@ -54839,7 +54839,7 @@
     "pix": {
      "de": "22.455,50",
      "por": "21.195,76",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 22.455,50."
     },
     "cartoes": [
      {
@@ -55297,7 +55297,7 @@
     "pix": {
      "de": "9.616,02",
      "por": "8.959,49",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.616,02."
     },
     "cartoes": [
      {
@@ -55702,7 +55702,7 @@
     "pix": {
      "de": "10.021,16",
      "por": "9.336,27",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 10.021,16."
     },
     "cartoes": [
      {
@@ -56120,7 +56120,7 @@
     "pix": {
      "de": "12.735,32",
      "por": "11.860,44",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 12.735,32."
     },
     "cartoes": [
      {
@@ -56515,7 +56515,7 @@
     "pix": {
      "de": "5.637,39",
      "por": "5.272,87",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.637,39."
     },
     "cartoes": [
      {
@@ -56918,7 +56918,7 @@
     "pix": {
      "de": "6.061,51",
      "por": "5.667,30",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.061,51."
     },
     "cartoes": [
      {
@@ -57277,7 +57277,7 @@
     "pix": {
      "de": "14.052,60",
      "por": "13.140,83",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.052,60."
     },
     "cartoes": [
      {
@@ -57661,7 +57661,7 @@
     "pix": {
      "de": "6.770,39",
      "por": "6.336,82",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.770,39."
     },
     "cartoes": [
      {
@@ -58047,7 +58047,7 @@
     "pix": {
      "de": "8.164,55",
      "por": "7.623,12",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.164,55."
     },
     "cartoes": [
      {
@@ -58383,7 +58383,7 @@
     "pix": {
      "de": "15.365,98",
      "por": "14.318,51",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.365,98."
     },
     "cartoes": [
      {
@@ -58989,7 +58989,7 @@
     "pix": {
      "de": "7.988,25",
      "por": "7.457,22",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.988,25."
     },
     "cartoes": [
      {
@@ -59397,7 +59397,7 @@
     "pix": {
      "de": "6.326,91",
      "por": "5.912,17",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.326,91."
     },
     "cartoes": [
      {
@@ -59863,7 +59863,7 @@
     "pix": {
      "de": "6.643,84",
      "por": "6.206,91",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.643,84."
     },
     "cartoes": [
      {
@@ -60286,7 +60286,7 @@
     "pix": {
      "de": "16.180,58",
      "por": "15.130,88",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.180,58."
     },
     "cartoes": [
      {
@@ -60723,7 +60723,7 @@
     "pix": {
      "de": "14.227,66",
      "por": "13.305,57",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.227,66."
     },
     "cartoes": [
      {
@@ -61175,7 +61175,7 @@
     "pix": {
      "de": "14.092,67",
      "por": "13.185,40",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.092,67."
     },
     "cartoes": [
      {
@@ -61636,7 +61636,7 @@
     "pix": {
      "de": "8.774,45",
      "por": "8.188,38",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.774,45."
     },
     "cartoes": [
      {
@@ -62106,7 +62106,7 @@
     "pix": {
      "de": "7.598,02",
      "por": "7.094,30",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.598,02."
     },
     "cartoes": [
      {
@@ -62543,7 +62543,7 @@
     "pix": {
      "de": "14.041,25",
      "por": "13.182,83",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.041,25."
     },
     "cartoes": [
      {
@@ -63097,7 +63097,7 @@
     "pix": {
      "de": "15.756,14",
      "por": "14.799,76",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.756,14."
     },
     "cartoes": [
      {
@@ -63673,7 +63673,7 @@
     "pix": {
      "de": "6.766,61",
      "por": "6.321,09",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.766,61."
     },
     "cartoes": [
      {
@@ -64137,7 +64137,7 @@
     "pix": {
      "de": "6.432,98",
      "por": "6.010,82",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.432,98."
     },
     "cartoes": [
      {
@@ -64625,7 +64625,7 @@
     "pix": {
      "de": "14.934,44",
      "por": "13.917,17",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.934,44."
     },
     "cartoes": [
      {
@@ -65277,7 +65277,7 @@
     "pix": {
      "de": "15.946,52",
      "por": "14.913,20",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.946,52."
     },
     "cartoes": [
      {
@@ -65702,7 +65702,7 @@
     "pix": {
      "de": "15.512,62",
      "por": "14.495,59",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.512,62."
     },
     "cartoes": [
      {
@@ -66132,7 +66132,7 @@
     "pix": {
      "de": "7.556,01",
      "por": "7.055,23",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.556,01."
     },
     "cartoes": [
      {
@@ -67084,7 +67084,7 @@
     "pix": {
      "de": "6.407,64",
      "por": "5.987,24",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.407,64."
     },
     "cartoes": [
      {
@@ -67564,7 +67564,7 @@
     "pix": {
      "de": "7.283,42",
      "por": "6.801,73",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.283,42."
     },
     "cartoes": [
      {
@@ -67959,7 +67959,7 @@
     "pix": {
      "de": "5.604,63",
      "por": "5.240,45",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.604,63."
     },
     "cartoes": [
      {
@@ -68450,7 +68450,7 @@
     "pix": {
      "de": "6.589,32",
      "por": "6.145,12",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.589,32."
     },
     "cartoes": [
      {
@@ -68887,7 +68887,7 @@
     "pix": {
      "de": "5.778,35",
      "por": "5.393,03",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.778,35."
     },
     "cartoes": [
      {
@@ -69369,7 +69369,7 @@
     "pix": {
      "de": "13.360,59",
      "por": "12.442,40",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 13.360,59."
     },
     "cartoes": [
      {
@@ -69780,7 +69780,7 @@
     "pix": {
      "de": "9.600,81",
      "por": "9.002,44",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.600,81."
     },
     "cartoes": [
      {
@@ -70194,7 +70194,7 @@
     "pix": {
      "de": "6.737,45",
      "por": "6.295,92",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.737,45."
     },
     "cartoes": [
      {
@@ -70646,7 +70646,7 @@
     "pix": {
      "de": "13.258,68",
      "por": "12.407,28",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 13.258,68."
     },
     "cartoes": [
      {
@@ -71125,7 +71125,7 @@
     "pix": {
      "de": "18.452,50",
      "por": "17.348,01",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 18.452,50."
     },
     "cartoes": [
      {
@@ -71580,7 +71580,7 @@
     "pix": {
      "de": "18.243,35",
      "por": "17.038,06",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 18.243,35."
     },
     "cartoes": [
      {
@@ -72438,7 +72438,7 @@
     "pix": {
      "de": "18.363,37",
      "por": "17.116,69",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 18.363,37."
     },
     "cartoes": [
      {
@@ -72871,7 +72871,7 @@
     "pix": {
      "de": "16.249,95",
      "por": "15.151,21",
-     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.249,95."
     },
     "cartoes": [
      {
