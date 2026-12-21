@@ -72181,6 +72181,916 @@
     "Não comparecer sem avisar com pelo menos 12 horas de antecedência cancela a visita, sem estorno."
    ],
    "pixChave": "stefanelloviagens@gmail.com"
+  },
+  {
+   "slug": "porto-seguro-vitoria-regia-familia-com-passeios-7-a-14-ago",
+   "destino": "Porto Seguro",
+   "titulo": "Porto Seguro em família: Vitória Régia + Trancoso e Arraial d'Ajuda",
+   "chamada": "Sete noites no Vitória Régia, perto da Praia de Taperapuã, pra 5 adultos e 2 crianças, com café da manhã, transfer e passeios compartilhados: city tour em Porto Seguro, Trancoso e Arraial d'Ajuda. Voos GOL saindo de Brasília.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.omnibees.com/Images/5929/Property/206320.jpg",
+   "img": "",
+   "inicial": false,
+   "pessoas": 7,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-08-07",
+   "volta": "2027-08-14",
+   "idaTxt": "sáb, 7 de ago",
+   "voltaTxt": "sáb, 14 de ago",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Brasília) pra 7 pessoas"
+    ],
+    [
+     "🏨",
+     "Vitória Régia Hotel, 2 quartos: Standard + Family com 2 suítes (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto (compartilhado)"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro (compartilhado)"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso (compartilhado)"
+    ],
+    [
+     "🌊",
+     "Passeio a Arraial d'Ajuda (compartilhado)"
+    ]
+   ],
+   "pix": "17.116,69",
+   "parcelas": 15,
+   "parcela": "1.225,00",
+   "publicado": "2026-12-21",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzMxMjF8MO8_faGVVuY0KgK4_abQNhY",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 7 de ago",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 8h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "07/08",
+        "hora": "04:35",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "07/08",
+        "hora": "06:15",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1830",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "07/08",
+        "hora": "12:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "07/08",
+        "hora": "13:30",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 2038",
+       "duracao": "1h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h45 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 14 de ago",
+     "cia": "GOL",
+     "resumo": "1 conexão em Guarulhos · 9h · chega dom, 15/08 às 00:05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/08",
+        "hora": "15:05",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "14/08",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1515",
+       "duracao": "2h05"
+      },
+      {
+       "saida": {
+        "data": "14/08",
+        "hora": "22:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "15/08",
+        "hora": "00:05",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1462",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h10 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Vitória Régia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "07/08 (14h)",
+    "checkout": "14/08 (12h)",
+    "tarifa": "Reembolsável até 21/07/2027",
+    "destaque": "👨‍👩‍👧‍👦 Ideal pra família, a 600 m da beira-mar de Taperapuã",
+    "endereco": "Rua das Azaléias · Taperapuã, Porto Seguro (BA)",
+    "mapa": "Vitória Régia Hotel, Porto Seguro, BA",
+    "descricao": "Hotel 4 estrelas em rua tranquila, a 3 quadras da avenida beira-mar da Praia de Taperapuã. Tem piscina adulto e infantil, sauna, academia, salão de jogos, brinquedoteca climatizada com monitoria e capela, além de transfer gratuito pras praias num circuito de 4 km.",
+    "fotos": [
+     "https://media.omnibees.com/Images/5929/Property/206320.jpg",
+     "https://media.omnibees.com/Images/5929/Property/209050.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677522.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677524.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677526.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677529.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220250.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220253.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220254.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220255.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220256.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220257.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220258.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220259.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220260.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220262.jpg"
+    ],
+    "quarto": {
+     "nome": "2 quartos: Standard (2 adultos) + Family com 2 suítes (3 adultos e 2 crianças)",
+     "descricao": "Um quarto Standard pra 2 adultos e um apartamento Family com 2 suítes pra 3 adultos e as 2 crianças, todos com café da manhã.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular (compartilhado) do aeroporto de Porto Seguro até o hotel e de volta.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Veículo compartilhado com outros passageiros"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "08/08, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada, sem troca de data",
+      "Passeio compartilhado, em veículo regular com outros turistas"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel entre 8h e 9h",
+      "Passeio compartilhado, em veículo regular com outros turistas"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/29788767/pexels-photo-29788767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14911611/pexels-photo-14911611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30614479/pexels-photo-30614479.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída por volta das 8h e retorno às 17h30 no hotel",
+      "Passeio compartilhado, em veículo regular com outros turistas"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/6134356/pexels-photo-6134356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742001/pexels-photo-35742001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742007/pexels-photo-35742007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "18.363,37",
+     "por": "17.116,69",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.224,22 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.363,37",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 2,
+        "valor": "9.181,69",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 3,
+        "valor": "6.121,12",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 4,
+        "valor": "4.590,84",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 5,
+        "valor": "3.672,67",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 6,
+        "valor": "3.060,56",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 7,
+        "valor": "2.623,34",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 8,
+        "valor": "2.295,42",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 9,
+        "valor": "2.040,37",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 10,
+        "valor": "1.836,34",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 11,
+        "valor": "1.669,40",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 12,
+        "valor": "1.530,28",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 13,
+        "valor": "1.412,57",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 14,
+        "valor": "1.311,67",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 15,
+        "valor": "1.224,22",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.060,56 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.363,37",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 2,
+        "valor": "9.181,69",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 3,
+        "valor": "6.121,12",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 4,
+        "valor": "4.590,84",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 5,
+        "valor": "3.672,67",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 6,
+        "valor": "3.060,56",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.060,56 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "18.363,37",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 2,
+        "valor": "9.181,69",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 3,
+        "valor": "6.121,12",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 4,
+        "valor": "4.590,84",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 5,
+        "valor": "3.672,67",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       },
+       {
+        "n": 6,
+        "valor": "3.060,56",
+        "obs": "sem acréscimo",
+        "total": "18.363,37"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 265,
+   "grupo": "porto-seguro-vitoria-regia-familia-7-pessoas-7-a-14-ago",
+   "opcao": 1,
+   "opcaoNome": "Com passeios: city tour, Trancoso e Arraial",
+   "pessoasTxt": "pessoas (5 adultos e 2 crianças)",
+   "saida": "Brasília"
+  },
+  {
+   "slug": "porto-seguro-vitoria-regia-familia-so-transfer-7-a-14-ago",
+   "destino": "Porto Seguro",
+   "titulo": "Porto Seguro em família no Vitória Régia",
+   "chamada": "Sete noites no Vitória Régia, perto da Praia de Taperapuã, pra 5 adultos e 2 crianças, com café da manhã e transfer compartilhado, que dá de cortesia um city tour em Porto Seguro. Voos GOL saindo de Brasília.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.omnibees.com/Images/5929/Property/206320.jpg",
+   "img": "",
+   "inicial": false,
+   "pessoas": 7,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-08-07",
+   "volta": "2027-08-14",
+   "idaTxt": "sáb, 7 de ago",
+   "voltaTxt": "sáb, 14 de ago",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Brasília) pra 7 pessoas"
+    ],
+    [
+     "🏨",
+     "Vitória Régia Hotel, 2 quartos: Standard + Family com 2 suítes (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto (compartilhado)"
+    ],
+    [
+     "🏛️",
+     "City tour em Porto Seguro de cortesia (compartilhado)"
+    ]
+   ],
+   "pix": "15.151,21",
+   "parcelas": 15,
+   "parcela": "1.084,00",
+   "publicado": "2026-12-21",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzMyMzV8MHSYN-qgCMkK2KSWpDLR5mQ",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 7 de ago",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 8h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "07/08",
+        "hora": "04:35",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "07/08",
+        "hora": "06:15",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1830",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "07/08",
+        "hora": "12:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "07/08",
+        "hora": "13:30",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 2038",
+       "duracao": "1h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h45 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 14 de ago",
+     "cia": "GOL",
+     "resumo": "1 conexão em Guarulhos · 9h · chega dom, 15/08 às 00:05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/08",
+        "hora": "15:05",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "14/08",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1515",
+       "duracao": "2h05"
+      },
+      {
+       "saida": {
+        "data": "14/08",
+        "hora": "22:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "15/08",
+        "hora": "00:05",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1462",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 5h10 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Vitória Régia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "07/08 (14h)",
+    "checkout": "14/08 (12h)",
+    "tarifa": "Reembolsável até 21/07/2027",
+    "destaque": "👨‍👩‍👧‍👦 Ideal pra família, a 600 m da beira-mar de Taperapuã",
+    "endereco": "Rua das Azaléias · Taperapuã, Porto Seguro (BA)",
+    "mapa": "Vitória Régia Hotel, Porto Seguro, BA",
+    "descricao": "Hotel 4 estrelas em rua tranquila, a 3 quadras da avenida beira-mar da Praia de Taperapuã. Tem piscina adulto e infantil, sauna, academia, salão de jogos, brinquedoteca climatizada com monitoria e capela, além de transfer gratuito pras praias num circuito de 4 km.",
+    "fotos": [
+     "https://media.omnibees.com/Images/5929/Property/206320.jpg",
+     "https://media.omnibees.com/Images/5929/Property/209050.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677522.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677524.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677526.jpg",
+     "https://media.omnibees.com/Images/5929/Property/677529.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220250.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220253.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220254.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220255.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220256.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220257.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220258.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220259.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220260.jpg",
+     "https://media.omnibees.com/Images/5929/Property/1220262.jpg"
+    ],
+    "quarto": {
+     "nome": "2 quartos: Standard (2 adultos) + Family com 2 suítes (3 adultos e 2 crianças)",
+     "descricao": "Um quarto Standard pra 2 adultos e um apartamento Family com 2 suítes pra 3 adultos e as 2 crianças, todos com café da manhã.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular (compartilhado) do aeroporto de Porto Seguro até o hotel e de volta.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Veículo compartilhado com outros passageiros"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour em Porto Seguro (cortesia do transfer)",
+     "quando": "08/08, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada, sem troca de data",
+      "Passeio compartilhado, em veículo regular com outros turistas"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "16.249,95",
+     "por": "15.151,21",
+     "texto": "Desconto à vista sobre aéreo, hospedagem e serviços. Pagamento por PIX (QR Code) ou depósito."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.083,33 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.249,95",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 2,
+        "valor": "8.124,98",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 3,
+        "valor": "5.416,65",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 4,
+        "valor": "4.062,49",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 5,
+        "valor": "3.249,99",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 6,
+        "valor": "2.708,33",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 7,
+        "valor": "2.321,42",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 8,
+        "valor": "2.031,24",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 9,
+        "valor": "1.805,55",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 10,
+        "valor": "1.625,00",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 11,
+        "valor": "1.477,27",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 12,
+        "valor": "1.354,16",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 13,
+        "valor": "1.250,00",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 14,
+        "valor": "1.160,71",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 15,
+        "valor": "1.083,33",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.708,33 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.249,95",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 2,
+        "valor": "8.124,98",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 3,
+        "valor": "5.416,65",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 4,
+        "valor": "4.062,49",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 5,
+        "valor": "3.249,99",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 6,
+        "valor": "2.708,33",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.708,33 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.249,95",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 2,
+        "valor": "8.124,98",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 3,
+        "valor": "5.416,65",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 4,
+        "valor": "4.062,49",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 5,
+        "valor": "3.249,99",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       },
+       {
+        "n": 6,
+        "valor": "2.708,33",
+        "obs": "sem acréscimo",
+        "total": "16.249,95"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 266,
+   "grupo": "porto-seguro-vitoria-regia-familia-7-pessoas-7-a-14-ago",
+   "opcao": 2,
+   "opcaoNome": "Só transfer, sem passeios",
+   "pessoasTxt": "pessoas (5 adultos e 2 crianças)",
+   "saida": "Brasília"
   }
  ],
  "campanhas": [
