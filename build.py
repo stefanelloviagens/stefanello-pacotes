@@ -408,6 +408,10 @@ html{scroll-behavior:smooth}.det{scroll-margin-top:80px}
 .ptabs::-webkit-scrollbar{display:none}
 .ptab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:700 14px Inter,sans-serif;cursor:pointer;min-height:42px;white-space:nowrap;color:var(--ink)}
 .ptab.on{background:var(--ink);color:var(--sun);border-color:var(--ink)}
+.mtabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#efe9dc;border-radius:16px;padding:5px;margin:0 0 12px}
+.mtab{border:0;background:transparent;border-radius:12px;padding:12px 8px;font:800 15px Inter,sans-serif;cursor:pointer;color:var(--ink);min-height:48px}
+.mtab.on{background:var(--ink);color:var(--sun);box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.mt-leg{font-size:14.5px;opacity:.8;margin:0 0 10px}
 .pp .pg{max-width:760px}
 .parc{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px;margin:12px 0 0;padding:0}
 .parc li{background:#F7F3EA;border-radius:10px;padding:7px 10px;font-size:14px;line-height:1.25}
@@ -803,12 +807,55 @@ def nav_det(p):
 def UN(p):
     return p.get("precoUnid") or ("por pessoa" if p.get("precoPorPessoa") else "")
 
-def bloco_pagamento(pg):
+import re as _re
+def _num(t): return float(t.replace('.','').replace(',','.'))
+def _br(v): return f"{v:,.2f}".replace(',','X').replace('.',',').replace('X','.')
+def _div_rs(txt, n):
+    return _re.sub(r'R\$ ?([\d.]+(?:,\d{2})?)', lambda m: 'R$ ' + _br(_num(m.group(1)) / n), txt)
+
+def pagamento_por_pessoa(pg, n):
+    import copy as _c
+    q = _c.deepcopy(pg)
+    px = q.get("pix")
+    if px:
+        por, de = _num(px["por"]), _num(px["de"]) if px.get("de") else None
+        px["por"] = _br(por / n)
+        if de: px["de"] = _br(de / n)
+        px["texto"] = (f"Cada pessoa paga R$ {px['por']} no PIX ou depósito, em pagamento único." +
+                       (f" Se a pessoa for pagar em mais de uma vez (PIX + cartão ou mais de um cartão), vale a parte dela no valor do cartão: R$ {px['de']}." if de else ""))
+    for c in q.get("cartoes", []):
+        c["resumo"] = _div_rs(c.get("resumo", ""), n)
+        for x in c.get("parcelas", []):
+            x["valor"] = _br(_num(x["valor"]) / n)
+            if x.get("total"): x["total"] = _br(_num(x["total"]) / n)
+    for o in q.get("outras", []):
+        o["resumo"] = _div_rs(o.get("resumo", ""), n)
+        if o.get("texto"): o["texto"] = _div_rs(o["texto"], n)
+    return q
+
+def bloco_pagamento(pg, n=1, pessoas_txt=""):
+    if n and n > 1:
+        un = _paineis_pg(pg, "u")
+        pp = _paineis_pg(pagamento_por_pessoa(pg, n), "p")
+        info = "".join(f"<li>{e(x)}</li>" for x in pg.get("info", []))
+        return ('<section class="det" id="pagamento"><h2>💳 Formas de pagamento</h2>'
+                '<div class="mtabs" role="tablist" aria-label="Como pagar">'
+                '<button type="button" role="tab" class="mtab on" id="mtu" aria-controls="mpu" aria-selected="true">💰 Pagamento único</button>'
+                '<button type="button" role="tab" class="mtab" id="mtp" aria-controls="mpp" aria-selected="false">👥 Pagamento por pessoa</button></div>'
+                f'<div role="tabpanel" id="mpu" aria-labelledby="mtu"><p class="mt-leg">Valor total do pacote ({e(pessoas_txt or str(n) + " pessoas")}), pago por uma pessoa só.</p>{un}</div>'
+                f'<div role="tabpanel" id="mpp" aria-labelledby="mtp" hidden><p class="mt-leg">Cada uma das {n} pessoas paga a sua parte, do jeito que preferir.</p>{pp}</div>'
+                + (f'<ul class="pg-info">{info}</ul>' if info else '')
+                + '<p class="aviso">Condições da cotação atual. Na hora da reserva eu te confirmo tudo pelo WhatsApp.</p></section>')
+    return ('<section class="det" id="pagamento"><h2>💳 Formas de pagamento</h2>' + _paineis_pg(pg, "")
+            + (f'<ul class="pg-info">' + "".join(f"<li>{e(x)}</li>" for x in pg.get("info", [])) + '</ul>' if pg.get("info") else '')
+            + '<p class="aviso">Condições da cotação atual. Na hora da reserva eu te confirmo tudo pelo WhatsApp.</p></section>')
+
+def _paineis_pg(pg, px_id):
     tabs, paineis = [], []
     def add(rotulo, html):
         i = len(tabs)
-        tabs.append(f'<button type="button" role="tab" class="ptab{" on" if i == 0 else ""}" id="pt{i}" aria-controls="pp{i}" aria-selected="{"true" if i == 0 else "false"}">{rotulo}</button>')
-        paineis.append(f'<div class="pp" role="tabpanel" id="pp{i}" aria-labelledby="pt{i}"{"" if i == 0 else " hidden"}>{html}</div>')
+        tabs.append(f'<button type="button" role="tab" class="ptab{" on" if i == 0 else ""}" id="pt{px_id}{i}" aria-controls="pp{px_id}{i}" aria-selected="{"true" if i == 0 else "false"}">{rotulo}</button>')
+        paineis.append(f'<div class="pp" role="tabpanel" id="pp{px_id}{i}" aria-labelledby="pt{px_id}{i}"{"" if i == 0 else " hidden"}>{html}</div>')
     px = pg.get("pix")
     if px:
         de = f'<s>R$ {e(px["de"])}</s> ' if px.get("de") else ""
@@ -823,10 +870,7 @@ def bloco_pagamento(pg):
         add(f"💳 {e(rot)}", f"""<div class="pg"><div class="pg-h"><span class="pg-i">💳</span><div><span class="tag-voo">{e(c.get('nome','Cartão de crédito'))}</span><h3>{e(c.get('resumo',''))}</h3></div></div>{f'<div class="bands">{bands}</div>' if bands else ''}{tabela}</div>""")
     for o in pg.get("outras", []):
         add(f"{o.get('icone','💰')} {e(o.get('nome',''))}", f"""<div class="pg"><div class="pg-h"><span class="pg-i">{o.get('icone','💰')}</span><div><span class="tag-voo">{e(o.get('nome',''))}</span><h3>{e(o.get('resumo',''))}</h3></div></div>{f'<p>{e(o["texto"])}</p>' if o.get('texto') else ''}</div>""")
-    info = "".join(f"<li>{e(x)}</li>" for x in pg.get("info", []))
-    return ('<section class="det" id="pagamento"><h2>💳 Formas de pagamento</h2><div class="ptabs" role="tablist" aria-label="Formas de pagamento">' + "".join(tabs) + '</div>' + "".join(paineis)
-            + (f'<ul class="pg-info">{info}</ul>' if info else '')
-            + '<p class="aviso">Condições da cotação atual. Na hora da reserva eu te confirmo tudo pelo WhatsApp.</p></section>')
+    return '<div class="ptabs" role="tablist" aria-label="Formas de pagamento">' + "".join(tabs) + '</div>' + "".join(paineis)
 
 
 def mapa_hotel(h):
@@ -952,16 +996,17 @@ def detalhes(p):
         out.append('<section class="det" id="servicos"><h2>🚐 Transfer, passeios e mais</h2><div class="srvs">' + "".join(cards) + '</div><p class="aviso">Dias e horários dos passeios conforme a programação do receptivo. Confirmamos tudo contigo antes da viagem.</p></section>')
     pg = p.get("pagamento")
     if pg:
-        out.append(bloco_pagamento(pg))
+        _n = 1 if (p.get('precoPorPessoa') or 'crian' in (p.get('pessoasTxt') or '').lower()) else (p.get('pessoas') or 1)
+        out.append(bloco_pagamento(pg, _n, p.get('pessoasTxt', '')))
     if out:
         out.append('<div id="lb" class="lb" hidden><button type="button" class="lb-x" aria-label="Fechar">✕</button><button type="button" class="lb-p" aria-label="Foto anterior">‹</button><img alt=""><button type="button" class="lb-n" aria-label="Próxima foto">›</button></div>')
     return "".join(out)
 
 
 PT_JS = """<script>
-(function(){var ts=[].slice.call(document.querySelectorAll('.ptab'));if(!ts.length)return;
+(function(){[].slice.call(document.querySelectorAll('.ptabs,.mtabs')).forEach(function(g){var ts=[].slice.call(g.querySelectorAll(':scope > [role=tab]'));
 function sel(t){ts.forEach(function(x){var on=x===t;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
-ts.forEach(function(t,i){t.addEventListener('click',function(){sel(t);});t.addEventListener('keydown',function(ev){var k=ev.key==='ArrowRight'?1:ev.key==='ArrowLeft'?-1:0;if(k){var n=ts[(i+k+ts.length)%ts.length];n.focus();sel(n);}});});
+ts.forEach(function(t,i){t.addEventListener('click',function(){sel(t);});t.addEventListener('keydown',function(ev){var k=ev.key==='ArrowRight'?1:ev.key==='ArrowLeft'?-1:0;if(k){var n=ts[(i+k+ts.length)%ts.length];n.focus();sel(n);}});});});
 })();
 </script>"""
 
