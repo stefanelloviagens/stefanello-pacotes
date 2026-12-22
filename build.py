@@ -818,11 +818,11 @@ def pagamento_por_pessoa(pg, n):
     q = _c.deepcopy(pg)
     px = q.get("pix")
     if px:
-        por, de = _num(px["por"]), _num(px["de"]) if px.get("de") else None
-        px["por"] = _br(por / n)
-        if de: px["de"] = _br(de / n)
-        px["texto"] = (f"Cada pessoa paga R$ {px['por']} no PIX ou depósito, em pagamento único." +
-                       (f" Se a pessoa for pagar em mais de uma vez (PIX + cartão ou mais de um cartão), vale a parte dela no valor do cartão: R$ {px['de']}." if de else ""))
+        cheio = _num(px["de"]) if px.get("de") else _num(px["por"])
+        px["por"] = _br(cheio / n)
+        px.pop("de", None)
+        px["texto"] = (f"No pagamento por pessoa não tem desconto no PIX: cada pessoa paga a sua parte pelo valor cheio, R$ {px['por']}, igual ao parcelado no cartão. "
+                       "O desconto no PIX vale só no pagamento único, com o pacote todo pago de uma vez.")
     for c in q.get("cartoes", []):
         c["resumo"] = _div_rs(c.get("resumo", ""), n)
         for x in c.get("parcelas", []):
