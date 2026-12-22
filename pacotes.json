@@ -812,12 +812,12 @@
      "Passeio a Mangue Seco"
     ]
    ],
-   "pix": "6.994,78",
+   "pix": "6.790,07",
    "parcelas": 15,
-   "parcela": "499,00",
+   "parcela": "484,00",
    "outrasDatas": "",
-   "publicado": "2026-12-16",
-   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NTQyOTR8MEBwK5Cw3RErs6ESyjYX7lw",
+   "publicado": "2026-12-22",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1Nzk4MTF8MCR9be2jaN7LXSvo9898RBw",
    "voos": [
     {
      "tipo": "Ida",
@@ -1021,14 +1021,14 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "7.474,08",
-     "por": "6.994,78",
-     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.474,08."
+     "de": "7.253,96",
+     "por": "6.790,07",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.253,96."
     },
     "cartoes": [
      {
       "nome": "Visa e Mastercard",
-      "resumo": "Até 15x de R$ 498,27 sem acréscimo",
+      "resumo": "Até 15x de R$ 483,60 sem acréscimo",
       "bandeiras": [
        "Visa",
        "Mastercard"
@@ -1036,99 +1036,99 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "7.474,08",
+        "valor": "7.253,96",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 2,
-        "valor": "3.737,04",
+        "valor": "3.626,98",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 3,
-        "valor": "2.491,36",
+        "valor": "2.417,99",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 4,
-        "valor": "1.868,52",
+        "valor": "1.813,49",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 5,
-        "valor": "1.494,82",
+        "valor": "1.450,79",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 6,
-        "valor": "1.245,68",
+        "valor": "1.208,99",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 7,
-        "valor": "1.067,73",
+        "valor": "1.036,28",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 8,
-        "valor": "934,26",
+        "valor": "906,75",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 9,
-        "valor": "830,45",
+        "valor": "806,00",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 10,
-        "valor": "747,41",
+        "valor": "725,40",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 11,
-        "valor": "679,46",
+        "valor": "659,45",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 12,
-        "valor": "622,84",
+        "valor": "604,50",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 13,
-        "valor": "574,93",
+        "valor": "558,00",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 14,
-        "valor": "533,86",
+        "valor": "518,14",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 15,
-        "valor": "498,27",
+        "valor": "483,60",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        }
       ]
      },
      {
       "nome": "Amex e Elo",
-      "resumo": "Até 6x de R$ 1.245,68 sem acréscimo",
+      "resumo": "Até 6x de R$ 1.208,99 sem acréscimo",
       "bandeiras": [
        "Amex",
        "Elo"
@@ -1136,45 +1136,45 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "7.474,08",
+        "valor": "7.253,96",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 2,
-        "valor": "3.737,04",
+        "valor": "3.626,98",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 3,
-        "valor": "2.491,36",
+        "valor": "2.417,99",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 4,
-        "valor": "1.868,52",
+        "valor": "1.813,49",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 5,
-        "valor": "1.494,82",
+        "valor": "1.450,79",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 6,
-        "valor": "1.245,68",
+        "valor": "1.208,99",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        }
       ]
      },
      {
       "nome": "Hipercard e Diners",
-      "resumo": "Até 6x de R$ 1.245,68 sem acréscimo",
+      "resumo": "Até 6x de R$ 1.208,99 sem acréscimo",
       "bandeiras": [
        "Hipercard",
        "Diners"
@@ -1182,39 +1182,39 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "7.474,08",
+        "valor": "7.253,96",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 2,
-        "valor": "3.737,04",
+        "valor": "3.626,98",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 3,
-        "valor": "2.491,36",
+        "valor": "2.417,99",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 4,
-        "valor": "1.868,52",
+        "valor": "1.813,49",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 5,
-        "valor": "1.494,82",
+        "valor": "1.450,79",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        },
        {
         "n": 6,
-        "valor": "1.245,68",
+        "valor": "1.208,99",
         "obs": "sem acréscimo",
-        "total": "7.474,08"
+        "total": "7.253,96"
        }
       ]
      }
@@ -1223,7 +1223,7 @@
      {
       "icone": "🏦",
       "nome": "Financiamento (Boleto)",
-      "resumo": "Entrada + 14x sem juros",
+      "resumo": "Entrada + 9x sem juros",
       "texto": "Pelo Multicrédito ou Santander."
      }
     ],
@@ -74971,6 +74971,418 @@
    "inicial": true,
    "pessoasTxt": "2 adultos",
    "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzQ0NjF8MG_VnIzJ213Q5HtZ-w4jDuw"
+  },
+  {
+   "cod": 271,
+   "slug": "foz-do-iguacu-nadai-cataratas-marco-das-3-fronteiras-aquafoz-16-a-20-jan",
+   "destino": "Foz do Iguaçu",
+   "titulo": "Foz do Iguaçu: Cataratas, Marco das 3 Fronteiras e AquaFoz",
+   "chamada": "Quatro noites no Nadai Confort Hotel & Spa, no centro de Foz, com café da manhã, transfer, passeio às Cataratas brasileiras com parada no AquaFoz e fim de tarde no Marco das 3 Fronteiras. Voo direto GOL saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "foto": "26851097",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 5,
+   "noites": 4,
+   "ida": "2027-01-16",
+   "volta": "2027-01-20",
+   "idaTxt": "sáb, 16 de jan",
+   "voltaTxt": "qua, 20 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (voo direto GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Nadai Confort Hotel & Spa, no centro, apto Luxo Twin (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "💦",
+     "Passeio às Cataratas brasileiras (sem ingresso)"
+    ],
+    [
+     "🐟",
+     "Parada no AquaFoz (sem ingresso)"
+    ],
+    [
+     "🌅",
+     "Passeio ao Marco das 3 Fronteiras (sem ingresso)"
+    ]
+   ],
+   "pix": "5.637,58",
+   "parcelas": 15,
+   "parcela": "402,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-22",
+   "inicial": true,
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1NzkyOTZ8MBIwl9MPWI8QbwkiTG6zdJs",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 16 de jan",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "12:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "13:10",
+        "iata": "IGU",
+        "cidade": "Foz do Iguaçu",
+        "aeroporto": "Aeroporto das Cataratas"
+       },
+       "voo": "G3 2132",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 20 de jan",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "20/01",
+        "hora": "20:35",
+        "iata": "IGU",
+        "cidade": "Foz do Iguaçu",
+        "aeroporto": "Aeroporto das Cataratas"
+       },
+       "chegada": {
+        "data": "20/01",
+        "hora": "21:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 2133",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Nadai Confort Hotel & Spa",
+    "regime": "Café da manhã",
+    "noites": 4,
+    "checkin": "16/01 (14h)",
+    "checkout": "20/01 (11h)",
+    "tarifa": "Reembolsável até 07/01/2027",
+    "destaque": "⭐ Hotel 4 estrelas no centro de Foz, com piscina e spa",
+    "endereco": "Avenida República Argentina, 1332 · Centro, Foz do Iguaçu (PR)",
+    "mapa": "Nadai Confort Hotel & Spa, Avenida República Argentina 1332, Foz do Iguaçu",
+    "descricao": "Hotel 4 estrelas no centro de Foz do Iguaçu, a 15 km do aeroporto. Tem piscina ao ar livre com bar, spa, academia, restaurante, parquinho infantil, room service 24 horas e estacionamento gratuito com manobrista. Café da manhã com frutas, sucos, bolos, pães e frios.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/775C56243561186DA8358CE14657E328.jpg",
+     "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/87853BC8F74706E1C50F354268DD0ED5.jpeg",
+     "http://media.omnibees.com/Images/2928/Property/59128.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59132.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59136.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59138.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59139.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59140.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59142.jpg",
+     "http://media.omnibees.com/Images/2928/Property/59143.jpg"
+    ],
+    "quarto": {
+     "nome": "Luxo Twin",
+     "descricao": "Apartamento Luxo com duas camas de solteiro, decoração moderna e bem equipado.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Smart TV a cabo",
+      "Frigobar",
+      "Cofre",
+      "Secador de cabelo",
+      "Wi-Fi"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado regular, em van ou carro com ar-condicionado, entre o Aeroporto de Foz do Iguaçu e o hotel, na ida e na volta.",
+     "info": [
+      "1 mala de até 23 kg + 1 item pessoal por pessoa"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "💦",
+     "nome": "Cataratas brasileiras + parada no AquaFoz",
+     "quando": "Diário · 7h40 às 14h",
+     "descricao": "Ônibus panorâmico dentro do Parque Nacional e caminhada de cerca de 1 km pelas passarelas, chegando pertinho da Garganta do Diabo. Depois, parada no AquaFoz, o aquário de água doce com rios, manguezais, raias e tubarões.",
+     "info": [
+      "Transporte com guia",
+      "Ingressos não inclusos",
+      "Passeio compartilhado"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/21352681/pexels-photo-21352681.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/4335020/pexels-photo-4335020.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/AE66B951EE2A04BBDB800824E8A8D046.jpeg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌅",
+     "nome": "Marco das 3 Fronteiras",
+     "quando": "Ter a dom · saída 16h30",
+     "descricao": "Fim de tarde no encontro dos rios Iguaçu e Paraná, com vista para Brasil, Paraguai e Argentina, pôr do sol e show cultural à noite.",
+     "info": [
+      "Transporte com guia",
+      "Ingresso e jantar não inclusos",
+      "Fechado em 24/12 e 31/12"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/19749983/pexels-photo-19749983.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.023,52",
+     "por": "5.637,58",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.023,52."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 401,57 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.023,52",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 2,
+        "valor": "3.011,76",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 3,
+        "valor": "2.007,84",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 4,
+        "valor": "1.505,88",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 5,
+        "valor": "1.204,70",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 6,
+        "valor": "1.003,92",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 7,
+        "valor": "860,50",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 8,
+        "valor": "752,94",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 9,
+        "valor": "669,28",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 10,
+        "valor": "602,35",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 11,
+        "valor": "547,59",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 12,
+        "valor": "501,96",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 13,
+        "valor": "463,35",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 14,
+        "valor": "430,25",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 15,
+        "valor": "401,57",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.003,92 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.023,52",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 2,
+        "valor": "3.011,76",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 3,
+        "valor": "2.007,84",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 4,
+        "valor": "1.505,88",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 5,
+        "valor": "1.204,70",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 6,
+        "valor": "1.003,92",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.003,92 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.023,52",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 2,
+        "valor": "3.011,76",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 3,
+        "valor": "2.007,84",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 4,
+        "valor": "1.505,88",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 5,
+        "valor": "1.204,70",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       },
+       {
+        "n": 6,
+        "valor": "1.003,92",
+        "obs": "sem acréscimo",
+        "total": "6.023,52"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   }
   }
  ],
  "campanhas": [
