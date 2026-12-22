@@ -90,3 +90,14 @@ for-270/s1.html for-270_s1.png 1920
 # 1797866873
 mcz-268-v2/s1.html mcz-268-v2_s1.png 1920
 # 1797933602
+alagoas-ideia/c1.html alagoas-ideia_1.png 1350
+alagoas-ideia/c2.html alagoas-ideia_2.png 1350
+alagoas-ideia/c3.html alagoas-ideia_3.png 1350
+alagoas-ideia/c4.html alagoas-ideia_4.png 1350
+alagoas-ideia/c5.html alagoas-ideia_5.png 1350
+alagoas-ideia/c6.html alagoas-ideia_6.png 1350
+alagoas-ideia/c7.html alagoas-ideia_7.png 1350
+alagoas-ideia/c8.html alagoas-ideia_8.png 1350
+alagoas-ideia/c9.html alagoas-ideia_9.png 1350
+alagoas-ideia/c10.html alagoas-ideia_10.png 1350
+# 1797941431
