@@ -77217,6 +77217,487 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "slug": "punta-cana-impressive-all-inclusive-8-a-16-abr",
+   "destino": "Punta Cana",
+   "titulo": "Punta Cana All Inclusive no Impressive Punta Cana",
+   "chamada": "Sete noites all inclusive em Bávaro, no Caribe, com transfer grátis e seguro viagem incluso. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
+   "foto": "https://media.omnibees.com/Images/7865/Property/1191673.jpg",
+   "img": "",
+   "pessoas": 2,
+   "dias": 9,
+   "noites": 7,
+   "ida": "2027-04-08",
+   "volta": "2027-04-16",
+   "idaTxt": "qui, 8 de abr",
+   "voltaTxt": "sex, 16 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas internacionais de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Impressive Punta Cana, quarto Vista Tropical, 7 noites (ALL INCLUSIVE)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto GRÁTIS"
+    ],
+    [
+     "🛡️",
+     "Seguro viagem internacional"
+    ]
+   ],
+   "pix": "17.837,06",
+   "parcelas": 15,
+   "parcela": "1.269,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-22",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODA1Njh8MOGBzw2p1Wi4NPN45AKnMXo",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 8 de abr",
+     "cia": "LATAM",
+     "resumo": "2 conexões (São Paulo e Lima) · 20h · chega sex, 09/04 às 15:30",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "08/04",
+        "hora": "20:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "08/04",
+        "hora": "22:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 4539",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "09/04",
+        "hora": "03:35",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "09/04",
+        "hora": "06:45",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 8004",
+       "duracao": "5h10"
+      },
+      {
+       "saida": {
+        "data": "09/04",
+        "hora": "09:20",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "09/04",
+        "hora": "15:30",
+        "iata": "PUJ",
+        "cidade": "Punta Cana",
+        "aeroporto": "Aeroporto de Punta Cana"
+       },
+       "voo": "LA 2452",
+       "duracao": "5h10"
+      }
+     ],
+     "conexoes": [
+      "Troca de aeroporto em São Paulo: chega em Congonhas e sai de Guarulhos (5h30 entre os voos, deslocamento por conta do passageiro)",
+      "Espera de 2h35 em Lima"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qui, 15 de abr",
+     "cia": "LATAM",
+     "resumo": "2 conexões (Lima e Guarulhos) · 17h20 · chega sex, 16/04 às 09:40",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/04",
+        "hora": "15:20",
+        "iata": "PUJ",
+        "cidade": "Punta Cana",
+        "aeroporto": "Aeroporto de Punta Cana"
+       },
+       "chegada": {
+        "data": "15/04",
+        "hora": "19:30",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2951",
+       "duracao": "5h10"
+      },
+      {
+       "saida": {
+        "data": "15/04",
+        "hora": "21:15",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "16/04",
+        "hora": "04:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 2418",
+       "duracao": "5h"
+      },
+      {
+       "saida": {
+        "data": "16/04",
+        "hora": "07:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "16/04",
+        "hora": "09:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3416",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Lima",
+      "Espera de 3h40 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Impressive Punta Cana",
+    "regime": "All inclusive",
+    "noites": 7,
+    "checkin": "08/04 (15h) · quarto garantido na chegada, dia 09/04 às 15h30",
+    "checkout": "15/04 (12h)",
+    "tarifa": "Cancelamento grátis até 31/03/2027",
+    "destaque": "🌴 Resort all inclusive pé na areia na Praia de Bávaro",
+    "endereco": "Avenida Alemania · Bávaro, Punta Cana (República Dominicana)",
+    "descricao": "Resort all inclusive de frente pro mar do Caribe na Praia de Bávaro, uma das mais famosas de Punta Cana, com areia branca e água azul-turquesa. Tem piscinas, bares na piscina e na praia, restaurantes buffet e à la carte, academia e animação durante o dia e à noite.",
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE: comida, bebida e lanches à vontade",
+     "resumo": "Tudo que é servido nos restaurantes e bares do resort já está pago, o dia inteiro, além do Wi-Fi.",
+     "inclui": [
+      "Café da manhã, almoço e jantar (buffet e restaurantes à la carte)",
+      "Lanches e petiscos ao longo do dia",
+      "Bebidas à vontade, com e sem álcool, nos bares do resort",
+      "Minibar no quarto",
+      "Wi-Fi grátis",
+      "Parque aquático, piscinas, caiaque e bicicletas"
+     ],
+     "naoInclui": [
+      "Bebidas e vinhos premium",
+      "Spa e massagens",
+      "Passeios fora do resort"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/7865/Property/1191673.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191674.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191675.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191676.jpg",
+     "https://media.omnibees.com/Images/7865/Property/1191677.jpg"
+    ],
+    "quarto": {
+     "nome": "Vista Tropical",
+     "descricao": "Quarto com vista pros jardins tropicais do resort, para o casal.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Minibar",
+      "Cofre",
+      "Wi-Fi grátis"
+     ],
+     "fotos": []
+    },
+    "mapa": "Impressive Punta Cana, Bávaro, República Dominicana"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular entre o Aeroporto de Punta Cana e o resort, de cortesia na promoção Fecha Ano de Ofertas.",
+     "info": [
+      "No aeroporto, procure a equipe uniformizada da Brasil Passeios Punta Cana na área dos operadores",
+      "Permite 1 mala grande e 1 bolsa de mão por pessoa",
+      "O horário da volta é combinado com o representante no hotel"
+     ]
+    },
+    {
+     "tipo": "Seguro",
+     "icone": "🛡️",
+     "nome": "Seguro viagem internacional",
+     "quando": "08/04 a 16/04",
+     "descricao": "Seguro viagem internacional (GTA, plano Bronze AL) para os 2, cobrindo toda a viagem, com assistência médica e hospitalar.",
+     "info": []
+    },
+    {
+     "tipo": "Documentos",
+     "icone": "🛂",
+     "nome": "Passaporte válido",
+     "quando": "Antes de viajar",
+     "descricao": "Brasileiro não precisa de visto para a República Dominicana, mas precisa de passaporte válido. A taxa de turismo já vem incluída na passagem.",
+     "info": [
+      "Confira a validade do passaporte com antecedência"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "19.029,01",
+     "por": "17.837,06",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 19.029,01."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.268,60 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "19.029,01",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 2,
+        "valor": "9.514,50",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 3,
+        "valor": "6.343,00",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 4,
+        "valor": "4.757,25",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 5,
+        "valor": "3.805,80",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 6,
+        "valor": "3.171,50",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 7,
+        "valor": "2.718,43",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 8,
+        "valor": "2.378,63",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 9,
+        "valor": "2.114,33",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 10,
+        "valor": "1.902,90",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 11,
+        "valor": "1.729,91",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 12,
+        "valor": "1.585,75",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 13,
+        "valor": "1.463,77",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 14,
+        "valor": "1.359,21",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 15,
+        "valor": "1.268,60",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.171,50 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "19.029,01",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 2,
+        "valor": "9.514,50",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 3,
+        "valor": "6.343,00",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 4,
+        "valor": "4.757,25",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 5,
+        "valor": "3.805,80",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 6,
+        "valor": "3.171,50",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.171,50 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "19.029,01",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 2,
+        "valor": "9.514,50",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 3,
+        "valor": "6.343,00",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 4,
+        "valor": "4.757,25",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 5,
+        "valor": "3.805,80",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       },
+       {
+        "n": 6,
+        "valor": "3.171,50",
+        "obs": "sem acréscimo",
+        "total": "19.029,01"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 276,
+   "inicial": true,
+   "internacional": true
   }
  ],
  "campanhas": [
