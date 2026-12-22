@@ -76332,6 +76332,458 @@
    "cod": 273,
    "inicial": true,
    "fotoOg": "https://images.unsplash.com/photo-1616180759439-7f6367792233?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+   "slug": "porto-de-galinhas-jardins-do-porto-carneiros-maragogi-9-a-16-mar",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas na Pousada Jardins do Porto + Carneiros e Maragogi",
+   "chamada": "Sete noites a 100 m da praia de Maracaípe, com café da manhã, transfer e passeios à Praia dos Carneiros e a Maragogi. Voos GOL saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-09",
+   "volta": "2027-03-16",
+   "idaTxt": "ter, 9 de mar",
+   "voltaTxt": "ter, 16 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Jardins do Porto, a 100 m da praia de Maracaípe, apto Standard Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🌴",
+     "Passeio à Praia dos Carneiros"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ]
+   ],
+   "pix": "6.124,12",
+   "parcelas": 15,
+   "parcela": "437,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-22",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODA0Nzl8MG9X038pmlYPkbgMdWiGwGk",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 9 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "09/03",
+        "hora": "11:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "09/03",
+        "hora": "13:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 2085",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "09/03",
+        "hora": "14:45",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "09/03",
+        "hora": "17:35",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1880",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h20 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 16 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 5h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/03",
+        "hora": "14:35",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "16/03",
+        "hora": "17:35",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1875",
+       "duracao": "3h"
+      },
+      {
+       "saida": {
+        "data": "16/03",
+        "hora": "18:20",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "16/03",
+        "hora": "20:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1824",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 45 min no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Jardins do Porto",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "09/03, 14:00",
+    "checkout": "16/03",
+    "endereco": "Rua Baía de Maracaípe, 32 · Maracaípe, Porto de Galinhas, Ipojuca (PE)",
+    "descricao": "A maior pousada de Maracaípe, com 42 apartamentos, a 100 m da praia e 2,5 km do centrinho de Porto de Galinhas. Jardim amplo, piscina adulto e infantil, restaurante à la carte, lojinha de conveniência e Wi-Fi grátis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4395/Property/5456640.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631955.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/887377.jpg",
+     "https://media.omnibees.com/Images/4395/Property/1036271.jpg",
+     "https://media.omnibees.com/Images/4395/Property/631954.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/631956.jpeg",
+     "https://media.omnibees.com/Images/4395/Property/1036276.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456623.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456625.jpg",
+     "https://media.omnibees.com/Images/4395/Property/5456641.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Apartamento para o casal, com cama de casal e tudo o que precisa pra descansar depois da praia.",
+     "comodidades": [
+      "Ar-condicionado split",
+      "Smart TV",
+      "Frigobar",
+      "Cofre",
+      "Chuveiro elétrico",
+      "Wi-Fi grátis"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4395/RoomTypes/489045.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489043.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/879747.jpg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489046.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489047.jpeg",
+      "https://media.omnibees.com/Images/4395/RoomTypes/489053.jpeg"
+     ]
+    },
+    "destaque": "🌴 A 100 m da praia de Maracaípe, com jardim e piscina",
+    "mapa": "Pousada Jardins do Porto, Rua Baía de Maracaípe 32, Porto de Galinhas",
+    "tarifa": "Reembolsável até 05/02/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Horário da volta informado um dia antes",
+      "Válido para hotéis e pousadas em Porto de Galinhas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌴",
+     "nome": "Passeio à Praia dos Carneiros",
+     "quando": "Dia combinado com o receptivo",
+     "descricao": "Coqueirais, areia branquinha e água morna onde o Rio Formoso encontra o mar, com a capelinha de São Benedito à beira da praia. No caminho, parada na Praia de Guadalupe pro banho de argila.",
+     "info": [
+      "Day use no restaurante Bora Bora incluso",
+      "Guia em português",
+      "Catamarã e refeições pagos à parte"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto pra 12/03 (maré 0,3 m às 12h04)",
+     "descricao": "O Caribe brasileiro, com piscinas naturais de água cristalina em Alagoas.",
+     "info": [
+      "Boas marés pras piscinas naturais nessa viagem: 10/03 (0,2 m às 10h55) e 12/03 (0,3 m às 12h04), pela tábua de marés 2027. O dia é combinado com o receptivo",
+      "Com a maré alta, tem catamarã pela orla",
+      "Catamarã, buggy e refeições pagos à parte"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.552,72",
+     "por": "6.124,12",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.552,72."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 436,85 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.552,72",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 2,
+        "valor": "3.276,36",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 3,
+        "valor": "2.184,24",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 4,
+        "valor": "1.638,18",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 5,
+        "valor": "1.310,54",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 6,
+        "valor": "1.092,12",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 7,
+        "valor": "936,10",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 8,
+        "valor": "819,09",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 9,
+        "valor": "728,08",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 10,
+        "valor": "655,27",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 11,
+        "valor": "595,70",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 12,
+        "valor": "546,06",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 13,
+        "valor": "504,06",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 14,
+        "valor": "468,05",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 15,
+        "valor": "436,85",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.092,12 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.552,72",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 2,
+        "valor": "3.276,36",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 3,
+        "valor": "2.184,24",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 4,
+        "valor": "1.638,18",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 5,
+        "valor": "1.310,54",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 6,
+        "valor": "1.092,12",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.092,12 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.552,72",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 2,
+        "valor": "3.276,36",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 3,
+        "valor": "2.184,24",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 4,
+        "valor": "1.638,18",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 5,
+        "valor": "1.310,54",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       },
+       {
+        "n": 6,
+        "valor": "1.092,12",
+        "obs": "sem acréscimo",
+        "total": "6.552,72"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 274,
+   "inicial": true
   }
  ],
  "campanhas": [
