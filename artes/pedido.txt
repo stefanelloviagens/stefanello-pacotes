@@ -88,3 +88,5 @@ ush-269/s1.html ush-269_s1.png 1920
 # 1797864782
 for-270/s1.html for-270_s1.png 1920
 # 1797866873
+mcz-268-v2/s1.html mcz-268-v2_s1.png 1920
+# 1797933602
