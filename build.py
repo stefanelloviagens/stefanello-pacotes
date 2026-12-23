@@ -618,7 +618,7 @@ def tarifa_chip(h):
 
 
 def dn(p, sep=' / '):
-    return 'Passagem ida e volta' if p.get('noites') is None else f"{p['dias']} dias{sep}{p['noites']} noites"
+    return 'Passagem ida e volta' if p.get('noites') is None else f"{p['dias']} dias{sep}{p['noites']} noite{'s' if p['noites'] != 1 else ''}"
 
 def pess(p):
     return p.get('pessoasTxt') or f"{p['pessoas']} pessoas"
@@ -660,7 +660,7 @@ def banner(ps):
 <a class="bn-link" href="/{e(p['slug'])}" aria-label="Ver o pacote {e(p['titulo'])}"></a>
 <div class="bn-top"><span class="b-novo">✨ {quando}</span>{'<span class="b-bf">FECHA ANO DE OFERTAS</span>' if p.get('black') else ''}{selo}</div>
 <div class="bn-info"><p class="bn-dest">{e(p['destino'])}</p><h2>{e(p['titulo'])}</h2>
-<p class="bn-meta">📅 {e(datas)} · {p['dias']} dias / {p['noites']} noites · {pess(p)}</p>
+<p class="bn-meta">📅 {e(datas)} · {p['dias']} dias / {p['noites']} noite{'s' if p['noites'] != 1 else ''} · {pess(p)}</p>
 <p class="bn-preco"><b>R$ {e(p['pix'])}</b> no PIX <span>ou {p['parcelas']}x de R$ {e(p['parcela'])} sem juros</span></p>
 <div class="bn-ctas"><a class="btn btn-sun" href="/{e(p['slug'])}">Ver o pacote →</a><a class="btn btn-wa" data-wa="banner-{e(p['slug'])}" href="{e(wa_link(msg_pacote(p)))}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a><a class="btn btn-glass" href="{e(GRUPO)}" data-grupo target="_blank" rel="noopener">Entrar no grupo</a></div></div></article>""")
     return '<div class="banner">' + "".join(itens) + "</div>"
@@ -1105,14 +1105,14 @@ def pagina_roteiro(p):
     info = "".join(f"<li>{e(x)}</li>" for x in pg.get("info", []))
     rb = p.get("reembolso")
     reemb = f'<div class="reemb"><b class="t">🔁 {e(rb["titulo"])}</b><p>{e(rb["texto"])}</p></div>' if rb else ""
-    desc = f"{p['titulo']}: {p['dias']} dias / {p['noites']} noites, {p['idaTxt']} a {p['voltaTxt']}, saindo de Porto Alegre."
+    desc = f"{p['titulo']}: {p['dias']} dias / {p['noites']} noite{'s' if p['noites'] != 1 else ''}, {p['idaTxt']} a {p['voltaTxt']}, saindo de Porto Alegre."
     vc = f"fbq('track','ViewContent',{{content_name:{json.dumps(p['titulo'])},content_ids:[{json.dumps(p['slug'])}],content_type:'product'}});"
     body = f"""<body>{topo()}
 <main class="wrap"><a class="back" href="/">← Todos os pacotes</a>
 <section class="rt-hero" style="background-image:url('/{e(p['capa'])}')"><div class="in"><span class="chip">{e(p.get('etiqueta','ROTEIRO PERSONALIZADO'))}</span>{f'<span class="selo">{e(p["selo"])}</span>' if p.get('selo') else ''}
 <h1>{e(p['titulo'])}</h1><p>{e(p['chamada'])}</p>{cod_chips(p)}</div></section>
 <div class="rt-grid"><div>
-<div class="facts"><div class="fact"><b>{p['dias']} dias</b><span>{p['noites']} noites</span></div><div class="fact"><b>{e(p['datasCurto'])}</b><span>{e(p['ano'])}</span></div><div class="fact"><b>Saída</b><span>{e(p.get('saida') or 'Porto Alegre')}</span></div></div>
+<div class="facts"><div class="fact"><b>{p['dias']} dias</b><span>{p['noites']} noite{'s' if p['noites'] != 1 else ''}</span></div><div class="fact"><b>{e(p['datasCurto'])}</b><span>{e(p['ano'])}</span></div><div class="fact"><b>Saída</b><span>{e(p.get('saida') or 'Porto Alegre')}</span></div></div>
 <div class="box"><h2>O roteiro inclui</h2><ul class="inc">{inc}</ul><p class="nao">{e(p.get('naoInclui',''))}</p></div></div>
 <div><div class="box datas"><h2>Datas</h2><p>📅 <span><b>Ida:</b> {e(p['idaTxt'])}</span></p><p>📅 <span><b>Retorno:</b> {e(p['voltaTxt'])}</span></p></div>
 <div class="ctas"><a class="btn btn-wa" data-wa="{e(p['slug'])}" href="{e(wa_link(msg))}" target="_blank" rel="noopener">{WA_ICON}Quero esse roteiro</a></div></div></div>
@@ -1149,7 +1149,7 @@ def pagina(p):
 <div class="pk"><div class="media">{media}</div>
 <div><span class="chip bf">{'✨ FECHA ANO DE OFERTAS' if p.get('black') else 'PACOTE'}</span>{selo}
 {cod_chips(p)}{seletor_opcoes(p)}<h1>{e(p['titulo'])}</h1><p class="lead">{e(p['chamada'])}</p>{nav_det(p)}
-<div class="facts"><div class="fact"><b>{p['pessoas']}</b><span>{e(p.get('pessoasTxt') or 'pessoas')}</span></div><div class="fact"><b>{(str(p['dias'])+' dias') if p.get('noites') is not None else 'Ida e volta'}</b><span>{(str(p['noites'])+' noites') if p.get('noites') is not None else 'só passagem'}</span></div>{f'<div class="fact"><b>Saída</b><span>{e(p.get("saida") or "Porto Alegre")}</span></div>' if p.get('voos') else '<div class="fact"><b>Só</b><span>hospedagem</span></div>'}</div>
+<div class="facts"><div class="fact"><b>{p['pessoas']}</b><span>{e(p.get('pessoasTxt') or 'pessoas')}</span></div><div class="fact"><b>{(str(p['dias'])+' dias') if p.get('noites') is not None else 'Ida e volta'}</b><span>{(str(p['noites'])+(' noite' if p['noites']==1 else ' noites')) if p.get('noites') is not None else 'só passagem'}</span></div>{f'<div class="fact"><b>Saída</b><span>{e(p.get("saida") or "Porto Alegre")}</span></div>' if p.get('voos') else '<div class="fact"><b>Só</b><span>hospedagem</span></div>'}</div>
 <div class="box datas"><h2>Datas</h2><p>📅 <span><b>{'Ida' if p.get('voos') else 'Check-in'}:</b> {e(p['idaTxt'])}</span></p><p>📅 <span><b>{'Retorno' if p.get('voos') else 'Check-out'}:</b> {e(p['voltaTxt'])}</span></p></div>
 <div class="box"><h2>O pacote inclui</h2><ul class="inc">{inc}</ul>{nao_inclui_html(p)}</div>
 <div class="pbox"><span class="lbl">{'PREÇO FECHA ANO' if p.get('black') else 'INVESTIMENTO'}</span><div class="row"><div><div class="v">R$ {e(p['pix'])}</div><small>{(UN(p)+", ") if UN(p) else ""}já com desconto no PIX</small></div><div class="ou">OU</div><div><div class="v">{p['parcelas']}x R$ {e(p['parcela'])}</div><small>{(UN(p)+", ") if UN(p) else ""}sem juros no cartão</small></div></div>{'<a class="pg-link" href="#pagamento">Ver todas as formas de pagamento →</a>' if p.get('pagamento') else ''}</div>
