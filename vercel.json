@@ -1,1 +1,1 @@
-{ "cleanUrls": true, "trailingSlash": false, "rewrites": [ { "source": "/og/:s.jpg", "destination": "/api/og?s=:s" } ] }
+{"cleanUrls": true, "trailingSlash": false, "rewrites": [{"source": "/", "has": [{"type": "host", "value": "chile.stefanelloviagens.com.br"}], "destination": "/chile/index.html"}, {"source": "/og/:s.jpg", "destination": "/api/og?s=:s"}]}
