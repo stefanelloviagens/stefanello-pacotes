@@ -412,6 +412,8 @@ html{scroll-behavior:smooth}.det{scroll-margin-top:80px}
 .mtab{border:0;background:transparent;border-radius:12px;padding:12px 8px;font:800 15px Inter,sans-serif;cursor:pointer;color:var(--ink);min-height:48px}
 .mtab.on{background:var(--ink);color:var(--sun);box-shadow:0 4px 14px rgba(0,0,0,.15)}
 .mt-leg{font-size:14.5px;opacity:.8;margin:0 0 10px}
+.ni-t{font-weight:800;margin:14px 0 6px;font-size:14px;letter-spacing:.04em;text-transform:uppercase;opacity:.75}
+.inc.ni li{opacity:.9}
 .pp .pg{max-width:760px}
 .parc{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px;margin:12px 0 0;padding:0}
 .parc li{background:#F7F3EA;border-radius:10px;padding:7px 10px;font-size:14px;line-height:1.25}
@@ -813,11 +815,21 @@ def _br(v): return f"{v:,.2f}".replace(',','X').replace('.',',').replace('X','.'
 def _div_rs(txt, n):
     return _re.sub(r'R\$ ?([\d.]+(?:,\d{2})?)', lambda m: 'R$ ' + _br(_num(m.group(1)) / n), txt)
 
+def nao_inclui_html(p):
+    ni = p.get("naoInclui")
+    if not ni or isinstance(ni, str): return ""
+    return '<p class="ni-t">Não inclui</p><ul class="inc ni">' + "".join(f"<li><span>❌</span><span>{e(x)}</span></li>" for x in ni) + "</ul>"
+
 def pagamento_por_pessoa(pg, n):
     import copy as _c
     q = _c.deepcopy(pg)
     px = q.get("pix")
-    if px:
+    if px and px.get("descontoPorPessoa"):
+        por = _num(px["por"]); de = _num(px["de"]) if px.get("de") else None
+        px["por"] = _br(por / n)
+        if de: px["de"] = _br(de / n)
+        px["texto"] = f"Cada pessoa paga R$ {px['por']} no PIX ou depósito, já com desconto, à vista." + (f" No cartão, a parte de cada pessoa fica em R$ {px['de']}." if de else "")
+    elif px:
         cheio = _num(px["de"]) if px.get("de") else _num(px["por"])
         px["por"] = _br(cheio / n)
         px.pop("de", None)
@@ -1128,7 +1140,7 @@ def pagina(p):
 {cod_chips(p)}{seletor_opcoes(p)}<h1>{e(p['titulo'])}</h1><p class="lead">{e(p['chamada'])}</p>{nav_det(p)}
 <div class="facts"><div class="fact"><b>{p['pessoas']}</b><span>{e(p.get('pessoasTxt') or 'pessoas')}</span></div><div class="fact"><b>{(str(p['dias'])+' dias') if p.get('noites') is not None else 'Ida e volta'}</b><span>{(str(p['noites'])+' noites') if p.get('noites') is not None else 'só passagem'}</span></div>{f'<div class="fact"><b>Saída</b><span>{e(p.get("saida") or "Porto Alegre")}</span></div>' if p.get('voos') else '<div class="fact"><b>Só</b><span>hospedagem</span></div>'}</div>
 <div class="box datas"><h2>Datas</h2><p>📅 <span><b>{'Ida' if p.get('voos') else 'Check-in'}:</b> {e(p['idaTxt'])}</span></p><p>📅 <span><b>{'Retorno' if p.get('voos') else 'Check-out'}:</b> {e(p['voltaTxt'])}</span></p></div>
-<div class="box"><h2>O pacote inclui</h2><ul class="inc">{inc}</ul></div>
+<div class="box"><h2>O pacote inclui</h2><ul class="inc">{inc}</ul>{nao_inclui_html(p)}</div>
 <div class="pbox"><span class="lbl">{'PREÇO FECHA ANO' if p.get('black') else 'INVESTIMENTO'}</span><div class="row"><div><div class="v">R$ {e(p['pix'])}</div><small>{(UN(p)+", ") if UN(p) else ""}já com desconto no PIX</small></div><div class="ou">OU</div><div><div class="v">{p['parcelas']}x R$ {e(p['parcela'])}</div><small>{(UN(p)+", ") if UN(p) else ""}sem juros no cartão</small></div></div>{'<a class="pg-link" href="#pagamento">Ver todas as formas de pagamento →</a>' if p.get('pagamento') else ''}</div>
 {outras}
 <div class="ctas"><a class="btn btn-wa" data-wa="{e(p['slug'])}" href="{e(wa_link(msg))}" target="_blank" rel="noopener">{WA_ICON}Quero esse pacote</a>
