@@ -80392,9 +80392,9 @@
      "Jogo: Brasil x Nova Zelândia · quinta, 24/06/2027, às 16h"
     ]
    ],
-   "pix": "1.862,81",
+   "pix": "1.955,95",
    "parcelas": 10,
-   "parcela": "195,00",
+   "parcela": "205,00",
    "publicado": "2026-12-23",
    "orcamento": "",
    "voos": [
@@ -80480,7 +80480,7 @@
     "noites": 2,
     "checkin": "23/06 (14h)",
     "checkout": "25/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 71)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 75)"
    },
    "servicos": [
     {
@@ -80497,15 +80497,15 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "1.950,00",
-     "por": "1.862,81",
-     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 931,40 no PIX).",
+     "de": "2.050,00",
+     "por": "1.955,95",
+     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 977,98 no PIX).",
      "descontoPorPessoa": true
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "Até 10x de R$ 195,00 sem juros (total R$ 1.950,00)",
+      "resumo": "Até 10x de R$ 205,00 sem juros (total R$ 2.050,00)",
       "bandeiras": [
        "Visa",
        "Mastercard",
@@ -80515,63 +80515,63 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "1.950,00",
+        "valor": "2.050,00",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 2,
-        "valor": "975,00",
+        "valor": "1.025,00",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 3,
-        "valor": "650,00",
+        "valor": "683,33",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 4,
-        "valor": "487,50",
+        "valor": "512,50",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 5,
-        "valor": "390,00",
+        "valor": "410,00",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 6,
-        "valor": "325,00",
+        "valor": "341,67",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 7,
-        "valor": "278,57",
+        "valor": "292,86",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 8,
-        "valor": "243,75",
+        "valor": "256,25",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 9,
-        "valor": "216,67",
+        "valor": "227,78",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        },
        {
         "n": 10,
-        "valor": "195,00",
+        "valor": "205,00",
         "obs": "sem juros",
-        "total": "1.950,00"
+        "total": "2.050,00"
        }
       ]
      }
@@ -80626,9 +80626,9 @@
      "Jogo: Brasil x Nova Zelândia · quinta, 24/06/2027, às 16h"
     ]
    ],
-   "pix": "1.884,36",
+   "pix": "1.978,58",
    "parcelas": 10,
-   "parcela": "197,00",
+   "parcela": "207,00",
    "publicado": "2026-12-23",
    "orcamento": "",
    "voos": [
@@ -80716,7 +80716,7 @@
     "noites": 1,
     "checkin": "24/06 (14h)",
     "checkout": "25/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 38)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 40)"
    },
    "servicos": [
     {
@@ -80733,15 +80733,15 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "1.970,00",
-     "por": "1.884,36",
-     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 942,18 no PIX).",
+     "de": "2.070,00",
+     "por": "1.978,58",
+     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 989,29 no PIX).",
      "descontoPorPessoa": true
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "Até 10x de R$ 197,00 sem juros (total R$ 1.970,00)",
+      "resumo": "Até 10x de R$ 207,00 sem juros (total R$ 2.070,00)",
       "bandeiras": [
        "Visa",
        "Mastercard",
@@ -80751,63 +80751,63 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "1.970,00",
+        "valor": "2.070,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 2,
-        "valor": "985,00",
+        "valor": "1.035,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 3,
-        "valor": "656,67",
+        "valor": "690,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 4,
-        "valor": "492,50",
+        "valor": "517,50",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 5,
-        "valor": "394,00",
+        "valor": "414,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 6,
-        "valor": "328,33",
+        "valor": "345,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 7,
-        "valor": "281,43",
+        "valor": "295,71",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 8,
-        "valor": "246,25",
+        "valor": "258,75",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 9,
-        "valor": "218,89",
+        "valor": "230,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        },
        {
         "n": 10,
-        "valor": "197,00",
+        "valor": "207,00",
         "obs": "sem juros",
-        "total": "1.970,00"
+        "total": "2.070,00"
        }
       ]
      }
@@ -80862,9 +80862,9 @@
      "Jogo: Brasil x Coreia do Norte · terça, 29/06/2027, às 20h"
     ]
    ],
-   "pix": "2.135,48",
+   "pix": "2.242,25",
    "parcelas": 10,
-   "parcela": "223,00",
+   "parcela": "234,00",
    "publicado": "2026-12-23",
    "orcamento": "",
    "voos": [
@@ -80952,7 +80952,7 @@
     "noites": 2,
     "checkin": "28/06 (14h)",
     "checkout": "30/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 58)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 61)"
    },
    "servicos": [
     {
@@ -80969,15 +80969,15 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "2.230,00",
-     "por": "2.135,48",
-     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 1.067,74 no PIX).",
+     "de": "2.340,00",
+     "por": "2.242,25",
+     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 1.121,12 no PIX).",
      "descontoPorPessoa": true
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "Até 10x de R$ 223,00 sem juros (total R$ 2.230,00)",
+      "resumo": "Até 10x de R$ 234,00 sem juros (total R$ 2.340,00)",
       "bandeiras": [
        "Visa",
        "Mastercard",
@@ -80987,63 +80987,63 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "2.230,00",
+        "valor": "2.340,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 2,
-        "valor": "1.115,00",
+        "valor": "1.170,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 3,
-        "valor": "743,33",
+        "valor": "780,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 4,
-        "valor": "557,50",
+        "valor": "585,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 5,
-        "valor": "446,00",
+        "valor": "468,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 6,
-        "valor": "371,67",
+        "valor": "390,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 7,
-        "valor": "318,57",
+        "valor": "334,29",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 8,
-        "valor": "278,75",
+        "valor": "292,50",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 9,
-        "valor": "247,78",
+        "valor": "260,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        },
        {
         "n": 10,
-        "valor": "223,00",
+        "valor": "234,00",
         "obs": "sem juros",
-        "total": "2.230,00"
+        "total": "2.340,00"
        }
       ]
      }
@@ -81098,9 +81098,9 @@
      "Jogo: Brasil x Coreia do Norte · terça, 29/06/2027, às 20h"
     ]
    ],
-   "pix": "1.702,51",
+   "pix": "1.787,64",
    "parcelas": 10,
-   "parcela": "178,00",
+   "parcela": "187,00",
    "publicado": "2026-12-23",
    "orcamento": "",
    "voos": [
@@ -81186,7 +81186,7 @@
     "noites": 1,
     "checkin": "29/06 (14h)",
     "checkout": "30/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 34)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 36)"
    },
    "servicos": [
     {
@@ -81203,15 +81203,15 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "1.780,00",
-     "por": "1.702,51",
-     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 851,25 no PIX).",
+     "de": "1.870,00",
+     "por": "1.787,64",
+     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 893,82 no PIX).",
      "descontoPorPessoa": true
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "Até 10x de R$ 178,00 sem juros (total R$ 1.780,00)",
+      "resumo": "Até 10x de R$ 187,00 sem juros (total R$ 1.870,00)",
       "bandeiras": [
        "Visa",
        "Mastercard",
@@ -81221,63 +81221,63 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "1.780,00",
+        "valor": "1.870,00",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 2,
-        "valor": "890,00",
+        "valor": "935,00",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 3,
-        "valor": "593,33",
+        "valor": "623,33",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 4,
-        "valor": "445,00",
+        "valor": "467,50",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 5,
-        "valor": "356,00",
+        "valor": "374,00",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 6,
-        "valor": "296,67",
+        "valor": "311,67",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 7,
-        "valor": "254,29",
+        "valor": "267,14",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 8,
-        "valor": "222,50",
+        "valor": "233,75",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 9,
-        "valor": "197,78",
+        "valor": "207,78",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        },
        {
         "n": 10,
-        "valor": "178,00",
+        "valor": "187,00",
         "obs": "sem juros",
-        "total": "1.780,00"
+        "total": "1.870,00"
        }
       ]
      }
@@ -81332,9 +81332,9 @@
      "Jogo: Áustria ou El Salvador x Brasil · domingo, 04/07/2027, às 19h"
     ]
    ],
-   "pix": "2.570,20",
+   "pix": "2.698,71",
    "parcelas": 10,
-   "parcela": "269,00",
+   "parcela": "282,00",
    "publicado": "2026-12-23",
    "orcamento": "",
    "voos": [
@@ -81420,7 +81420,7 @@
     "noites": 2,
     "checkin": "03/07 (14h)",
     "checkout": "05/07 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 112)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 118)"
    },
    "servicos": [
     {
@@ -81437,15 +81437,15 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "2.690,00",
-     "por": "2.570,20",
-     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 1.285,10 no PIX).",
+     "de": "2.820,00",
+     "por": "2.698,71",
+     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 1.349,36 no PIX).",
      "descontoPorPessoa": true
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "Até 10x de R$ 269,00 sem juros (total R$ 2.690,00)",
+      "resumo": "Até 10x de R$ 282,00 sem juros (total R$ 2.820,00)",
       "bandeiras": [
        "Visa",
        "Mastercard",
@@ -81455,63 +81455,63 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "2.690,00",
+        "valor": "2.820,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 2,
-        "valor": "1.345,00",
+        "valor": "1.410,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 3,
-        "valor": "896,67",
+        "valor": "940,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 4,
-        "valor": "672,50",
+        "valor": "705,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 5,
-        "valor": "538,00",
+        "valor": "564,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 6,
-        "valor": "448,33",
+        "valor": "470,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 7,
-        "valor": "384,29",
+        "valor": "402,86",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 8,
-        "valor": "336,25",
+        "valor": "352,50",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 9,
-        "valor": "298,89",
+        "valor": "313,33",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        },
        {
         "n": 10,
-        "valor": "269,00",
+        "valor": "282,00",
         "obs": "sem juros",
-        "total": "2.690,00"
+        "total": "2.820,00"
        }
       ]
      }
@@ -81566,9 +81566,9 @@
      "Jogo: Áustria ou El Salvador x Brasil · domingo, 04/07/2027, às 19h"
     ]
    ],
-   "pix": "2.139,14",
+   "pix": "2.246,10",
    "parcelas": 10,
-   "parcela": "224,00",
+   "parcela": "235,00",
    "publicado": "2026-12-23",
    "orcamento": "",
    "voos": [
@@ -81654,7 +81654,7 @@
     "noites": 1,
     "checkin": "04/07 (14h)",
     "checkout": "05/07 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 60)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 63)"
    },
    "servicos": [
     {
@@ -81671,15 +81671,15 @@
    ],
    "pagamento": {
     "pix": {
-     "de": "2.240,00",
-     "por": "2.139,14",
-     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 1.069,57 no PIX).",
+     "de": "2.350,00",
+     "por": "2.246,10",
+     "texto": "Desconto à vista no PIX ou depósito. Vale tanto no pagamento único quanto no pagamento por pessoa (cada uma paga R$ 1.123,05 no PIX).",
      "descontoPorPessoa": true
     },
     "cartoes": [
      {
       "nome": "Cartão de crédito",
-      "resumo": "Até 10x de R$ 224,00 sem juros (total R$ 2.240,00)",
+      "resumo": "Até 10x de R$ 235,00 sem juros (total R$ 2.350,00)",
       "bandeiras": [
        "Visa",
        "Mastercard",
@@ -81689,63 +81689,63 @@
       "parcelas": [
        {
         "n": 1,
-        "valor": "2.240,00",
+        "valor": "2.350,00",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 2,
-        "valor": "1.120,00",
+        "valor": "1.175,00",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 3,
-        "valor": "746,67",
+        "valor": "783,33",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 4,
-        "valor": "560,00",
+        "valor": "587,50",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 5,
-        "valor": "448,00",
+        "valor": "470,00",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 6,
-        "valor": "373,33",
+        "valor": "391,67",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 7,
-        "valor": "320,00",
+        "valor": "335,71",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 8,
-        "valor": "280,00",
+        "valor": "293,75",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 9,
-        "valor": "248,89",
+        "valor": "261,11",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        },
        {
         "n": 10,
-        "valor": "224,00",
+        "valor": "235,00",
         "obs": "sem juros",
-        "total": "2.240,00"
+        "total": "2.350,00"
        }
       ]
      }
