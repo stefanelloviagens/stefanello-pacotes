@@ -80390,10 +80390,6 @@
     [
      "⚽",
      "Jogo: Brasil x Nova Zelândia · quinta, 24/06/2027, às 16h"
-    ],
-    [
-     "⏱️",
-     "Chegada na véspera (23/06): sem correria no dia do jogo"
     ]
    ],
    "pix": "1.955,95",
@@ -80486,7 +80482,20 @@
     "checkout": "25/06 (12h)",
     "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 75)"
    },
-   "servicos": [],
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "1ª rodada da fase de grupos: Brasil x Nova Zelândia",
+     "quando": "Quinta, 24/06/2027, às 16h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Maracanã, Rio de Janeiro.",
+     "info": [
+      "⏱️ Chegada na véspera (23/06): sem correria no dia do jogo",
+      "Ingresso do jogo não incluso",
+      "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
    "pagamento": {
     "pix": {
      "de": "2.050,00",
@@ -80616,10 +80625,6 @@
     [
      "⚽",
      "Jogo: Brasil x Nova Zelândia · quinta, 24/06/2027, às 16h"
-    ],
-    [
-     "⏱️",
-     "Pouso no Galeão às 12h00: são 4h até o jogo (16h)"
     ]
    ],
    "pix": "1.978,58",
@@ -80657,7 +80662,9 @@
        "duracao": "1h55"
       }
      ],
-     "conexoes": []
+     "conexoes": [
+      "⏱️ Pouso no Galeão às 12h00: são 4h até o jogo (16h)"
+     ]
     },
     {
      "tipo": "Volta",
@@ -80714,7 +80721,20 @@
     "checkout": "25/06 (12h)",
     "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 40)"
    },
-   "servicos": [],
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "1ª rodada da fase de grupos: Brasil x Nova Zelândia",
+     "quando": "Quinta, 24/06/2027, às 16h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Maracanã, Rio de Janeiro.",
+     "info": [
+      "⏱️ Pouso no Galeão às 12h00: são 4h até o jogo (16h)",
+      "Ingresso do jogo não incluso",
+      "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
    "pagamento": {
     "pix": {
      "de": "2.070,00",
@@ -80844,10 +80864,6 @@
     [
      "⚽",
      "Jogo: Brasil x Coreia do Norte · terça, 29/06/2027, às 20h"
-    ],
-    [
-     "⏱️",
-     "Chegada na véspera (28/06): sem correria no dia do jogo"
     ]
    ],
    "pix": "2.242,25",
@@ -80942,7 +80958,20 @@
     "checkout": "30/06 (12h)",
     "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 61)"
    },
-   "servicos": [],
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "2ª rodada da fase de grupos: Brasil x Coreia do Norte",
+     "quando": "Terça, 29/06/2027, às 20h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Neo Química Arena, São Paulo.",
+     "info": [
+      "⏱️ Chegada na véspera (28/06): sem correria no dia do jogo",
+      "Ingresso do jogo não incluso",
+      "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
    "pagamento": {
     "pix": {
      "de": "2.340,00",
@@ -81072,10 +81101,6 @@
     [
      "⚽",
      "Jogo: Brasil x Coreia do Norte · terça, 29/06/2027, às 20h"
-    ],
-    [
-     "⏱️",
-     "Pouso em Guarulhos às 12h55: são 7h05 até o jogo (20h)"
     ]
    ],
    "pix": "1.787,64",
@@ -81113,7 +81138,9 @@
        "duracao": "1h45"
       }
      ],
-     "conexoes": []
+     "conexoes": [
+      "⏱️ Pouso em Guarulhos às 12h55: são 7h05 até o jogo (20h)"
+     ]
     },
     {
      "tipo": "Volta",
@@ -81168,7 +81195,20 @@
     "checkout": "30/06 (12h)",
     "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 36)"
    },
-   "servicos": [],
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "2ª rodada da fase de grupos: Brasil x Coreia do Norte",
+     "quando": "Terça, 29/06/2027, às 20h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Neo Química Arena, São Paulo.",
+     "info": [
+      "⏱️ Pouso em Guarulhos às 12h55: são 7h05 até o jogo (20h)",
+      "Ingresso do jogo não incluso",
+      "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
    "pagamento": {
     "pix": {
      "de": "1.870,00",
@@ -81298,10 +81338,6 @@
     [
      "⚽",
      "Jogo: Áustria ou El Salvador x Brasil · domingo, 04/07/2027, às 19h"
-    ],
-    [
-     "⏱️",
-     "Chegada na véspera (03/07): sem correria no dia do jogo"
     ]
    ],
    "pix": "2.698,71",
@@ -81394,7 +81430,20 @@
     "checkout": "05/07 (12h)",
     "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 118)"
    },
-   "servicos": [],
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "3ª rodada da fase de grupos: Áustria ou El Salvador x Brasil",
+     "quando": "Domingo, 04/07/2027, às 19h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Arena BRB Mané Garrincha, Brasília.",
+     "info": [
+      "⏱️ Chegada na véspera (03/07): sem correria no dia do jogo",
+      "Ingresso do jogo não incluso",
+      "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
    "pagamento": {
     "pix": {
      "de": "2.820,00",
@@ -81524,10 +81573,6 @@
     [
      "⚽",
      "Jogo: Áustria ou El Salvador x Brasil · domingo, 04/07/2027, às 19h"
-    ],
-    [
-     "⏱️",
-     "Pouso em Brasília às 14h00: são 5h até o jogo (19h)"
     ]
    ],
    "pix": "2.246,10",
@@ -81565,7 +81610,9 @@
        "duracao": "2h30"
       }
      ],
-     "conexoes": []
+     "conexoes": [
+      "⏱️ Pouso em Brasília às 14h00: são 5h até o jogo (19h)"
+     ]
     },
     {
      "tipo": "Volta",
@@ -81620,7 +81667,20 @@
     "checkout": "05/07 (12h)",
     "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 63)"
    },
-   "servicos": [],
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "3ª rodada da fase de grupos: Áustria ou El Salvador x Brasil",
+     "quando": "Domingo, 04/07/2027, às 19h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Arena BRB Mané Garrincha, Brasília.",
+     "info": [
+      "⏱️ Pouso em Brasília às 14h00: são 5h até o jogo (19h)",
+      "Ingresso do jogo não incluso",
+      "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
    "pagamento": {
     "pix": {
      "de": "2.350,00",
