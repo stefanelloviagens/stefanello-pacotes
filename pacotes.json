@@ -80490,6 +80490,7 @@
      "quando": "Quinta, 24/06/2027, às 16h (horário de Brasília)",
      "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Maracanã, Rio de Janeiro.",
      "info": [
+      "⏱️ Chegada na véspera (23/06): sem correria no dia do jogo",
       "Ingresso do jogo não incluso",
       "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
      ]
@@ -80661,7 +80662,9 @@
        "duracao": "1h55"
       }
      ],
-     "conexoes": []
+     "conexoes": [
+      "⏱️ Pouso no Galeão às 12h00: são 4h até o jogo (16h)"
+     ]
     },
     {
      "tipo": "Volta",
@@ -80726,6 +80729,7 @@
      "quando": "Quinta, 24/06/2027, às 16h (horário de Brasília)",
      "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Maracanã, Rio de Janeiro.",
      "info": [
+      "⏱️ Pouso no Galeão às 12h00: são 4h até o jogo (16h)",
       "Ingresso do jogo não incluso",
       "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
      ]
@@ -80962,6 +80966,7 @@
      "quando": "Terça, 29/06/2027, às 20h (horário de Brasília)",
      "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Neo Química Arena, São Paulo.",
      "info": [
+      "⏱️ Chegada na véspera (28/06): sem correria no dia do jogo",
       "Ingresso do jogo não incluso",
       "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
      ]
@@ -81133,7 +81138,9 @@
        "duracao": "1h45"
       }
      ],
-     "conexoes": []
+     "conexoes": [
+      "⏱️ Pouso em Guarulhos às 12h55: são 7h05 até o jogo (20h)"
+     ]
     },
     {
      "tipo": "Volta",
@@ -81196,6 +81203,7 @@
      "quando": "Terça, 29/06/2027, às 20h (horário de Brasília)",
      "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Neo Química Arena, São Paulo.",
      "info": [
+      "⏱️ Pouso em Guarulhos às 12h55: são 7h05 até o jogo (20h)",
       "Ingresso do jogo não incluso",
       "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
      ]
@@ -81430,6 +81438,7 @@
      "quando": "Domingo, 04/07/2027, às 19h (horário de Brasília)",
      "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Arena BRB Mané Garrincha, Brasília.",
      "info": [
+      "⏱️ Chegada na véspera (03/07): sem correria no dia do jogo",
       "Ingresso do jogo não incluso",
       "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
      ]
@@ -81601,7 +81610,9 @@
        "duracao": "2h30"
       }
      ],
-     "conexoes": []
+     "conexoes": [
+      "⏱️ Pouso em Brasília às 14h00: são 5h até o jogo (19h)"
+     ]
     },
     {
      "tipo": "Volta",
@@ -81664,6 +81675,7 @@
      "quando": "Domingo, 04/07/2027, às 19h (horário de Brasília)",
      "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Arena BRB Mané Garrincha, Brasília.",
      "info": [
+      "⏱️ Pouso em Brasília às 14h00: são 5h até o jogo (19h)",
       "Ingresso do jogo não incluso",
       "Transfer não incluso: ida ao estádio por conta (metrô ou aplicativo)"
      ]
