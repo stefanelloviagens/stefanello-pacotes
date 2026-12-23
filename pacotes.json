@@ -80607,7 +80607,18 @@
    "naoInclui": [
     "Ingresso do jogo",
     "Transfer (aeroporto, hotel e estádio)"
-   ]
+   ],
+   "entreVoos": {
+    "icone": "⚽",
+    "rotulo": "O JOGO",
+    "titulo": "Brasil x Nova Zelândia",
+    "linhas": [
+     "📅 Qui, 24/06/2027",
+     "🕓 16h (Brasília)",
+     "🏟️ Maracanã · Rio de Janeiro",
+     "⏱️ Chegada na véspera"
+    ]
+   }
   },
   {
    "slug": "copa-feminina-2027-brasil-x-nova-zelandia-maracana-24-a-25-jun",
@@ -80858,7 +80869,18 @@
    "naoInclui": [
     "Ingresso do jogo",
     "Transfer (aeroporto, hotel e estádio)"
-   ]
+   ],
+   "entreVoos": {
+    "icone": "⚽",
+    "rotulo": "O JOGO",
+    "titulo": "Brasil x Nova Zelândia",
+    "linhas": [
+     "📅 Qui, 24/06/2027",
+     "🕓 16h (Brasília)",
+     "🏟️ Maracanã · Rio de Janeiro",
+     "⏱️ 4h depois do pouso"
+    ]
+   }
   },
   {
    "slug": "copa-feminina-2027-brasil-x-coreia-do-norte-neo-quimica-arena-28-a-30-jun",
@@ -81108,7 +81130,18 @@
    "naoInclui": [
     "Ingresso do jogo",
     "Transfer (aeroporto, hotel e estádio)"
-   ]
+   ],
+   "entreVoos": {
+    "icone": "⚽",
+    "rotulo": "O JOGO",
+    "titulo": "Brasil x Coreia do Norte",
+    "linhas": [
+     "📅 Ter, 29/06/2027",
+     "🕗 20h (Brasília)",
+     "🏟️ Neo Química Arena · São Paulo",
+     "⏱️ Chegada na véspera"
+    ]
+   }
   },
   {
    "slug": "copa-feminina-2027-brasil-x-coreia-do-norte-neo-quimica-arena-29-a-30-jun",
@@ -81358,7 +81391,18 @@
    "naoInclui": [
     "Ingresso do jogo",
     "Transfer (aeroporto, hotel e estádio)"
-   ]
+   ],
+   "entreVoos": {
+    "icone": "⚽",
+    "rotulo": "O JOGO",
+    "titulo": "Brasil x Coreia do Norte",
+    "linhas": [
+     "📅 Ter, 29/06/2027",
+     "🕗 20h (Brasília)",
+     "🏟️ Neo Química Arena · São Paulo",
+     "⏱️ 7h05 depois do pouso"
+    ]
+   }
   },
   {
    "slug": "copa-feminina-2027-brasil-mane-garrincha-brasilia-3-a-5-jul",
@@ -81605,7 +81649,18 @@
    "naoInclui": [
     "Ingresso do jogo",
     "Transfer (aeroporto, hotel e estádio)"
-   ]
+   ],
+   "entreVoos": {
+    "icone": "⚽",
+    "rotulo": "O JOGO",
+    "titulo": "Áustria ou El Salvador x Brasil",
+    "linhas": [
+     "📅 Dom, 04/07/2027",
+     "🕖 19h (Brasília)",
+     "🏟️ Mané Garrincha · Brasília",
+     "⏱️ Chegada na véspera"
+    ]
+   }
   },
   {
    "slug": "copa-feminina-2027-brasil-mane-garrincha-brasilia-4-a-5-jul",
@@ -81854,7 +81909,18 @@
    "naoInclui": [
     "Ingresso do jogo",
     "Transfer (aeroporto, hotel e estádio)"
-   ]
+   ],
+   "entreVoos": {
+    "icone": "⚽",
+    "rotulo": "O JOGO",
+    "titulo": "Áustria ou El Salvador x Brasil",
+    "linhas": [
+     "📅 Dom, 04/07/2027",
+     "🕖 19h (Brasília)",
+     "🏟️ Mané Garrincha · Brasília",
+     "⏱️ 5h depois do pouso"
+    ]
+   }
   }
  ],
  "campanhas": [

@@ -222,6 +222,12 @@ dialog.dmapa::backdrop{background:rgba(0,0,0,.6)}
 .det>h2{font-size:clamp(22px,3.4vw,28px);margin-bottom:14px}
 .voos{display:grid;gap:16px}
 @media(min-width:900px){.voos{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.voos.jogo3{grid-template-columns:1fr minmax(170px,.55fr) 1fr;align-items:stretch}}
+.jogo-card{background:var(--ink);color:#fff;border-radius:22px;padding:18px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.jogo-card .jg-ic{font-size:34px;line-height:1}
+.jogo-card .tag-voo{background:var(--sun);color:var(--ink)}
+.jogo-card b{font-size:17px;line-height:1.25}
+.jogo-card ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:14px;opacity:.92}
 .voo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
 .voo header{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .tag-voo{background:var(--ink);color:var(--sun);font-weight:800;font-size:12.5px;border-radius:999px;padding:4px 12px;text-transform:uppercase;letter-spacing:.04em}
