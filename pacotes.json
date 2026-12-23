@@ -80480,7 +80480,19 @@
     "noites": 2,
     "checkin": "23/06 (14h)",
     "checkout": "25/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 75)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 75)",
+    "quarto": {
+     "nome": "Quarto duplo para 2 pessoas",
+     "descricao": "Quarto com ar-condicionado, TV, mesa de trabalho e banheiro privativo, com Wi-Fi grátis.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi grátis",
+      "Mesa de trabalho",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
    },
    "servicos": [
     {
@@ -80719,7 +80731,19 @@
     "noites": 1,
     "checkin": "24/06 (14h)",
     "checkout": "25/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 40)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 40)",
+    "quarto": {
+     "nome": "Quarto duplo para 2 pessoas",
+     "descricao": "Quarto com ar-condicionado, TV, mesa de trabalho e banheiro privativo, com Wi-Fi grátis.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi grátis",
+      "Mesa de trabalho",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
    },
    "servicos": [
     {
@@ -80956,7 +80980,20 @@
     "noites": 2,
     "checkin": "28/06 (14h)",
     "checkout": "30/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 61)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 61)",
+    "quarto": {
+     "nome": "Quarto duplo para 2 pessoas",
+     "descricao": "Quarto com ar-condicionado, frigobar, TV de tela plana com canais a cabo, cofre, mesa de trabalho e banheiro privativo com secador de cabelo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Frigobar",
+      "TV a cabo",
+      "Cofre",
+      "Wi-Fi grátis",
+      "Secador de cabelo"
+     ],
+     "fotos": []
+    }
    },
    "servicos": [
     {
@@ -81193,7 +81230,20 @@
     "noites": 1,
     "checkin": "29/06 (14h)",
     "checkout": "30/06 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 36)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 36)",
+    "quarto": {
+     "nome": "Quarto duplo para 2 pessoas",
+     "descricao": "Quarto com ar-condicionado, frigobar, TV de tela plana com canais a cabo, cofre, mesa de trabalho e banheiro privativo com secador de cabelo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Frigobar",
+      "TV a cabo",
+      "Cofre",
+      "Wi-Fi grátis",
+      "Secador de cabelo"
+     ],
+     "fotos": []
+    }
    },
    "servicos": [
     {
@@ -81428,7 +81478,19 @@
     "noites": 2,
     "checkin": "03/07 (14h)",
     "checkout": "05/07 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 118)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 118)",
+    "quarto": {
+     "nome": "Quarto duplo para 2 pessoas",
+     "descricao": "Quarto com ar-condicionado, TV de tela plana, guarda-roupa, mesa de trabalho e banheiro privativo, com roupa de cama e toalhas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV de tela plana",
+      "Wi-Fi grátis",
+      "Mesa de trabalho",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
    },
    "servicos": [
     {
@@ -81665,7 +81727,19 @@
     "noites": 1,
     "checkin": "04/07 (14h)",
     "checkout": "05/07 (12h)",
-    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 63)"
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 63)",
+    "quarto": {
+     "nome": "Quarto duplo para 2 pessoas",
+     "descricao": "Quarto com ar-condicionado, TV de tela plana, guarda-roupa, mesa de trabalho e banheiro privativo, com roupa de cama e toalhas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV de tela plana",
+      "Wi-Fi grátis",
+      "Mesa de trabalho",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
    },
    "servicos": [
     {
