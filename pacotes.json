@@ -80361,6 +80361,1384 @@
    },
    "cod": 282,
    "fotoOg": "https://media.omnibees.com/Images/1325/Property/632019.jpeg"
+  },
+  {
+   "slug": "copa-feminina-2027-brasil-x-nova-zelandia-maracana-23-a-25-jun",
+   "destino": "Rio de Janeiro",
+   "titulo": "Copa do Mundo Feminina 2027: Brasil x Nova Zelândia em Rio de Janeiro",
+   "chamada": "Viagem pra assistir à Seleção Brasileira na Copa do Mundo Feminina 2027: Brasil x Nova Zelândia, quinta, 24/06/2027, às 16h, no Maracanã. Passagem saindo de Porto Alegre e 2 noites de hotel com café da manhã.",
+   "black": false,
+   "selo": "⚽ Copa do Mundo Feminina 2027",
+   "foto": "15926258",
+   "img": "",
+   "pessoas": 2,
+   "dias": 3,
+   "noites": 2,
+   "ida": "2027-06-23",
+   "volta": "2027-06-25",
+   "idaTxt": "qua, 23 de jun",
+   "voltaTxt": "sex, 25 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta saindo de Porto Alegre (tarifa LIGHT, mala de mão)"
+    ],
+    [
+     "🏨",
+     "Rede Andrade Lapa, 2 noites (café da manhã)"
+    ],
+    [
+     "⚽",
+     "Jogo: Brasil x Nova Zelândia · quinta, 24/06/2027, às 16h"
+    ]
+   ],
+   "pix": "1.774,10",
+   "parcelas": 10,
+   "parcela": "186,00",
+   "publicado": "2026-12-23",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 23 de jun",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/06",
+        "hora": "10:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/06",
+        "hora": "12:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 25 de jun",
+     "cia": "GOL",
+     "resumo": "Voo direto · 2h10",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "25/06",
+        "hora": "21:35",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "25/06",
+        "hora": "23:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Rede Andrade Lapa",
+    "regime": "Café da manhã",
+    "destaque": "📍 No Centro, perto da Lapa e a cerca de 15 min do Maracanã",
+    "endereco": "Rua Riachuelo, 242 · Centro, Rio de Janeiro (RJ)",
+    "mapa": "Rede Andrade Lapa, Rua Riachuelo 242, Rio de Janeiro",
+    "descricao": "Hotel no Centro do Rio, pertinho dos Arcos da Lapa, com recepção 24 horas, guarda-volumes, Wi-Fi grátis e café da manhã em estilo buffet. Fica a 3 km do Aeroporto Santos Dumont.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486803106.jpg?k=51bf0a4bc1ad9ef3195c06a7d071712abbe35cd1a8909a45b0ea3773a4c4d2ba",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/376929697.jpg?k=b44822e5f110713739279b5f9604030fa24f737ed7c82adac84da0e17d200b31",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486803115.jpg?k=24346952f12601d5fa0801afa1f51def624d0baf4c6ce7284aadf5284336a500",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83336792.jpg?k=fe8907937ed42f9f9b7b1cb942a79a8081973efe2dd99e108d7d3307b3e3c2c0",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83336343.jpg?k=5b59c0cc6a910682d8a22bee8406d2bb352695cbbeafd47fd877e51cec7292dd",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83336194.jpg?k=d994d2cb24340b48dcfbaf5837e1b6aea3b326c9d9b1f41d60ac04bfb8eead69"
+    ],
+    "noites": 2,
+    "checkin": "23/06 (14h)",
+    "checkout": "25/06 (12h)",
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 68)"
+   },
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "1ª rodada da fase de grupos: Brasil x Nova Zelândia",
+     "quando": "Quinta, 24/06/2027, às 16h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Maracanã, Rio de Janeiro.",
+     "info": [
+      "Ingresso do jogo não incluso",
+      "Transporte até o estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "1.860,00",
+     "por": "1.774,10",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 1.860,00."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 186,00 sem juros (total R$ 1.860,00)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "1.860,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 2,
+        "valor": "930,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 3,
+        "valor": "620,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 4,
+        "valor": "465,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 5,
+        "valor": "372,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 6,
+        "valor": "310,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 7,
+        "valor": "265,71",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 8,
+        "valor": "232,50",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 9,
+        "valor": "206,67",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       },
+       {
+        "n": 10,
+        "valor": "186,00",
+        "obs": "sem juros",
+        "total": "1.860,00"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Valores para 2 pessoas, consultados hoje e sujeitos a disponibilidade até a emissão.",
+     "Passagens em tarifa LIGHT: só mala de mão (bagagem despachada à parte)."
+    ]
+   },
+   "cod": 283,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 pessoas",
+   "grupo": "copa-do-mundo-feminina-2027-brasil-2-pessoas",
+   "opcao": 1,
+   "comparar": true,
+   "opcaoNome": "Rio (Maracanã) · jogo 24/06 · 23 a 25/06, 2 noites",
+   "saida": "Porto Alegre"
+  },
+  {
+   "slug": "copa-feminina-2027-brasil-x-nova-zelandia-maracana-24-a-25-jun",
+   "destino": "Rio de Janeiro",
+   "titulo": "Copa do Mundo Feminina 2027: Brasil x Nova Zelândia em Rio de Janeiro",
+   "chamada": "Viagem pra assistir à Seleção Brasileira na Copa do Mundo Feminina 2027: Brasil x Nova Zelândia, quinta, 24/06/2027, às 16h, no Maracanã. Passagem saindo de Porto Alegre e 1 noite de hotel com café da manhã.",
+   "black": false,
+   "selo": "⚽ Copa do Mundo Feminina 2027",
+   "foto": "15926258",
+   "img": "",
+   "pessoas": 2,
+   "dias": 2,
+   "noites": 1,
+   "ida": "2027-06-24",
+   "volta": "2027-06-25",
+   "idaTxt": "qui, 24 de jun",
+   "voltaTxt": "sex, 25 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta saindo de Porto Alegre (tarifa LIGHT, mala de mão)"
+    ],
+    [
+     "🏨",
+     "Rede Andrade Lapa, 1 noite (café da manhã)"
+    ],
+    [
+     "⚽",
+     "Jogo: Brasil x Nova Zelândia · quinta, 24/06/2027, às 16h"
+    ]
+   ],
+   "pix": "1.794,63",
+   "parcelas": 10,
+   "parcela": "188,00",
+   "publicado": "2026-12-23",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 24 de jun",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "24/06",
+        "hora": "10:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "24/06",
+        "hora": "12:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 25 de jun",
+     "cia": "",
+     "resumo": "1 conexão em São Paulo (Congonhas) · chega às 22h55",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "25/06",
+        "hora": "18:20",
+        "iata": "SDU",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Santos Dumont"
+       },
+       "chegada": {
+        "data": "25/06",
+        "hora": "22:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "4h35 com conexão"
+      }
+     ],
+     "conexoes": [
+      "Conexão em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Rede Andrade Lapa",
+    "regime": "Café da manhã",
+    "destaque": "📍 No Centro, perto da Lapa e a cerca de 15 min do Maracanã",
+    "endereco": "Rua Riachuelo, 242 · Centro, Rio de Janeiro (RJ)",
+    "mapa": "Rede Andrade Lapa, Rua Riachuelo 242, Rio de Janeiro",
+    "descricao": "Hotel no Centro do Rio, pertinho dos Arcos da Lapa, com recepção 24 horas, guarda-volumes, Wi-Fi grátis e café da manhã em estilo buffet. Fica a 3 km do Aeroporto Santos Dumont.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486803106.jpg?k=51bf0a4bc1ad9ef3195c06a7d071712abbe35cd1a8909a45b0ea3773a4c4d2ba",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/376929697.jpg?k=b44822e5f110713739279b5f9604030fa24f737ed7c82adac84da0e17d200b31",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486803115.jpg?k=24346952f12601d5fa0801afa1f51def624d0baf4c6ce7284aadf5284336a500",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83336792.jpg?k=fe8907937ed42f9f9b7b1cb942a79a8081973efe2dd99e108d7d3307b3e3c2c0",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83336343.jpg?k=5b59c0cc6a910682d8a22bee8406d2bb352695cbbeafd47fd877e51cec7292dd",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/83336194.jpg?k=d994d2cb24340b48dcfbaf5837e1b6aea3b326c9d9b1f41d60ac04bfb8eead69"
+    ],
+    "noites": 1,
+    "checkin": "24/06 (14h)",
+    "checkout": "25/06 (12h)",
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 36)"
+   },
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "1ª rodada da fase de grupos: Brasil x Nova Zelândia",
+     "quando": "Quinta, 24/06/2027, às 16h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Maracanã, Rio de Janeiro.",
+     "info": [
+      "Ingresso do jogo não incluso",
+      "Transporte até o estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "1.880,00",
+     "por": "1.794,63",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 1.880,00."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 188,00 sem juros (total R$ 1.880,00)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "1.880,00",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 2,
+        "valor": "940,00",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 3,
+        "valor": "626,67",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 4,
+        "valor": "470,00",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 5,
+        "valor": "376,00",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 6,
+        "valor": "313,33",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 7,
+        "valor": "268,57",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 8,
+        "valor": "235,00",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 9,
+        "valor": "208,89",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       },
+       {
+        "n": 10,
+        "valor": "188,00",
+        "obs": "sem juros",
+        "total": "1.880,00"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Valores para 2 pessoas, consultados hoje e sujeitos a disponibilidade até a emissão.",
+     "Passagens em tarifa LIGHT: só mala de mão (bagagem despachada à parte)."
+    ]
+   },
+   "cod": 284,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 pessoas",
+   "grupo": "copa-do-mundo-feminina-2027-brasil-2-pessoas",
+   "opcao": 2,
+   "comparar": true,
+   "opcaoNome": "Rio (Maracanã) · jogo 24/06 · 24 a 25/06, 1 noite",
+   "saida": "Porto Alegre"
+  },
+  {
+   "slug": "copa-feminina-2027-brasil-x-coreia-do-norte-neo-quimica-arena-28-a-30-jun",
+   "destino": "São Paulo",
+   "titulo": "Copa do Mundo Feminina 2027: Brasil x Coreia do Norte em São Paulo",
+   "chamada": "Viagem pra assistir à Seleção Brasileira na Copa do Mundo Feminina 2027: Brasil x Coreia do Norte, terça, 29/06/2027, às 20h, no Neo Química Arena. Passagem saindo de Porto Alegre e 2 noites de hotel com café da manhã.",
+   "black": false,
+   "selo": "⚽ Copa do Mundo Feminina 2027",
+   "foto": "31364450",
+   "img": "",
+   "pessoas": 2,
+   "dias": 3,
+   "noites": 2,
+   "ida": "2027-06-28",
+   "volta": "2027-06-30",
+   "idaTxt": "seg, 28 de jun",
+   "voltaTxt": "qua, 30 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta saindo de Porto Alegre (tarifa LIGHT, mala de mão)"
+    ],
+    [
+     "🏨",
+     "Nacional Inn Jaraguá, 2 noites (café da manhã)"
+    ],
+    [
+     "⚽",
+     "Jogo: Brasil x Coreia do Norte · terça, 29/06/2027, às 20h"
+    ]
+   ],
+   "pix": "2.033,79",
+   "parcelas": 10,
+   "parcela": "213,00",
+   "publicado": "2026-12-23",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 28 de jun",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h35 · chega em Congonhas",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/06",
+        "hora": "07:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/06",
+        "hora": "08:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 30 de jun",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h45 · sai de Guarulhos",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/06",
+        "hora": "16:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "30/06",
+        "hora": "18:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "A ida chega em Congonhas e a volta sai de Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Nacional Inn Jaraguá",
+    "regime": "Café da manhã",
+    "destaque": "🚇 A 1 quadra do Metrô República: linha direta pra Neo Química Arena",
+    "endereco": "Rua Martins Fontes, 71 · República, São Paulo (SP)",
+    "mapa": "Hotel Nacional Inn Jaraguá, Rua Martins Fontes 71, São Paulo",
+    "descricao": "Hotel 4 estrelas no centro de São Paulo, a uma quadra do Anhangabaú e da estação República do metrô (linha vermelha, que vai direto à Neo Química Arena em Itaquera). Tem 2 restaurantes, academia e Wi-Fi grátis. Quartos com ar-condicionado, frigobar, TV a cabo e cofre.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576235287.jpg?k=b776a383faaf04171d3b3c3daa82aefcb0aca3746fc5ce84f0b9de00e5c65496",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576226850.jpg?k=1707a25ae51df1239979de8dc5b13300c0f0efe1dd8facc520543c0d170fd045",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576855317.jpg?k=e7eb70862a3e2f971266238347205357f2fb0a7f5d676a5192e443aa60a1b873",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576251105.jpg?k=edb9dc48638e654f0f1d188490759c9fd8aab9660fedb4751456e62f1cc11632",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644723905.jpg?k=0ea3f5175d188343d0049856a7ad278625b3f5d620d2a6316d758e20c7bfdc73",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576854535.jpg?k=2fae4b1e263cbf968992a6eaa5149545883cb65faa3a7e12464657661d8a147f"
+    ],
+    "noites": 2,
+    "checkin": "28/06 (14h)",
+    "checkout": "30/06 (12h)",
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 55)"
+   },
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "2ª rodada da fase de grupos: Brasil x Coreia do Norte",
+     "quando": "Terça, 29/06/2027, às 20h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Neo Química Arena, São Paulo.",
+     "info": [
+      "Ingresso do jogo não incluso",
+      "Transporte até o estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "2.130,00",
+     "por": "2.033,79",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 2.130,00."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 213,00 sem juros (total R$ 2.130,00)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "2.130,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 2,
+        "valor": "1.065,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 3,
+        "valor": "710,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 4,
+        "valor": "532,50",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 5,
+        "valor": "426,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 6,
+        "valor": "355,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 7,
+        "valor": "304,29",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 8,
+        "valor": "266,25",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 9,
+        "valor": "236,67",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 10,
+        "valor": "213,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Valores para 2 pessoas, consultados hoje e sujeitos a disponibilidade até a emissão.",
+     "Passagens em tarifa LIGHT: só mala de mão (bagagem despachada à parte)."
+    ]
+   },
+   "cod": 285,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 pessoas",
+   "grupo": "copa-do-mundo-feminina-2027-brasil-2-pessoas",
+   "opcao": 3,
+   "comparar": true,
+   "opcaoNome": "São Paulo (Neo Química) · jogo 29/06 · 28 a 30/06, 2 noites",
+   "saida": "Porto Alegre"
+  },
+  {
+   "slug": "copa-feminina-2027-brasil-x-coreia-do-norte-neo-quimica-arena-29-a-30-jun",
+   "destino": "São Paulo",
+   "titulo": "Copa do Mundo Feminina 2027: Brasil x Coreia do Norte em São Paulo",
+   "chamada": "Viagem pra assistir à Seleção Brasileira na Copa do Mundo Feminina 2027: Brasil x Coreia do Norte, terça, 29/06/2027, às 20h, no Neo Química Arena. Passagem saindo de Porto Alegre e 1 noite de hotel com café da manhã.",
+   "black": false,
+   "selo": "⚽ Copa do Mundo Feminina 2027",
+   "foto": "31364450",
+   "img": "",
+   "pessoas": 2,
+   "dias": 2,
+   "noites": 1,
+   "ida": "2027-06-29",
+   "volta": "2027-06-30",
+   "idaTxt": "ter, 29 de jun",
+   "voltaTxt": "qua, 30 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta saindo de Porto Alegre (tarifa LIGHT, mala de mão)"
+    ],
+    [
+     "🏨",
+     "Nacional Inn Jaraguá, 1 noite (café da manhã)"
+    ],
+    [
+     "⚽",
+     "Jogo: Brasil x Coreia do Norte · terça, 29/06/2027, às 20h"
+    ]
+   ],
+   "pix": "1.621,44",
+   "parcelas": 10,
+   "parcela": "170,00",
+   "publicado": "2026-12-23",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 29 de jun",
+     "cia": "",
+     "resumo": "Voo direto · 1h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "29/06",
+        "hora": "11:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "29/06",
+        "hora": "12:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 30 de jun",
+     "cia": "GOL",
+     "resumo": "Voo direto · 1h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/06",
+        "hora": "16:40",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "30/06",
+        "hora": "18:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Nacional Inn Jaraguá",
+    "regime": "Café da manhã",
+    "destaque": "🚇 A 1 quadra do Metrô República: linha direta pra Neo Química Arena",
+    "endereco": "Rua Martins Fontes, 71 · República, São Paulo (SP)",
+    "mapa": "Hotel Nacional Inn Jaraguá, Rua Martins Fontes 71, São Paulo",
+    "descricao": "Hotel 4 estrelas no centro de São Paulo, a uma quadra do Anhangabaú e da estação República do metrô (linha vermelha, que vai direto à Neo Química Arena em Itaquera). Tem 2 restaurantes, academia e Wi-Fi grátis. Quartos com ar-condicionado, frigobar, TV a cabo e cofre.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576235287.jpg?k=b776a383faaf04171d3b3c3daa82aefcb0aca3746fc5ce84f0b9de00e5c65496",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576226850.jpg?k=1707a25ae51df1239979de8dc5b13300c0f0efe1dd8facc520543c0d170fd045",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576855317.jpg?k=e7eb70862a3e2f971266238347205357f2fb0a7f5d676a5192e443aa60a1b873",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576251105.jpg?k=edb9dc48638e654f0f1d188490759c9fd8aab9660fedb4751456e62f1cc11632",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644723905.jpg?k=0ea3f5175d188343d0049856a7ad278625b3f5d620d2a6316d758e20c7bfdc73",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576854535.jpg?k=2fae4b1e263cbf968992a6eaa5149545883cb65faa3a7e12464657661d8a147f"
+    ],
+    "noites": 1,
+    "checkin": "29/06 (14h)",
+    "checkout": "30/06 (12h)",
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 32)"
+   },
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "2ª rodada da fase de grupos: Brasil x Coreia do Norte",
+     "quando": "Terça, 29/06/2027, às 20h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Neo Química Arena, São Paulo.",
+     "info": [
+      "Ingresso do jogo não incluso",
+      "Transporte até o estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "1.700,00",
+     "por": "1.621,44",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 1.700,00."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 170,00 sem juros (total R$ 1.700,00)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "1.700,00",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 2,
+        "valor": "850,00",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 3,
+        "valor": "566,67",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 4,
+        "valor": "425,00",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 5,
+        "valor": "340,00",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 6,
+        "valor": "283,33",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 7,
+        "valor": "242,86",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 8,
+        "valor": "212,50",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 9,
+        "valor": "188,89",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       },
+       {
+        "n": 10,
+        "valor": "170,00",
+        "obs": "sem juros",
+        "total": "1.700,00"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Valores para 2 pessoas, consultados hoje e sujeitos a disponibilidade até a emissão.",
+     "Passagens em tarifa LIGHT: só mala de mão (bagagem despachada à parte)."
+    ]
+   },
+   "cod": 286,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 pessoas",
+   "grupo": "copa-do-mundo-feminina-2027-brasil-2-pessoas",
+   "opcao": 4,
+   "comparar": true,
+   "opcaoNome": "São Paulo (Neo Química) · jogo 29/06 · 29 a 30/06, 1 noite",
+   "saida": "Porto Alegre"
+  },
+  {
+   "slug": "copa-feminina-2027-brasil-mane-garrincha-brasilia-3-a-5-jul",
+   "destino": "Brasília",
+   "titulo": "Copa do Mundo Feminina 2027: Áustria ou El Salvador x Brasil em Brasília",
+   "chamada": "Viagem pra assistir à Seleção Brasileira na Copa do Mundo Feminina 2027: Áustria ou El Salvador x Brasil, domingo, 04/07/2027, às 19h, no Arena BRB Mané Garrincha. Passagem saindo de Porto Alegre e 2 noites de hotel com café da manhã.",
+   "black": false,
+   "selo": "⚽ Copa do Mundo Feminina 2027",
+   "foto": "30179018",
+   "img": "",
+   "pessoas": 2,
+   "dias": 3,
+   "noites": 2,
+   "ida": "2027-07-03",
+   "volta": "2027-07-05",
+   "idaTxt": "sáb, 3 de jul",
+   "voltaTxt": "seg, 5 de jul",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta saindo de Porto Alegre (tarifa LIGHT, mala de mão)"
+    ],
+    [
+     "🏨",
+     "Vértice Hotel, 2 noites (café da manhã)"
+    ],
+    [
+     "⚽",
+     "Jogo: Áustria ou El Salvador x Brasil · domingo, 04/07/2027, às 19h"
+    ]
+   ],
+   "pix": "2.447,81",
+   "parcelas": 10,
+   "parcela": "256,00",
+   "publicado": "2026-12-23",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 3 de jul",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 2h30",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/07",
+        "hora": "11:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/07",
+        "hora": "14:00",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "",
+       "duracao": "2h30"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 5 de jul",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 2h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/07",
+        "hora": "08:25",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "05/07",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Vértice Hotel",
+    "regime": "Café da manhã",
+    "destaque": "📍 Na Asa Norte, perto do Eixo Monumental e do Mané Garrincha",
+    "endereco": "Asa Norte · Brasília (DF)",
+    "mapa": "Vértice Hotel, Asa Norte, Brasília",
+    "descricao": "Hotel 3 estrelas na Asa Norte, com bar, serviço de quarto, recepção 24 horas e Wi-Fi grátis. Quartos com ar-condicionado, TV de tela plana e mesa de trabalho. Café da manhã em estilo buffet. Fica a 17 km do aeroporto de Brasília.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856940584.jpg?k=ad7e92b6421eccb6493e90a5196969e6c97e4a94c67664d18a6bbac9ef0e98bf",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/892266900.jpg?k=8632f006e0608e36a49c4d74c927b9281a433c0fdc73998dde94d03994c5e7c8",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856941946.jpg?k=0cac8d52b1e9f7828c0e56d935eb2721eaa16665da4612a8d4d92fd639346ccc",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/858041074.jpg?k=3efafe656858c518401b471c372a907b318b4cb1ba02460ee203102321bc22f6",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/837529167.jpg?k=dbd2f5afcd81fb213b3b667b7ac74a206f37a41553d1c2413577547b8364fcc3",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856940574.jpg?k=09f946727b060d4b51d56b09ae15b7ff9614ce286ce0dd7e5687000cbf35a172"
+    ],
+    "noites": 2,
+    "checkin": "03/07 (14h)",
+    "checkout": "05/07 (12h)",
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 107)"
+   },
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "3ª rodada da fase de grupos: Áustria ou El Salvador x Brasil",
+     "quando": "Domingo, 04/07/2027, às 19h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Arena BRB Mané Garrincha, Brasília.",
+     "info": [
+      "Ingresso do jogo não incluso",
+      "Transporte até o estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "2.560,00",
+     "por": "2.447,81",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 2.560,00."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 256,00 sem juros (total R$ 2.560,00)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "2.560,00",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 2,
+        "valor": "1.280,00",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 3,
+        "valor": "853,33",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 4,
+        "valor": "640,00",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 5,
+        "valor": "512,00",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 6,
+        "valor": "426,67",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 7,
+        "valor": "365,71",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 8,
+        "valor": "320,00",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 9,
+        "valor": "284,44",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       },
+       {
+        "n": 10,
+        "valor": "256,00",
+        "obs": "sem juros",
+        "total": "2.560,00"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Valores para 2 pessoas, consultados hoje e sujeitos a disponibilidade até a emissão.",
+     "Passagens em tarifa LIGHT: só mala de mão (bagagem despachada à parte)."
+    ]
+   },
+   "cod": 287,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 pessoas",
+   "grupo": "copa-do-mundo-feminina-2027-brasil-2-pessoas",
+   "opcao": 5,
+   "comparar": true,
+   "opcaoNome": "Brasília (Mané Garrincha) · jogo 04/07 · 3 a 5/07, 2 noites",
+   "saida": "Porto Alegre"
+  },
+  {
+   "slug": "copa-feminina-2027-brasil-mane-garrincha-brasilia-4-a-5-jul",
+   "destino": "Brasília",
+   "titulo": "Copa do Mundo Feminina 2027: Áustria ou El Salvador x Brasil em Brasília",
+   "chamada": "Viagem pra assistir à Seleção Brasileira na Copa do Mundo Feminina 2027: Áustria ou El Salvador x Brasil, domingo, 04/07/2027, às 19h, no Arena BRB Mané Garrincha. Passagem saindo de Porto Alegre e 1 noite de hotel com café da manhã.",
+   "black": false,
+   "selo": "⚽ Copa do Mundo Feminina 2027",
+   "foto": "30179018",
+   "img": "",
+   "pessoas": 2,
+   "dias": 2,
+   "noites": 1,
+   "ida": "2027-07-04",
+   "volta": "2027-07-05",
+   "idaTxt": "dom, 4 de jul",
+   "voltaTxt": "seg, 5 de jul",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta saindo de Porto Alegre (tarifa LIGHT, mala de mão)"
+    ],
+    [
+     "🏨",
+     "Vértice Hotel, 1 noite (café da manhã)"
+    ],
+    [
+     "⚽",
+     "Jogo: Áustria ou El Salvador x Brasil · domingo, 04/07/2027, às 19h"
+    ]
+   ],
+   "pix": "2.037,28",
+   "parcelas": 10,
+   "parcela": "213,00",
+   "publicado": "2026-12-23",
+   "orcamento": "",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 4 de jul",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 2h30",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "04/07",
+        "hora": "11:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "04/07",
+        "hora": "14:00",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "",
+       "duracao": "2h30"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 5 de jul",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 2h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/07",
+        "hora": "08:25",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "05/07",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Vértice Hotel",
+    "regime": "Café da manhã",
+    "destaque": "📍 Na Asa Norte, perto do Eixo Monumental e do Mané Garrincha",
+    "endereco": "Asa Norte · Brasília (DF)",
+    "mapa": "Vértice Hotel, Asa Norte, Brasília",
+    "descricao": "Hotel 3 estrelas na Asa Norte, com bar, serviço de quarto, recepção 24 horas e Wi-Fi grátis. Quartos com ar-condicionado, TV de tela plana e mesa de trabalho. Café da manhã em estilo buffet. Fica a 17 km do aeroporto de Brasília.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856940584.jpg?k=ad7e92b6421eccb6493e90a5196969e6c97e4a94c67664d18a6bbac9ef0e98bf",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/892266900.jpg?k=8632f006e0608e36a49c4d74c927b9281a433c0fdc73998dde94d03994c5e7c8",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856941946.jpg?k=0cac8d52b1e9f7828c0e56d935eb2721eaa16665da4612a8d4d92fd639346ccc",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/858041074.jpg?k=3efafe656858c518401b471c372a907b318b4cb1ba02460ee203102321bc22f6",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/837529167.jpg?k=dbd2f5afcd81fb213b3b667b7ac74a206f37a41553d1c2413577547b8364fcc3",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856940574.jpg?k=09f946727b060d4b51d56b09ae15b7ff9614ce286ce0dd7e5687000cbf35a172"
+    ],
+    "noites": 1,
+    "checkin": "04/07 (14h)",
+    "checkout": "05/07 (12h)",
+    "tarifa": "Não reembolsável (com cancelamento grátis: + R$ 57)"
+   },
+   "servicos": [
+    {
+     "tipo": "Jogo",
+     "icone": "⚽",
+     "nome": "3ª rodada da fase de grupos: Áustria ou El Salvador x Brasil",
+     "quando": "Domingo, 04/07/2027, às 19h (horário de Brasília)",
+     "descricao": "Jogo da Seleção Brasileira pelo Grupo A da Copa do Mundo Feminina 2027, no Arena BRB Mané Garrincha, Brasília.",
+     "info": [
+      "Ingresso do jogo não incluso",
+      "Transporte até o estádio por conta (metrô ou aplicativo)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "2.130,00",
+     "por": "2.037,28",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 2.130,00."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 10x de R$ 213,00 sem juros (total R$ 2.130,00)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard",
+       "Elo",
+       "Amex"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "2.130,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 2,
+        "valor": "1.065,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 3,
+        "valor": "710,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 4,
+        "valor": "532,50",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 5,
+        "valor": "426,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 6,
+        "valor": "355,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 7,
+        "valor": "304,29",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 8,
+        "valor": "266,25",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 9,
+        "valor": "236,67",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       },
+       {
+        "n": 10,
+        "valor": "213,00",
+        "obs": "sem juros",
+        "total": "2.130,00"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Valores para 2 pessoas, consultados hoje e sujeitos a disponibilidade até a emissão.",
+     "Passagens em tarifa LIGHT: só mala de mão (bagagem despachada à parte)."
+    ]
+   },
+   "cod": 288,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 pessoas",
+   "grupo": "copa-do-mundo-feminina-2027-brasil-2-pessoas",
+   "opcao": 6,
+   "comparar": true,
+   "opcaoNome": "Brasília (Mané Garrincha) · jogo 04/07 · 4 a 5/07, 1 noite",
+   "saida": "Porto Alegre"
   }
  ],
  "campanhas": [
