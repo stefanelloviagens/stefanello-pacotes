@@ -79883,6 +79883,484 @@
    "inicial": true,
    "internacional": true,
    "pessoasTxt": "2 adultos"
+  },
+  {
+   "slug": "porto-seguro-nauticomar-all-inclusive-luau-toa-toa-23-a-30-mar",
+   "destino": "Porto Seguro",
+   "titulo": "Porto Seguro All Inclusive no Nauticomar + Luau Tôa Tôa com open bar GRÁTIS",
+   "chamada": "Sete noites all inclusive no Nauticomar, a 200 m da Praia de Taperapuã, com transfer, city tour e um luau com open bar de presente na barraca Tôa Tôa. Voos GOL saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-23",
+   "volta": "2027-03-30",
+   "idaTxt": "ter, 23 de mar",
+   "voltaTxt": "ter, 30 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Nauticomar Resort & Beach Club, apto Standard (ALL INCLUSIVE)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City tour em Porto Seguro"
+    ],
+    [
+     "🎉",
+     "Luau na barraca Tôa Tôa com open bar, GRÁTIS (sexta, 26/03)"
+    ]
+   ],
+   "pix": "12.981,03",
+   "parcelas": 15,
+   "parcela": "929,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-23",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODU2Nzl8MGMbf3SC_iUP2MFd-X2hIZQ",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 23 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h45",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/03",
+        "hora": "07:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "23/03",
+        "hora": "11:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "13:05",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 1502",
+       "duracao": "2h"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 30 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "13:35",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "15:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1503",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "17:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1282",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Nauticomar Resort All Inclusive & Beach Club",
+    "regime": "All Inclusive",
+    "noites": 7,
+    "checkin": "23/03 (14h)",
+    "checkout": "30/03 (12h)",
+    "endereco": "Orla norte de Porto Seguro · 200 m da Praia de Taperapuã",
+    "destaque": "🍹 All inclusive com Beach Club exclusivo na Praia de Taperapuã",
+    "descricao": "Resort all inclusive a 200 m da Praia de Taperapuã, na orla norte de Porto Seguro. São 184 apartamentos, ilhas gastronômicas com jantares temáticos, área de lazer completa, programação de shows e atividades e um Beach Club exclusivo para os hóspedes.",
+    "fotos": [
+     "https://media.omnibees.com/Images/1325/Property/632019.jpeg",
+     "https://media.omnibees.com/Images/1325/Property/166764.jpg",
+     "https://media.omnibees.com/Images/1325/Property/257885.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616877.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616878.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616879.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616881.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616882.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616883.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616885.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616886.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616887.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616888.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616889.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616890.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616891.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616893.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616895.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616896.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616899.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616901.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616903.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616906.jpg",
+     "https://media.omnibees.com/Images/1325/Property/616907.jpg",
+     "https://media.omnibees.com/Images/1325/Property/638560.jpeg",
+     "https://media.omnibees.com/Images/1325/Property/638561.jpeg",
+     "https://media.omnibees.com/Images/1325/Property/638581.jpg",
+     "https://media.omnibees.com/Images/1325/Property/638582.jpg"
+    ],
+    "quarto": {
+     "nome": "Apartamento Standard",
+     "descricao": "Apartamento para 2 pessoas com ar-condicionado, TV, frigobar e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/1325/Property/616877.jpg",
+      "https://media.omnibees.com/Images/1325/Property/616878.jpg",
+      "https://media.omnibees.com/Images/1325/Property/616879.jpg"
+     ]
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE",
+     "resumo": "Café da manhã, almoço, jantar e bebidas inclusos nos restaurantes e bares do resort.",
+     "inclui": [
+      "Todas as refeições nas ilhas gastronômicas",
+      "Bebidas nos bares do resort",
+      "Jantares temáticos",
+      "Acesso ao Beach Club"
+     ],
+     "naoInclui": [
+      "Bebidas importadas e premium",
+      "Serviços de spa"
+     ]
+    },
+    "tarifa": "Reembolsável até 14/03/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "24/03, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (8/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🎉",
+     "nome": "Luau Tôa Tôa com open bar · GRÁTIS",
+     "quando": "Sexta, 26/03 · portões às 21h30, open bar das 22h às 23h30",
+     "descricao": "Luau na barraca Tôa Tôa, na Orla Norte, com banda ao vivo, DJ, animadores e companhia de dança. Open bar com água, cerveja, refrigerante e caipirinha, e abadá de presente.",
+     "info": [
+      "Acontece às sextas-feiras",
+      "Abadá incluso"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "13.927,83",
+     "por": "12.981,03",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 13.927,83."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 928,52 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.927,83",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 2,
+        "valor": "6.963,91",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 3,
+        "valor": "4.642,61",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 4,
+        "valor": "3.481,96",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 5,
+        "valor": "2.785,57",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 6,
+        "valor": "2.321,30",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 7,
+        "valor": "1.989,69",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 8,
+        "valor": "1.740,98",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 9,
+        "valor": "1.547,54",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 10,
+        "valor": "1.392,78",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 11,
+        "valor": "1.266,17",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 12,
+        "valor": "1.160,65",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 13,
+        "valor": "1.071,37",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 14,
+        "valor": "994,85",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 15,
+        "valor": "928,52",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.321,30 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.927,83",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 2,
+        "valor": "6.963,91",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 3,
+        "valor": "4.642,61",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 4,
+        "valor": "3.481,96",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 5,
+        "valor": "2.785,57",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 6,
+        "valor": "2.321,30",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.321,30 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.927,83",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 2,
+        "valor": "6.963,91",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 3,
+        "valor": "4.642,61",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 4,
+        "valor": "3.481,96",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 5,
+        "valor": "2.785,57",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       },
+       {
+        "n": 6,
+        "valor": "2.321,30",
+        "obs": "sem acréscimo",
+        "total": "13.927,83"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 282,
+   "fotoOg": "https://media.omnibees.com/Images/1325/Property/632019.jpeg"
   }
  ],
  "campanhas": [
