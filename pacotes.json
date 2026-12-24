@@ -83210,6 +83210,429 @@
    "inicial": true,
    "pessoasTxt": "2 adultos",
    "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODkwNDh8MFLqfhIBTxi5bdGpl-zUkIA"
+  },
+  {
+   "slug": "cumbuco-vila-das-dunas-paracuru-privativo-7-a-14-abr",
+   "destino": "Cumbuco",
+   "titulo": "Cumbuco (CE) com passeio privativo a Paracuru",
+   "chamada": "Sete noites em Cumbuco, a praia das pipas e das dunas pertinho de Fortaleza, com café da manhã, transfer e um passeio privativo de dia inteiro a Paracuru, com piscinas naturais e os Lençóis Paracuruenses. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-04-07",
+   "volta": "2027-04-14",
+   "idaTxt": "qua, 7 de abr",
+   "voltaTxt": "qua, 14 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Hotel Vila das Dunas Cumbuco, apto Executivo (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Fortaleza / hotel em Cumbuco / aeroporto"
+    ],
+    [
+     "🏝️",
+     "Passeio PRIVATIVO de dia inteiro à Praia de Paracuru"
+    ]
+   ],
+   "pix": "6.612,43",
+   "parcelas": 15,
+   "parcela": "473,00",
+   "publicado": "2026-12-24",
+   "foto": "39531464",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 7 de abr",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h55",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "07/04",
+        "hora": "12:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "07/04",
+        "hora": "13:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4679",
+       "duracao": "1h45"
+      },
+      {
+       "saida": {
+        "data": "07/04",
+        "hora": "15:45",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "07/04",
+        "hora": "19:05",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "voo": "LA 3506",
+       "duracao": "3h20"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h50 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 14 de abr",
+     "cia": "LATAM",
+     "resumo": "1 conexão no Rio de Janeiro (Galeão) · 8h55",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/04",
+        "hora": "09:00",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "chegada": {
+        "data": "14/04",
+        "hora": "12:20",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "LA 3586",
+       "duracao": "3h20"
+      },
+      {
+       "saida": {
+        "data": "14/04",
+        "hora": "15:45",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "14/04",
+        "hora": "17:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3098",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h25 no Galeão"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Hotel Vila das Dunas Cumbuco",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "07/04 (14h)",
+    "checkout": "14/04 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🪁 Hotel aconchegante a 600 m da Praia do Cumbuco",
+    "endereco": "Avenida Sul, 1868 · Cumbuco, Caucaia (CE)",
+    "mapa": "Hotel Vila das Dunas Cumbuco, Avenida Sul 1868, Caucaia",
+    "descricao": "Hotel 3 estrelas pequeno e aconchegante, com 21 apartamentos, a uns 7 minutos a pé da Praia do Cumbuco e perto da Lagoa do Banana. Tem piscina ao ar livre, sauna a vapor, jardim, Wi-Fi grátis e café da manhã em buffet. Em volta, cafés, pizzarias e restaurantes da vila.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/52551/Property/5265352.jpg",
+     "https://images.trvl-media.com/lodging/84000000/83090000/83087200/83087161/v2/w1080h965x0y67-0db010d3.jpg",
+     "https://images.trvl-media.com/lodging/84000000/83090000/83087200/83087161/b3d5630a.jpg",
+     "https://images.trvl-media.com/lodging/84000000/83090000/83087200/83087161/v2/dbc9b673.jpg",
+     "https://images.trvl-media.com/lodging/84000000/83090000/83087200/83087161/w1080h1000x0y40-40d4d2d6.jpg",
+     "https://images.trvl-media.com/lodging/84000000/83090000/83087200/83087161/85dc50dc.jpg"
+    ],
+    "quarto": {
+     "nome": "Executivo",
+     "descricao": "Apartamento com ar-condicionado, TV, frigobar e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi grátis"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Fortaleza → Cumbuco → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Fortaleza e o hotel em Cumbuco, na ida e na volta, em veículo com ar-condicionado.",
+     "info": [
+      "Serviço regular (compartilhado)",
+      "Espera no hotel de no máximo 10 minutos na volta"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Praia de Paracuru · passeio privativo",
+     "quando": "Dom, 11/04 · dia inteiro (cerca de 8h)",
+     "descricao": "Só vocês dois com guia, saindo de Cumbuco: Paracuru é um paraíso pouco conhecido do litoral oeste, com praias quase vazias, piscinas naturais, currais de peixe e os Lençóis Paracuruenses, dunas a perder de vista com lagoas de água da chuva e o mar azul-turquesa ao fundo.",
+     "info": [
+      "Passeio privativo, em veículo com ar-condicionado",
+      "Cerca de 5 horas na praia",
+      "Buggy pelas dunas é opcional, pago no local",
+      "Refeições não inclusas"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/30532086/pexels-photo-30532086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/39531464/pexels-photo-39531464.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "cod": 292,
+   "pagamento": {
+    "pix": {
+     "de": "7.090,08",
+     "por": "6.612,43",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 7.090,08."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 472,67 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.090,08",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 2,
+        "valor": "3.545,04",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 3,
+        "valor": "2.363,36",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 4,
+        "valor": "1.772,52",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 5,
+        "valor": "1.418,02",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 6,
+        "valor": "1.181,68",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 7,
+        "valor": "1.012,87",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 8,
+        "valor": "886,26",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 9,
+        "valor": "787,79",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 10,
+        "valor": "709,01",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 11,
+        "valor": "644,55",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 12,
+        "valor": "590,84",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 13,
+        "valor": "545,39",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 14,
+        "valor": "506,43",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 15,
+        "valor": "472,67",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.181,68 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.090,08",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 2,
+        "valor": "3.545,04",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 3,
+        "valor": "2.363,36",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 4,
+        "valor": "1.772,52",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 5,
+        "valor": "1.418,02",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 6,
+        "valor": "1.181,68",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.181,68 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "7.090,08",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 2,
+        "valor": "3.545,04",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 3,
+        "valor": "2.363,36",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 4,
+        "valor": "1.772,52",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 5,
+        "valor": "1.418,02",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       },
+       {
+        "n": 6,
+        "valor": "1.181,68",
+        "obs": "sem acréscimo",
+        "total": "7.090,08"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODkxMjh8MI8xOjhiiQcoRJIZ3i4FMNs"
   }
  ],
  "campanhas": [
