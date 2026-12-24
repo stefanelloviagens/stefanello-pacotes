@@ -1142,7 +1142,7 @@ def pagina(p):
     inc = "".join(f"<li><span>{i}</span><span>{e(t)}</span></li>" for i, t in p["inclui"])
     selo = f'<span class="selo">{e(p["selo"])}</span>' if p.get("selo") else ""
     outras = (f'<a class="outras cp-link" href="/{e(p["campanha"])}#datas">📆 {e(p["outrasDatas"])} <b>Ver todas as datas →</b></a>' if p.get("campanha") else f'<div class="outras">📆 {e(p["outrasDatas"])} Me chama que eu te mando as opções.</div>') if p.get("outrasDatas") else ""
-    desc = f"{p['titulo']}: {dn(p)} para {pess(p)}. R$ {p['pix']} {(UN(p)+" ") if UN(p) else ""}no PIX ou {p['parcelas']}x de R$ {p['parcela']} sem juros."
+    desc = f"{p['titulo']}: {dn(p)} para {pess(p)}. Saindo de Porto Alegre, com atendimento da Stefanello Viagens."
     vc = f"fbq('track','ViewContent',{{content_name:{json.dumps(p['titulo'])},content_ids:[{json.dumps(p['slug'])}],content_type:'product'}});"
     body = f"""<body class="has-sticky">{topo()}
 <main class="wrap"><a class="back" href="/">← Todos os pacotes</a>
