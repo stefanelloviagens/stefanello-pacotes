@@ -82359,7 +82359,7 @@
    "destino": "Rio de Janeiro",
    "titulo": "Rio de Janeiro com Cristo Redentor + Passeio de Barco pela Baía de Guanabara",
    "chamada": "Quatro noites no Windsor Guanabara, no Centro do Rio, com café da manhã, transfer, Cristo Redentor com ingresso, Floresta da Tijuca, city tour e passeio de barco pela Baía de Guanabara. Voo direto LATAM saindo de Porto Alegre, com mala despachada.",
-   "black": true,
+   "black": false,
    "selo": "✨ Fecha Ano de Ofertas",
    "img": "",
    "foto": "10322305",
@@ -82764,7 +82764,8 @@
      "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
     ]
    },
-   "cod": 290
+   "cod": 290,
+   "pessoasTxt": "2 adultos"
   },
   {
    "slug": "belo-horizonte-nobile-inn-pampulha-city-tour-ouro-preto-mariana-2-a-9-abr",
