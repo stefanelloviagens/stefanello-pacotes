@@ -81915,6 +81915,1300 @@
      "⏱️ 5h depois do pouso"
     ]
    }
+  },
+  {
+   "slug": "fortaleza-atlas-beach-city-tour-cumbuco-lagoinha-3-a-10-mar",
+   "destino": "Fortaleza",
+   "titulo": "Fortaleza com City Tour + Cumbuco e Praia de Lagoinha",
+   "chamada": "Sete noites na Praia do Futuro, a 150 m das barracas, com café da manhã, transfer, city tour com dia na Praia de Cumbuco e passeio de dia inteiro à Praia de Lagoinha. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-03",
+   "volta": "2027-03-10",
+   "idaTxt": "qua, 3 de mar",
+   "voltaTxt": "qua, 10 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Atlas Beach Hotel, na Praia do Futuro, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia de Cumbuco"
+    ],
+    [
+     "🏝️",
+     "Passeio de dia inteiro à Praia de Lagoinha"
+    ]
+   ],
+   "pix": "6.371,47",
+   "parcelas": 15,
+   "parcela": "456,00",
+   "publicado": "2026-12-24",
+   "foto": "8032816",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 3 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h40",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "09:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "11:05",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3503",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "03/03",
+        "hora": "13:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "03/03",
+        "hora": "16:55",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "voo": "LA 3320",
+       "duracao": "3h25"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h25 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 10 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 8h55",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "10:50",
+        "iata": "FOR",
+        "cidade": "Fortaleza",
+        "aeroporto": "Aeroporto Pinto Martins"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "14:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 4631",
+       "duracao": "3h45"
+      },
+      {
+       "saida": {
+        "data": "10/03",
+        "hora": "18:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "10/03",
+        "hora": "19:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3160",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h30 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Atlas Beach Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "03/03 (14h)",
+    "checkout": "10/03 (12h)",
+    "destaque": "🏖️ Na Praia do Futuro, a 150 m das principais barracas de praia",
+    "endereco": "Avenida Dioguinho, 3100 · Praia do Futuro, Fortaleza (CE)",
+    "mapa": "Atlas Beach Hotel, Avenida Dioguinho 3100, Fortaleza",
+    "descricao": "Hotel na Praia do Futuro, a apenas 150 metros das principais barracas de praia e a uns 13 km de Iracema e Meireles. Tem piscina, recepção 24 horas, elevador e café da manhã incluído na diária. Simples e com ótimo custo-benefício.",
+    "fotos": [
+     "https://media.omnibees.com/Images/51852/Property/5953813.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383308.png",
+     "https://media.omnibees.com/Images/51852/Property/5383323.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383318.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383321.png",
+     "https://media.omnibees.com/Images/51852/Property/5383325.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383314.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383327.jpeg",
+     "https://media.omnibees.com/Images/51852/Property/5383313.png"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Apartamento Standard com café da manhã incluído.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/51852/Property/5383315.jpg",
+      "https://media.omnibees.com/Images/51852/Property/5417504.jpeg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso",
+    "tarifa": "Reembolsável até 25/02/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Fortaleza e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia de Cumbuco",
+     "quando": "Seg, qua ou sex (o dia é confirmado na chegada)",
+     "descricao": "Passeio pelos principais pontos de Fortaleza (Beira Mar, Estátua de Iracema, Mucuripe, Praia do Futuro, Dragão do Mar, Mercado Central, Catedral e Centro de Artesanato) e depois o dia na Praia de Cumbuco.",
+     "info": [
+      "Saída dos hotéis entre 7h e 8h, volta da praia entre 16h e 16h30",
+      "Passeio compartilhado"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/39049825/pexels-photo-39049825.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/18056778/pexels-photo-18056778.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/39531464/pexels-photo-39531464.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Praia de Lagoinha",
+     "quando": "Sáb, 06/03 · dia inteiro",
+     "descricao": "Uma das praias mais bonitas do litoral oeste do Ceará, a 110 km de Fortaleza: meia-lua de areia com dunas e coqueirais, mar calmo e a Lagoa das Almécegas por perto. Cerca de 5 horas de praia.",
+     "info": [
+      "Saída dos hotéis entre 7h30 e 8h15, volta entre 17h e 18h",
+      "Passeio compartilhado",
+      "Passeio do trio (pau-de-arara, catamarã e buggy) é opcional"
+     ]
+    }
+   ],
+   "cod": 289,
+   "pagamento": {
+    "pix": {
+     "de": "6.830,99",
+     "por": "6.371,47",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.830,99."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 455,40 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.830,99",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 2,
+        "valor": "3.415,49",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 3,
+        "valor": "2.277,00",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 4,
+        "valor": "1.707,75",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 5,
+        "valor": "1.366,20",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 6,
+        "valor": "1.138,50",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 7,
+        "valor": "975,86",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 8,
+        "valor": "853,87",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 9,
+        "valor": "759,00",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 10,
+        "valor": "683,10",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 11,
+        "valor": "621,00",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 12,
+        "valor": "569,25",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 13,
+        "valor": "525,46",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 14,
+        "valor": "487,93",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 15,
+        "valor": "455,40",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.138,50 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.830,99",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 2,
+        "valor": "3.415,49",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 3,
+        "valor": "2.277,00",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 4,
+        "valor": "1.707,75",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 5,
+        "valor": "1.366,20",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 6,
+        "valor": "1.138,50",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.138,50 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.830,99",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 2,
+        "valor": "3.415,49",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 3,
+        "valor": "2.277,00",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 4,
+        "valor": "1.707,75",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 5,
+        "valor": "1.366,20",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       },
+       {
+        "n": 6,
+        "valor": "1.138,50",
+        "obs": "sem acréscimo",
+        "total": "6.830,99"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODg5OTF8MPa759KQCzxRIHWZ5CxkUgQ"
+  },
+  {
+   "slug": "rio-de-janeiro-windsor-guanabara-cristo-passeio-de-barco-16-a-20-fev",
+   "destino": "Rio de Janeiro",
+   "titulo": "Rio de Janeiro com Cristo Redentor + Passeio de Barco pela Baía de Guanabara",
+   "chamada": "Quatro noites no Windsor Guanabara, no Centro do Rio, com café da manhã, transfer, Cristo Redentor com ingresso, Floresta da Tijuca, city tour e passeio de barco pela Baía de Guanabara. Voo direto LATAM saindo de Porto Alegre, com mala despachada.",
+   "black": true,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "foto": "10322305",
+   "pessoas": 2,
+   "dias": 5,
+   "noites": 4,
+   "ida": "2027-02-16",
+   "volta": "2027-02-20",
+   "idaTxt": "ter, 16 de fev",
+   "voltaTxt": "sáb, 20 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (voo direto LATAM saindo de Porto Alegre, com mala despachada de 23 kg)"
+    ],
+    [
+     "🏨",
+     "Windsor Guanabara Hotel, no Centro do Rio, apto Standard casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "⛪",
+     "Visita ao Cristo Redentor com ingresso"
+    ],
+    [
+     "🌳",
+     "Visita à Floresta da Tijuca"
+    ],
+    [
+     "🗺️",
+     "City tour panorâmico"
+    ],
+    [
+     "⛵",
+     "Passeio de barco pela Baía de Guanabara"
+    ]
+   ],
+   "pix": "5.853,81",
+   "parcelas": 15,
+   "parcela": "417,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-24",
+   "inicial": true,
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODkwMTJ8MCnjmapvXaoOXTo7Uy6hNA0",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 16 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h55",
+     "bagagem": [
+      "1 mala despachada (23 kg)",
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/02",
+        "hora": "09:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/02",
+        "hora": "11:05",
+        "iata": "SDU",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Santos Dumont"
+       },
+       "voo": "LA 3961",
+       "duracao": "1h55"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 20 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 2h",
+     "bagagem": [
+      "1 mala despachada (23 kg)",
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "20/02",
+        "hora": "17:15",
+        "iata": "SDU",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Santos Dumont"
+       },
+       "chegada": {
+        "data": "20/02",
+        "hora": "19:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3972",
+       "duracao": "2h"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Windsor Guanabara Hotel",
+    "regime": "Café da manhã",
+    "noites": 4,
+    "checkin": "16/02 (15h)",
+    "checkout": "20/02 (12h)",
+    "tarifa": "Reembolsável até 08/02/2027",
+    "destaque": "🌅 Hotel 4 estrelas com piscina na cobertura e vista da Baía de Guanabara",
+    "endereco": "Avenida Presidente Vargas, 392 · Centro, Rio de Janeiro (RJ)",
+    "mapa": "Windsor Guanabara Hotel, Avenida Presidente Vargas 392, Rio de Janeiro",
+    "descricao": "Hotel 4 estrelas da rede Windsor no Centro do Rio, a poucas quadras do Aeroporto Santos Dumont, pertinho da Candelária, do Boulevard Olímpico e do Museu do Amanhã. Na cobertura tem piscina, bar e vista da Baía de Guanabara; tem também academia, sauna e restaurante com buffet e à la carte. VLT na porta pra circular pela cidade.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/2019/Property/188154.jpg",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/43630062.jpg?k=77a44dea8362fa8cc562b3d4c68a0d707e4ace39c8987874f6d1e9ca4ee8d265&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600751898.jpg?k=9c0694d3c83d0178592757b5072ae8934b05dc07d71728a9ab006af55d20cff8&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/243317300.jpg?k=1e3de2dbe94c6bf5e69e81e42d5875ce87d7aa4a4a64a4bbb3874c6a215d8bbe&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/34948262.jpg?k=23bbccc62651bf25ba4030c6af388f274aa26d28f4efec897a6b34a44c1b524a&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/50303579.jpg?k=75100644c033bca5c53dda14f4ae55952062271ffcf764b157412e20616ffe76&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600757881.jpg?k=908a25a8013843712e09d03bfcd7bd6e19b01fde45dd5a6a561a452dcb6c4d41&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600760455.jpg?k=3ecd6693685615670b986d2473ae76cb439f427b193cddf0edd5e47ff663207e&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600756539.jpg?k=f4e624def9fdb2a6412519c388d6fe36dea54f5cb2c879ddb6bf2ea8cc6773d4&o="
+    ],
+    "quarto": {
+     "nome": "Standard com cama de casal",
+     "descricao": "Apartamento com cama de casal, ar-condicionado, TV e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Cofre",
+      "Wi-Fi"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer em grupo (shuttle) do Aeroporto Santos Dumont até o hotel no Centro, e de volta no último dia.",
+     "info": [
+      "Válido pra hotéis da Zona Sul e Centro (o Windsor Guanabara está incluso)",
+      "A equipe te espera no desembarque com uma placa no nome do titular",
+      "Saídas entre 8h e 21h, a cada 1h30"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛪",
+     "nome": "Cristo Redentor + Floresta da Tijuca + City Tour",
+     "quando": "Dia inteiro · todos os dias",
+     "descricao": "Subida de van ao Corcovado pela Floresta da Tijuca, com ingresso pro Cristo Redentor incluso. Depois, city tour panorâmico pelos cartões-postais do Rio.",
+     "info": [
+      "Ingresso do Cristo incluso",
+      "Passa pelo Maracanã, Sambódromo, Escadaria Selarón e Catedral Metropolitana",
+      "Busca e volta no hotel (Zona Sul e Centro)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/14996556/pexels-photo-14996556.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33682178/pexels-photo-33682178.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛵",
+     "nome": "Passeio de barco pela Baía de Guanabara",
+     "quando": "Qui, 18/02 · 9h30 às 11h30",
+     "descricao": "Duas horas de barco vendo o Rio pelo mar: Pão de Açúcar, Enseada de Botafogo, Urca, Praia do Flamengo, Museu do Amanhã, Ilha Fiscal, fortes históricos e a orla de Niterói com o MAC.",
+     "info": [
+      "Embarque a partir das 9h no Cais Nobre da Marina da Glória",
+      "Ida até a Marina por conta própria (fica pertinho do hotel)"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.244,01",
+     "por": "5.853,81",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.244,01."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 416,27 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.244,01",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 2,
+        "valor": "3.122,01",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 3,
+        "valor": "2.081,34",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 4,
+        "valor": "1.561,00",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 5,
+        "valor": "1.248,80",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 6,
+        "valor": "1.040,67",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 7,
+        "valor": "892,00",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 8,
+        "valor": "780,50",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 9,
+        "valor": "693,78",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 10,
+        "valor": "624,40",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 11,
+        "valor": "567,64",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 12,
+        "valor": "520,33",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 13,
+        "valor": "480,31",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 14,
+        "valor": "446,00",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 15,
+        "valor": "416,27",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.040,67 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.244,01",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 2,
+        "valor": "3.122,01",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 3,
+        "valor": "2.081,34",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 4,
+        "valor": "1.561,00",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 5,
+        "valor": "1.248,80",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 6,
+        "valor": "1.040,67",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.040,67 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.244,01",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 2,
+        "valor": "3.122,01",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 3,
+        "valor": "2.081,34",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 4,
+        "valor": "1.561,00",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 5,
+        "valor": "1.248,80",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       },
+       {
+        "n": 6,
+        "valor": "1.040,67",
+        "obs": "sem acréscimo",
+        "total": "6.244,01"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 290
+  },
+  {
+   "slug": "belo-horizonte-nobile-inn-pampulha-city-tour-ouro-preto-mariana-2-a-9-abr",
+   "destino": "Belo Horizonte",
+   "titulo": "Belo Horizonte com City Tour + Ouro Preto e Mariana",
+   "chamada": "Sete noites no Nobile Inn Pampulha, pertinho da Lagoa da Pampulha, com café da manhã, transfer, city tour por BH e um dia inteiro nas cidades históricas de Ouro Preto e Mariana. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-04-02",
+   "volta": "2027-04-09",
+   "idaTxt": "sex, 2 de abr",
+   "voltaTxt": "sex, 9 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Nobile Inn Pampulha, apto Superior Twin (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Confins / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour em Belo Horizonte (Pampulha, Praça da Liberdade e Mercado Central)"
+    ],
+    [
+     "⛪",
+     "Tour de dia inteiro a Ouro Preto e Mariana"
+    ]
+   ],
+   "pix": "5.505,40",
+   "parcelas": 15,
+   "parcela": "394,00",
+   "publicado": "2026-12-24",
+   "foto": "36598407",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 2 de abr",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 4h40",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "02/04",
+        "hora": "13:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "02/04",
+        "hora": "15:15",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3161",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "02/04",
+        "hora": "17:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "02/04",
+        "hora": "18:20",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "voo": "LA 3236",
+       "duracao": "1h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h50 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 9 de abr",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 4h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "09/04",
+        "hora": "13:10",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "chegada": {
+        "data": "09/04",
+        "hora": "14:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3051",
+       "duracao": "1h25"
+      },
+      {
+       "saida": {
+        "data": "09/04",
+        "hora": "16:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "09/04",
+        "hora": "17:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3156",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h25 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Nobile Inn Pampulha",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "02/04 (14h)",
+    "checkout": "09/04 (12h)",
+    "tarifa": "Reembolsável até 25/03/2027",
+    "destaque": "🚗 Na Pampulha, com estacionamento e Wi-Fi grátis",
+    "endereco": "Avenida Professor Magalhães Penido, 378 · São Luiz (Pampulha), Belo Horizonte (MG)",
+    "mapa": "Nobile Inn Pampulha, Avenida Professor Magalhaes Penido 378, Belo Horizonte",
+    "descricao": "Hotel prático na região da Pampulha, a 2 km da Lagoa e a 3 km do Mineirão. Quartos coloridos com TV, ar-condicionado e frigobar, recepção 24 horas, bar, estacionamento privativo gratuito e Wi-Fi grátis em todo o hotel.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/5702/Property/568524.jpg",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/335181249.jpg?k=901ae40b0b431a8479738267dcf699b04e224ddde0860ad141ad9d6c0520fb11&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240269233.jpg?k=e3b1cafcb00787e6b5e0082de5dad6cdea532fbf827cc7919018ce97c6dc2e0e&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497599966.jpg?k=8bbeee1489ecf77f582d89c76d2e9635283f8acee81208864702d5838e47975c&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497599969.jpg?k=f2ab608f2a02c14951ba2461d9b1f088aa2d9c182e9fc742da14788a0811fbf8&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497599714.jpg?k=40923a1101c1ad9bf6b907b17da2941a9120a1d859685bd33be53784f815a815&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240269949.jpg?k=f4f702b23d67aeeb25798460513e5fcf9fc51fdbb7e8ce3f62d98487bb49aa05&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497599721.jpg?k=7651906136ae788433f6bba9905696ed78de672a6908919329ff7ef4be4dadeb&o=",
+     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497599706.jpg?k=b03574c44688adc88135e3ca55e674222d3d492a0ea8094cfc0c61cde6bf7324&o="
+    ],
+    "quarto": {
+     "nome": "Superior Twin",
+     "descricao": "Apartamento com duas camas de solteiro, TV, ar-condicionado, frigobar e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi grátis"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Confins → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Confins e o hotel, na ida e na volta. O motorista te espera no desembarque com uma placa no teu nome.",
+     "info": [
+      "1 mala de tamanho padrão + 1 mala de mão por pessoa",
+      "Serviço compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour em Belo Horizonte",
+     "quando": "Sáb, 03/04 · 7h30 às 13h",
+     "descricao": "Volta guiada pelos cartões-postais de BH: Lagoa da Pampulha com a Igrejinha e a Casa do Baile de Niemeyer, Mineirão, Praça da Liberdade, Praça do Papa, Avenida Afonso Pena e, no fim, o Mercado Central, pra quem quiser ficar e almoçar por lá.",
+     "info": [
+      "Passeio compartilhado",
+      "Refeições não inclusas"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/36598407/pexels-photo-36598407.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32487101/pexels-photo-32487101.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛪",
+     "nome": "Ouro Preto e Mariana",
+     "quando": "Ter, 06/04 · 7h15 às 18h",
+     "descricao": "Dia inteiro nas cidades históricas: caminhada pelo centro de Ouro Preto, Patrimônio da Humanidade, com a Igreja de São Francisco de Assis e a Basílica do Pilar, tempo livre pro almoço e depois Mariana, com a Catedral e a antiga Casa de Câmara e Cadeia.",
+     "info": [
+      "Passeio compartilhado com guia",
+      "Almoço e ingressos das igrejas não inclusos"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/33917654/pexels-photo-33917654.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33917653/pexels-photo-33917653.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33036092/pexels-photo-33036092.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "cod": 291,
+   "pagamento": {
+    "pix": {
+     "de": "5.897,85",
+     "por": "5.505,40",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.897,85."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 393,19 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.897,85",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 2,
+        "valor": "2.948,93",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 3,
+        "valor": "1.965,95",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 4,
+        "valor": "1.474,46",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 5,
+        "valor": "1.179,57",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 6,
+        "valor": "982,98",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 7,
+        "valor": "842,55",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 8,
+        "valor": "737,23",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 9,
+        "valor": "655,32",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 10,
+        "valor": "589,79",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 11,
+        "valor": "536,17",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 12,
+        "valor": "491,49",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 13,
+        "valor": "453,68",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 14,
+        "valor": "421,28",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 15,
+        "valor": "393,19",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 982,98 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.897,85",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 2,
+        "valor": "2.948,93",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 3,
+        "valor": "1.965,95",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 4,
+        "valor": "1.474,46",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 5,
+        "valor": "1.179,57",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 6,
+        "valor": "982,98",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 982,98 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.897,85",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 2,
+        "valor": "2.948,93",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 3,
+        "valor": "1.965,95",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 4,
+        "valor": "1.474,46",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 5,
+        "valor": "1.179,57",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       },
+       {
+        "n": 6,
+        "valor": "982,98",
+        "obs": "sem acréscimo",
+        "total": "5.897,85"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 adultos",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1ODkwNDh8MFLqfhIBTxi5bdGpl-zUkIA"
   }
  ],
  "campanhas": [
