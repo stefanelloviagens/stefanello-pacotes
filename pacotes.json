@@ -86320,6 +86320,416 @@
    },
    "cod": 298,
    "pessoasTxt": "2 adultos + 2 crianças (12 anos)"
+  },
+  {
+   "slug": "rio-de-janeiro-regency-copacabana-cristo-familia-25-jan-a-1-fev",
+   "destino": "Rio de Janeiro",
+   "titulo": "Rio de Janeiro em família no Regency Copacabana Hotel + Cristo Redentor e City Tour",
+   "chamada": "Sete noites em Copacabana, com café da manhã, transfer, Cristo Redentor pela Floresta da Tijuca e city tour. Voos LATAM saindo de Porto Alegre, com volta direta pelo Santos Dumont.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "img": "",
+   "foto": "10322305",
+   "pessoas": 4,
+   "dias": 5,
+   "noites": 4,
+   "ida": "2027-01-25",
+   "volta": "2027-02-01",
+   "idaTxt": "seg, 25 de jan",
+   "voltaTxt": "seg, 1 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Regency Copacabana Hotel, apto Triplo Standard para a família (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "⛪",
+     "Visita ao Cristo Redentor com ingresso"
+    ],
+    [
+     "🌳",
+     "Visita à Floresta da Tijuca"
+    ],
+    [
+     "🗺️",
+     "City tour panorâmico"
+    ]
+   ],
+   "pix": "10.916,09",
+   "parcelas": 15,
+   "parcela": "781,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-26",
+   "inicial": false,
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTIxMjF8MMoGTTKAxHLDGcD4Kkl_1Ag",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 25 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 4h",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "25/01",
+        "hora": "07:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "25/01",
+        "hora": "09:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3479",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "25/01",
+        "hora": "10:25",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "25/01",
+        "hora": "11:25",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "LA 3698",
+       "duracao": "1h"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 1 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 2h",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "01/02",
+        "hora": "17:15",
+        "iata": "SDU",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Santos Dumont"
+       },
+       "chegada": {
+        "data": "01/02",
+        "hora": "19:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3972",
+       "duracao": "2h"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Regency Copacabana Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "25/01 (14h)",
+    "checkout": "01/02 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🏖️ Em Copacabana, a poucas quadras da praia",
+    "endereco": "Rua Santa Clara, 141 · Copacabana, Rio de Janeiro (RJ)",
+    "mapa": "Regency Copacabana Hotel, Rua Santa Clara 141, Copacabana, Rio de Janeiro",
+    "descricao": "Hotel em Copacabana, renovado, com recepção 24h, Wi-Fi grátis, restaurante e café da manhã em buffet. Base prática pra explorar a Zona Sul e o centro do Rio.",
+    "refeicoes": "Café da manhã incluso",
+    "fotos": [
+     "https://photos.hotelbeds.com/giata/xl/12/122300/122300a_hb_ro_008.jpg",
+     "https://photos.hotelbeds.com/giata/xl/12/122300/122300a_hb_ro_070_20260617_145035.jpg",
+     "https://photos.hotelbeds.com/giata/xl/12/122300/122300a_hb_r_003_20260617_143611.jpg",
+     "https://photos.hotelbeds.com/giata/xl/12/122300/122300a_hb_ro_010.jpg"
+    ],
+    "quarto": {
+     "nome": "Triplo Standard (2 adultos + 2 crianças)",
+     "descricao": "Quarto para a família, com ar-condicionado, TV e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi grátis",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer em grupo (shuttle) do aeroporto do Galeão até o hotel no Centro, e de volta no último dia.",
+     "info": [
+      "Válido pra hotéis da Zona Sul e Centro (o Mar Palace está incluso)",
+      "A equipe te espera no desembarque com uma placa no nome do titular",
+      "Saídas entre 8h e 21h, a cada 1h30"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛪",
+     "nome": "Cristo Redentor + Floresta da Tijuca + City Tour",
+     "quando": "Dia inteiro · todos os dias",
+     "descricao": "Subida de van ao Corcovado pela Floresta da Tijuca, com ingresso pro Cristo Redentor incluso. Depois, city tour panorâmico pelos cartões-postais do Rio.",
+     "info": [
+      "Ingresso do Cristo incluso",
+      "Passa pelo Maracanã, Sambódromo, Escadaria Selarón e Catedral Metropolitana",
+      "Busca e volta no hotel (Zona Sul e Centro)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/14996556/pexels-photo-14996556.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33682178/pexels-photo-33682178.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "11.704,04",
+     "por": "10.916,09",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 11.704,04."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 780,27 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.704,04",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 2,
+        "valor": "5.852,02",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 3,
+        "valor": "3.901,35",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 4,
+        "valor": "2.926,01",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 5,
+        "valor": "2.340,81",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 6,
+        "valor": "1.950,67",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 7,
+        "valor": "1.672,01",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 8,
+        "valor": "1.463,01",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 9,
+        "valor": "1.300,45",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 10,
+        "valor": "1.170,40",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 11,
+        "valor": "1.064,00",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 12,
+        "valor": "975,34",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 13,
+        "valor": "900,31",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 14,
+        "valor": "836,00",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 15,
+        "valor": "780,27",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.950,67 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.704,04",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 2,
+        "valor": "5.852,02",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 3,
+        "valor": "3.901,35",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 4,
+        "valor": "2.926,01",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 5,
+        "valor": "2.340,81",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 6,
+        "valor": "1.950,67",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.950,67 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.704,04",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 2,
+        "valor": "5.852,02",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 3,
+        "valor": "3.901,35",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 4,
+        "valor": "2.926,01",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 5,
+        "valor": "2.340,81",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       },
+       {
+        "n": 6,
+        "valor": "1.950,67",
+        "obs": "sem acréscimo",
+        "total": "11.704,04"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 299,
+   "pessoasTxt": "2 adultos + 2 crianças (12 anos)"
   }
  ],
  "campanhas": [
