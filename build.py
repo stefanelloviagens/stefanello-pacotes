@@ -274,6 +274,7 @@ footer a{color:#fff}
 .fchip{border:1.5px solid var(--line);background:#F7F3EA;border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer;min-height:40px}
 .fchip.on{background:var(--ink);color:var(--sun);border-color:var(--ink)}
 .f-datas label{display:flex;flex-direction:column;flex:1 1 150px}
+.f-dest{max-width:420px}
 .f-datas input,.f-datas select{font:inherit;font-size:15px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;min-height:44px;background:#fff;color:var(--ink)}
 .f-datas .btn{flex:0 0 auto}
 .f-din{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:#fff;min-height:44px;padding-left:12px}
@@ -489,7 +490,7 @@ FILTRO_JS = r"""<script>
 (function(){
   var g=document.getElementById('grade');if(!g)return;
   var cards=[].slice.call(g.querySelectorAll('.card'));
-  var q=document.getElementById('q'),de=document.getElementById('de'),ate=document.getElementById('ate'),ord=document.getElementById('ord'),vmin=document.getElementById('vmin'),vmax=document.getElementById('vmax'),res=document.getElementById('res'),vazio=document.getElementById('vazio');
+  var q=document.getElementById('q'),de=document.getElementById('de'),ate=document.getElementById('ate'),ord=document.getElementById('ord'),vmin=document.getElementById('vmin'),vmax=document.getElementById('vmax'),res=document.getElementById('res'),vazio=document.getElementById('vazio'),dest=document.getElementById('dest');
   var mes='';
   function num(i){var v=(i.value||'').replace(/[^0-9,]/g,'').split(',')[0];return v?parseFloat(v):NaN;}
   function norm(t){return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();}
@@ -498,6 +499,7 @@ FILTRO_JS = r"""<script>
     cards.forEach(function(c){
       var ida=c.dataset.ida,volta=c.dataset.volta,ok=true;
       termos.forEach(function(t){if(c.dataset.busca.indexOf(t)<0)ok=false;});
+      if(dest&&dest.value&&(c.dataset.dest||'').indexOf('|'+dest.value+'|')<0)ok=false;
       if(mes&&ida.slice(0,7)!==mes)ok=false;
       if(de.value&&ida<de.value)ok=false;
       if(ate.value&&volta>ate.value)ok=false;
@@ -513,23 +515,23 @@ FILTRO_JS = r"""<script>
       if(k==='precod')return parseFloat(b.dataset.preco)-parseFloat(a.dataset.preco);
       return a.dataset.ida.localeCompare(b.dataset.ida);
     }).forEach(function(c){g.appendChild(c);});
-    var filtrando=termos.length||mes||de.value||ate.value||vmin.value||vmax.value;
+    var filtrando=termos.length||(dest&&dest.value)||mes||de.value||ate.value||vmin.value||vmax.value;
     res.textContent=filtrando?(n+(n===1?' pacote encontrado':' pacotes encontrados')):'';
     vazio.hidden=n>0;
-    try{var u=new URL(location.href);['q','mes','de','ate','ord','min','max'].forEach(function(p){u.searchParams.delete(p);});
-      if(q.value)u.searchParams.set('q',q.value);if(mes)u.searchParams.set('mes',mes);if(de.value)u.searchParams.set('de',de.value);if(ate.value)u.searchParams.set('ate',ate.value);if(!isNaN(num(vmin)))u.searchParams.set('min',num(vmin));if(!isNaN(num(vmax)))u.searchParams.set('max',num(vmax));if(k!=='ida')u.searchParams.set('ord',k);
+    try{var u=new URL(location.href);['q','destino','mes','de','ate','ord','min','max'].forEach(function(p){u.searchParams.delete(p);});
+      if(q.value)u.searchParams.set('q',q.value);if(dest&&dest.value)u.searchParams.set('destino',dest.value);if(mes)u.searchParams.set('mes',mes);if(de.value)u.searchParams.set('de',de.value);if(ate.value)u.searchParams.set('ate',ate.value);if(!isNaN(num(vmin)))u.searchParams.set('min',num(vmin));if(!isNaN(num(vmax)))u.searchParams.set('max',num(vmax));if(k!=='ida')u.searchParams.set('ord',k);
       history.replaceState(null,'',u.toString());}catch(e){}
   }
   function setMes(m){mes=m;document.querySelectorAll('.fchip').forEach(function(b){b.classList.toggle('on',b.dataset.mes===m);});}
   document.querySelectorAll('.fchip').forEach(function(b){b.addEventListener('click',function(){setMes(b.dataset.mes===mes?'':b.dataset.mes);if(mes){de.value='';ate.value='';}aplica();});});
   [de,ate].forEach(function(i){i.addEventListener('change',function(){if(i.value)setMes('');aplica();});});
-  q.addEventListener('input',aplica);[vmin,vmax].forEach(function(i){i.addEventListener('input',aplica);i.addEventListener('blur',function(){var n=num(i);i.value=isNaN(n)?'':n.toLocaleString('pt-BR');});});ord.addEventListener('change',aplica);
-  function limpar(ev){if(ev)ev.preventDefault();q.value='';de.value='';ate.value='';vmin.value='';vmax.value='';ord.value='ida';setMes('');aplica();}
+  q.addEventListener('input',aplica);[vmin,vmax].forEach(function(i){i.addEventListener('input',aplica);i.addEventListener('blur',function(){var n=num(i);i.value=isNaN(n)?'':n.toLocaleString('pt-BR');});});ord.addEventListener('change',aplica);if(dest)dest.addEventListener('change',aplica);
+  function limpar(ev){if(ev)ev.preventDefault();q.value='';if(dest)dest.value='';de.value='';ate.value='';vmin.value='';vmax.value='';ord.value='ida';setMes('');aplica();}
   document.getElementById('limpar').addEventListener('click',limpar);document.getElementById('limpar2').addEventListener('click',limpar);
   var p=new URLSearchParams(location.search);
   if(p.get('q'))q.value=p.get('q');if(p.get('de'))de.value=p.get('de');if(p.get('ate'))ate.value=p.get('ate');if(p.get('ord'))ord.value=p.get('ord');if(p.get('min'))vmin.value=parseFloat(p.get('min')).toLocaleString('pt-BR');if(p.get('max'))vmax.value=parseFloat(p.get('max')).toLocaleString('pt-BR');
   if(p.get('mes'))setMes(p.get('mes'));
-  if(p.get('destino'))q.value=p.get('destino');
+  if(p.get('destino')&&dest){var dv=norm(p.get('destino'));if([].some.call(dest.options,function(o){return o.value===dv}))dest.value=dv;else q.value=p.get('destino');}
   aplica();
 })();
 </script>"""
@@ -666,13 +668,18 @@ def banner(ps):
     return '<div class="banner">' + "".join(itens) + "</div>"
 
 
+def dest_lista(p):
+    import re as _r
+    return [x.strip() for x in _r.split(r",\s*|\s+e\s+", p["destino"]) if x.strip()]
+
+
 def card(p):
     art = fake_art(p)
     chips = (['<span class="chip bf">FECHA ANO DE OFERTAS</span>'] if p.get("black") else []) + [f'<span class="chip">{dn(p)}</span>', f'<span class="chip">{pess(p)}</span>']
     busca = sem_acento(" ".join([p["destino"], p["titulo"], p.get("chamada", "")] + [t for _, t in p["inclui"]])).lower()
     pub = p.get("publicado", "")
     pub_txt = f"{pub[8:10]}/{pub[5:7]}" if pub else ""
-    return f"""<a class="card" href="/{e(p['slug'])}" data-ida="{e(p['ida'])}" data-volta="{e(p['volta'])}" data-pub="{e(pub)}" data-busca="{e(busca)}" data-preco="{e(p['pix'].replace('.','').replace(',','.'))}">{art}<div class="body"><div class="meta">{''.join(chips)}</div><h3>{e(p['titulo'])}</h3>
+    return f"""<a class="card" href="/{e(p['slug'])}" data-ida="{e(p['ida'])}" data-volta="{e(p['volta'])}" data-pub="{e(pub)}" data-busca="{e(busca)}" data-dest="|{e('|'.join(sem_acento(x).lower() for x in dest_lista(p)))}|" data-preco="{e(p['pix'].replace('.','').replace(',','.'))}">{art}<div class="body"><div class="meta">{''.join(chips)}</div><h3>{e(p['titulo'])}</h3>
 <p style="font-size:14px;color:var(--muted)">{f'<span class="cod">{cod_txt(p)}</span> · ' if p.get('cod') else ''}📅 {e(p['idaTxt'])} → {e(p['voltaTxt'].split(' (')[0])}</p>
 <div class="price"><div class="p1"><b>R$ {e(p['pix'])}</b> {(UN(p)+" no PIX") if UN(p) else "no PIX"}</div><div class="p2">ou {p['parcelas']}x de R$ {e(p['parcela'])} sem juros</div></div><div class="foot"><span class="more">Ver o pacote →</span>{f'<span class="pub">Postado em {pub_txt}</span>' if pub_txt else ''}</div></div></a>"""
 
@@ -707,8 +714,14 @@ def index():
     ultimos = [x for x in sorted(vitrine, key=pub_key, reverse=True) if x.get("foto")][:3]
     meses = sorted({p["ida"][:7] for p in vitrine})
     chips_mes = "".join(f'<button type="button" class="fchip" data-mes="{m}">{MESES[int(m[5:7])-1]}/{m[2:4]}</button>' for m in meses)
+    cont = {}
+    for p in vitrine:
+        for x in dest_lista(p):
+            cont[x] = cont.get(x, 0) + 1
+    opts = "".join(f'<option value="{e(sem_acento(x).lower())}">{e(x)} ({n})</option>' for x, n in sorted(cont.items(), key=lambda kv: sem_acento(kv[0]).lower()))
     filtros = f"""<form class="filtros" id="filtros" onsubmit="return false" role="search">
 <label class="f-busca"><span class="sr">Buscar destino</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg><input id="q" type="search" placeholder="Pra onde tu quer ir? (ex.: Maceió)" autocomplete="off"></label>
+<div class="f-linha f-datas"><label class="f-dest"><span class="f-rot">Destino</span><select id="dest"><option value="">Todos os destinos</option>{opts}</select></label></div>
 <div class="f-linha"><span class="f-rot">Mês da viagem</span><div class="fchips"><button type="button" class="fchip on" data-mes="">Todos</button>{chips_mes}</div></div>
 <div class="f-linha f-datas"><label><span class="f-rot">Viajar a partir de</span><input id="de" type="date"></label><label><span class="f-rot">Voltar até</span><input id="ate" type="date"></label>
 <label class="f-rs"><span class="f-rot">Valor mínimo (PIX)</span><span class="f-din"><i>R$</i><input id="vmin" type="text" inputmode="numeric" placeholder="ex.: 3.000" autocomplete="off"></span></label><label class="f-rs"><span class="f-rot">Valor máximo (PIX)</span><span class="f-din"><i>R$</i><input id="vmax" type="text" inputmode="numeric" placeholder="ex.: 8.000" autocomplete="off"></span></label>
