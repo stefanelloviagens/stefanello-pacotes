@@ -90831,6 +90831,1248 @@
    "comparar": true,
    "opcao": 3,
    "opcaoNome": "Maceió Mar Resort All Inclusive + Maragogi"
+  },
+  {
+   "slug": "ana-buenos-aires-tango-tigre-delta-22-a-26-fev",
+   "destino": "Buenos Aires",
+   "titulo": "Buenos Aires com city tour, Señor Tango e Tigre com Delta",
+   "chamada": "Quatro noites na Recoleta com café da manhã, voo direto da LATAM, transfer, city tour, jantar com show na Señor Tango e passeio de barco pelo Delta do Tigre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "39485112",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 5,
+   "noites": 4,
+   "ida": "2027-02-22",
+   "volta": "2027-02-26",
+   "idaTxt": "seg, 22 de fev",
+   "voltaTxt": "sex, 26 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, voo direto de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Aura Hotel Recoleta, quarto Duplo Standard (café da manhã buffet)"
+    ],
+    [
+     "🚐",
+     "Transfer Aeroparque / hotel / Aeroparque"
+    ],
+    [
+     "🏛️",
+     "City tour em Buenos Aires"
+    ],
+    [
+     "💃",
+     "Jantar com show na Señor Tango"
+    ],
+    [
+     "⛵",
+     "Tigre e Delta do Paraná com navegação"
+    ]
+   ],
+   "pix": "7.647,45",
+   "parcelas": 15,
+   "parcela": "544,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTMyMjR8MJO0ZYQG072FMAd6k6BqZQg",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 22 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h45",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/02",
+        "hora": "07:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "22/02",
+        "hora": "09:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8128",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 26 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "26/02",
+        "hora": "10:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "26/02",
+        "hora": "11:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 8129",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Aura Hotel Recoleta (ex Embajador)",
+    "regime": "Café da manhã (buffet)",
+    "noites": 4,
+    "checkin": "22/02 (15h)",
+    "checkout": "26/02 (11h)",
+    "tarifa": "Reembolsável até 18/02/2027",
+    "destaque": "📍 Entre a Recoleta e o centro, perto da Av. 9 de Julio",
+    "endereco": "Carlos Pellegrini, 1185 · Buenos Aires",
+    "mapa": "Aura Hotel Recoleta, Carlos Pellegrini 1185, Buenos Aires",
+    "descricao": "Hotel de design contemporâneo com quartos claros e confortáveis, recepção 24h, restaurante, bar e Wi-Fi. Fica bem localizado pra andar a pé pela Recoleta, Retiro e o centro.",
+    "refeicoes": "Café da manhã tipo buffet incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/53517/Property/5690532.jpeg",
+     "https://media.omnibees.com/Images/53517/Property/5688435.jpeg",
+     "https://media.omnibees.com/Images/53517/Property/5688436.jpeg"
+    ],
+    "quarto": {
+     "nome": "Duplo Standard",
+     "descricao": "Quarto duplo com ar-condicionado, TV e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer Aeroparque / hotel / Aeroparque",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroparque Jorge Newbery e o hotel no centro de Buenos Aires.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour em Buenos Aires",
+     "quando": "Junto com o transfer de chegada ou saída",
+     "descricao": "Passeio regular pelos principais pontos: Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca, Puerto Madero, Recoleta e Palermo.",
+     "info": [
+      "Saída de hotéis da região central"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/33534660/pexels-photo-33534660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32910336/pexels-photo-32910336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33126476/pexels-photo-33126476.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "💃",
+     "nome": "Show Señor Tango com jantar",
+     "quando": "Uma noite a combinar",
+     "descricao": "Jantar e show de tango na Señor Tango, uma das maiores e mais conhecidas casas de tango de Buenos Aires, com transfer de ida e volta.",
+     "info": [
+      "Transfer incluso"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛵",
+     "nome": "Tigre e Delta do Paraná com navegação",
+     "quando": "Meio dia, saída pela manhã (8h45)",
+     "descricao": "Passeio pela Av. del Libertador até Tigre, com tempo livre no Puerto de Frutos e cerca de 1 hora de barco pelo Delta do Paraná.",
+     "info": [
+      "Duração de cerca de 4 horas",
+      "Alimentação não inclusa"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.154,54",
+     "por": "7.647,45",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.154,54."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 543,64 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.154,54",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 2,
+        "valor": "4.077,27",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 3,
+        "valor": "2.718,18",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 4,
+        "valor": "2.038,63",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 5,
+        "valor": "1.630,91",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 6,
+        "valor": "1.359,09",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 7,
+        "valor": "1.164,93",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 8,
+        "valor": "1.019,32",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 9,
+        "valor": "906,06",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 10,
+        "valor": "815,45",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 11,
+        "valor": "741,32",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 12,
+        "valor": "679,54",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 13,
+        "valor": "627,27",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 14,
+        "valor": "582,47",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 15,
+        "valor": "543,64",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.359,09 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.154,54",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 2,
+        "valor": "4.077,27",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 3,
+        "valor": "2.718,18",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 4,
+        "valor": "2.038,63",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 5,
+        "valor": "1.630,91",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 6,
+        "valor": "1.359,09",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.359,09 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.154,54",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 2,
+        "valor": "4.077,27",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 3,
+        "valor": "2.718,18",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 4,
+        "valor": "2.038,63",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 5,
+        "valor": "1.630,91",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       },
+       {
+        "n": 6,
+        "valor": "1.359,09",
+        "obs": "sem acréscimo",
+        "total": "8.154,54"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 309,
+   "inicial": false,
+   "grupo": "ana-buenos-aires-fevereiro-2027",
+   "comparar": true,
+   "internacional": true,
+   "opcao": 1,
+   "opcaoNome": "22 a 26/02 · voo direto · pacote completo"
+  },
+  {
+   "slug": "ana-buenos-aires-city-tour-tango-el-aljibe-22-a-26-fev",
+   "destino": "Buenos Aires",
+   "titulo": "Buenos Aires com city tour e show de tango El Aljibe",
+   "chamada": "Quatro noites na Recoleta com café da manhã, voo direto da LATAM, transfer, city tour e jantar com show de tango e folclore no El Aljibe, em San Telmo.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "39485112",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 5,
+   "noites": 4,
+   "ida": "2027-02-22",
+   "volta": "2027-02-26",
+   "idaTxt": "seg, 22 de fev",
+   "voltaTxt": "sex, 26 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, voo direto de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Aura Hotel Recoleta, quarto Duplo Standard (café da manhã buffet)"
+    ],
+    [
+     "🚐",
+     "Transfer Aeroparque / hotel / Aeroparque"
+    ],
+    [
+     "🏛️",
+     "City tour em Buenos Aires"
+    ],
+    [
+     "💃",
+     "Jantar com show de tango e folclore no El Aljibe"
+    ]
+   ],
+   "pix": "7.799,52",
+   "parcelas": 15,
+   "parcela": "555,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTMyMjd8MNf3sWEXIh5AZdR687kWRbA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 22 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h45",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/02",
+        "hora": "07:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "22/02",
+        "hora": "09:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8128",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 26 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "26/02",
+        "hora": "10:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "26/02",
+        "hora": "11:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 8129",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Aura Hotel Recoleta (ex Embajador)",
+    "regime": "Café da manhã (buffet)",
+    "noites": 4,
+    "checkin": "22/02 (15h)",
+    "checkout": "26/02 (11h)",
+    "tarifa": "Reembolsável até 18/02/2027",
+    "destaque": "📍 Entre a Recoleta e o centro, perto da Av. 9 de Julio",
+    "endereco": "Carlos Pellegrini, 1185 · Buenos Aires",
+    "mapa": "Aura Hotel Recoleta, Carlos Pellegrini 1185, Buenos Aires",
+    "descricao": "Hotel de design contemporâneo com quartos claros e confortáveis, recepção 24h, restaurante, bar e Wi-Fi. Fica bem localizado pra andar a pé pela Recoleta, Retiro e o centro.",
+    "refeicoes": "Café da manhã tipo buffet incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/53517/Property/5690532.jpeg",
+     "https://media.omnibees.com/Images/53517/Property/5688435.jpeg",
+     "https://media.omnibees.com/Images/53517/Property/5688436.jpeg"
+    ],
+    "quarto": {
+     "nome": "Duplo Standard",
+     "descricao": "Quarto duplo com ar-condicionado, TV e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer Aeroparque / hotel / Aeroparque",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroparque Jorge Newbery e o hotel no centro de Buenos Aires.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour em Buenos Aires",
+     "quando": "Junto com o transfer de chegada ou saída",
+     "descricao": "Passeio regular pelos principais pontos: Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca, Puerto Madero, Recoleta e Palermo.",
+     "info": [
+      "Saída de hotéis da região central"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/33534660/pexels-photo-33534660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32910336/pexels-photo-32910336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33126476/pexels-photo-33126476.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "💃",
+     "nome": "Show de tango e folclore El Aljibe com jantar",
+     "quando": "Uma noite a combinar",
+     "descricao": "Noite em San Telmo com jantar a partir das 19h e show de tango e folclore a partir das 20h15, com transfer desde o hotel.",
+     "info": [
+      "Transfer incluso",
+      "Duração de cerca de 2h30"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.317,43",
+     "por": "7.799,52",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.317,43."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 554,50 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.317,43",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 2,
+        "valor": "4.158,72",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 3,
+        "valor": "2.772,48",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 4,
+        "valor": "2.079,36",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 5,
+        "valor": "1.663,49",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 6,
+        "valor": "1.386,24",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 7,
+        "valor": "1.188,20",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 8,
+        "valor": "1.039,68",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 9,
+        "valor": "924,16",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 10,
+        "valor": "831,74",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 11,
+        "valor": "756,13",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 12,
+        "valor": "693,12",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 13,
+        "valor": "639,80",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 14,
+        "valor": "594,10",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 15,
+        "valor": "554,50",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.386,24 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.317,43",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 2,
+        "valor": "4.158,72",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 3,
+        "valor": "2.772,48",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 4,
+        "valor": "2.079,36",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 5,
+        "valor": "1.663,49",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 6,
+        "valor": "1.386,24",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.386,24 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.317,43",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 2,
+        "valor": "4.158,72",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 3,
+        "valor": "2.772,48",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 4,
+        "valor": "2.079,36",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 5,
+        "valor": "1.663,49",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       },
+       {
+        "n": 6,
+        "valor": "1.386,24",
+        "obs": "sem acréscimo",
+        "total": "8.317,43"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 310,
+   "inicial": false,
+   "grupo": "ana-buenos-aires-fevereiro-2027",
+   "comparar": true,
+   "internacional": true,
+   "opcao": 2,
+   "opcaoNome": "22 a 26/02 · voo direto · sem Delta e Tigre"
+  },
+  {
+   "slug": "ana-buenos-aires-tango-tigre-delta-18-a-22-fev",
+   "destino": "Buenos Aires",
+   "titulo": "Buenos Aires com city tour, Señor Tango e Tigre com Delta",
+   "chamada": "Quatro noites na Recoleta com café da manhã, voos LATAM (ida com conexão em São Paulo e volta direta), transfer, city tour, jantar com show na Señor Tango e passeio de barco pelo Delta do Tigre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "39485112",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 5,
+   "noites": 4,
+   "ida": "2027-02-18",
+   "volta": "2027-02-22",
+   "idaTxt": "qui, 18 de fev",
+   "voltaTxt": "seg, 22 de fev",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, ida com conexão em São Paulo e volta direta)"
+    ],
+    [
+     "🏨",
+     "Aura Hotel Recoleta, quarto Duplo Standard (café da manhã buffet)"
+    ],
+    [
+     "🚐",
+     "Transfer Aeroparque / hotel / Aeroparque"
+    ],
+    [
+     "🏛️",
+     "City tour em Buenos Aires"
+    ],
+    [
+     "💃",
+     "Jantar com show na Señor Tango"
+    ],
+    [
+     "⛵",
+     "Tigre e Delta do Paraná com navegação"
+    ]
+   ],
+   "pix": "8.314,76",
+   "parcelas": 15,
+   "parcela": "592,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTMyMzN8MMXBvyS-vjoRR7u0fRgGVaM",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 18 de fev",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h25",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "18/02",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "18/02",
+        "hora": "12:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4597",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "18/02",
+        "hora": "15:35",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "18/02",
+        "hora": "18:30",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8062",
+       "duracao": "2h55"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h40 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 22 de fev",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/02",
+        "hora": "10:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "22/02",
+        "hora": "11:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 8129",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Aura Hotel Recoleta (ex Embajador)",
+    "regime": "Café da manhã (buffet)",
+    "noites": 4,
+    "checkin": "18/02 (15h)",
+    "checkout": "22/02 (11h)",
+    "tarifa": "Reembolsável até 14/02/2027",
+    "destaque": "📍 Entre a Recoleta e o centro, perto da Av. 9 de Julio",
+    "endereco": "Carlos Pellegrini, 1185 · Buenos Aires",
+    "mapa": "Aura Hotel Recoleta, Carlos Pellegrini 1185, Buenos Aires",
+    "descricao": "Hotel de design contemporâneo com quartos claros e confortáveis, recepção 24h, restaurante, bar e Wi-Fi. Fica bem localizado pra andar a pé pela Recoleta, Retiro e o centro.",
+    "refeicoes": "Café da manhã tipo buffet incluso",
+    "fotos": [
+     "https://media.omnibees.com/Images/53517/Property/5690532.jpeg",
+     "https://media.omnibees.com/Images/53517/Property/5688435.jpeg",
+     "https://media.omnibees.com/Images/53517/Property/5688436.jpeg"
+    ],
+    "quarto": {
+     "nome": "Duplo Standard",
+     "descricao": "Quarto duplo com ar-condicionado, TV e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer Aeroparque / hotel / Aeroparque",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroparque Jorge Newbery e o hotel no centro de Buenos Aires.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour em Buenos Aires",
+     "quando": "Junto com o transfer de chegada ou saída",
+     "descricao": "Passeio regular pelos principais pontos: Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca, Puerto Madero, Recoleta e Palermo.",
+     "info": [
+      "Saída de hotéis da região central"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/33534660/pexels-photo-33534660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32910336/pexels-photo-32910336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33126476/pexels-photo-33126476.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "💃",
+     "nome": "Show Señor Tango com jantar",
+     "quando": "Uma noite a combinar",
+     "descricao": "Jantar e show de tango na Señor Tango, uma das maiores e mais conhecidas casas de tango de Buenos Aires, com transfer de ida e volta.",
+     "info": [
+      "Transfer incluso"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛵",
+     "nome": "Tigre e Delta do Paraná com navegação",
+     "quando": "Meio dia, saída pela manhã (8h45)",
+     "descricao": "Passeio pela Av. del Libertador até Tigre, com tempo livre no Puerto de Frutos e cerca de 1 hora de barco pelo Delta do Paraná.",
+     "info": [
+      "Duração de cerca de 4 horas",
+      "Alimentação não inclusa"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.869,38",
+     "por": "8.314,76",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.869,38."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 591,29 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.869,38",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 2,
+        "valor": "4.434,69",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 3,
+        "valor": "2.956,46",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 4,
+        "valor": "2.217,34",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 5,
+        "valor": "1.773,88",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 6,
+        "valor": "1.478,23",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 7,
+        "valor": "1.267,05",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 8,
+        "valor": "1.108,67",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 9,
+        "valor": "985,49",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 10,
+        "valor": "886,94",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 11,
+        "valor": "806,31",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 12,
+        "valor": "739,11",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 13,
+        "valor": "682,26",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 14,
+        "valor": "633,53",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 15,
+        "valor": "591,29",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.478,23 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.869,38",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 2,
+        "valor": "4.434,69",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 3,
+        "valor": "2.956,46",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 4,
+        "valor": "2.217,34",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 5,
+        "valor": "1.773,88",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 6,
+        "valor": "1.478,23",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.478,23 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.869,38",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 2,
+        "valor": "4.434,69",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 3,
+        "valor": "2.956,46",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 4,
+        "valor": "2.217,34",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 5,
+        "valor": "1.773,88",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       },
+       {
+        "n": 6,
+        "valor": "1.478,23",
+        "obs": "sem acréscimo",
+        "total": "8.869,38"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 311,
+   "inicial": false,
+   "grupo": "ana-buenos-aires-fevereiro-2027",
+   "comparar": true,
+   "internacional": true,
+   "opcao": 3,
+   "opcaoNome": "18 a 22/02 · ida com conexão · pacote completo"
   }
  ],
  "campanhas": [
