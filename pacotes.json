@@ -86730,6 +86730,490 @@
    },
    "cod": 299,
    "pessoasTxt": "2 adultos + 2 crianças (12 anos)"
+  },
+  {
+   "slug": "porto-seguro-trancoso-arraial-orquideas-familia-14-a-21-jan",
+   "destino": "Porto Seguro",
+   "titulo": "Bahia 3 em 1 em família no Orquídeas Praia Hotel: Porto Seguro + Trancoso + Arraial d'Ajuda",
+   "chamada": "Sete noites no Orquídeas Praia Hotel, a 500 m da Praia de Taperapuã, com café da manhã, transfer, city tour com praia, Trancoso e Arraial d'Ajuda. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": false,
+   "pessoas": 4,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-14",
+   "volta": "2027-01-21",
+   "idaTxt": "qui, 14 de jan",
+   "voltaTxt": "qui, 21 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Orquídeas Praia Hotel, a 500 m da Praia de Taperapuã, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto GRÁTIS"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌊",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "10.593,45",
+   "parcelas": 15,
+   "parcela": "757,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-26",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTIxOTZ8MNTizo2qkXLryYLpfDPgFnM",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 14 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 7h15",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/01",
+        "hora": "10:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "14/01",
+        "hora": "11:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3155",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "14/01",
+        "hora": "15:15",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "14/01",
+        "hora": "17:15",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "LA 4704",
+       "duracao": "2h"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h40 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qui, 21 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h25",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "21/01",
+        "hora": "04:50",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "21/01",
+        "hora": "06:50",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3365",
+       "duracao": "2h"
+      },
+      {
+       "saida": {
+        "data": "21/01",
+        "hora": "10:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "21/01",
+        "hora": "12:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3218",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h40 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Orquídeas Praia Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "14/01 (14h)",
+    "checkout": "21/01 (12h)",
+    "destaque": "O hotel mais novo de Porto Seguro, a 500 m da Praia de Taperapuã",
+    "endereco": "Rua das Azaleias, 09 · Village 1, Porto Seguro (BA)",
+    "mapa": "Orquídeas Praia Hotel, Rua das Azaleias 09, Porto Seguro",
+    "descricao": "O hotel mais novo de Porto Seguro, a 500 metros da Praia de Taperapuã, perto do Axé Moi e do Tôa Tôa. Tem piscina ao ar livre com área para crianças, bar na piscina, restaurante, sauna, jardim, recepção 24 horas, estacionamento grátis e Wi-Fi. Buffet de café da manhã todos os dias.",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "CAFÉ DA MANHÃ incluído",
+     "resumo": "Buffet de café da manhã todos os dias. Almoço e jantar ficam livres pra aproveitar as barracas de praia e os restaurantes.",
+     "inclui": [
+      "Buffet de café da manhã todos os dias",
+      "Wi-Fi",
+      "Uso da piscina, sauna e área kids da piscina"
+     ],
+     "naoInclui": [
+      "Almoço e jantar",
+      "Bebidas e consumo no bar da piscina"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/10328/Property/613126.jpg",
+     "https://media.omnibees.com/Images/10328/Property/613134.jpg",
+     "https://media.omnibees.com/Images/10328/Property/529766.jpeg",
+     "https://media.omnibees.com/Images/10328/Property/1251216.jpg",
+     "https://media.omnibees.com/Images/10328/Property/529767.jpeg",
+     "https://media.omnibees.com/Images/10328/Property/529765.jpeg",
+     "https://media.omnibees.com/Images/10328/Property/1227648.jpg",
+     "https://media.omnibees.com/Images/10328/Property/1227642.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard (2 adultos + 2 crianças)",
+     "descricao": "Apartamento com ar-condicionado, TV de tela plana, guarda-roupa, Wi-Fi e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV de tela plana",
+      "Wi-Fi grátis",
+      "Guarda-roupa",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/10328/Property/529772.jpeg",
+      "https://media.omnibees.com/Images/10328/Property/1227633.jpg",
+      "https://media.omnibees.com/Images/10328/Property/1227632.jpg",
+      "https://media.omnibees.com/Images/10328/Property/1227640.jpg"
+     ]
+    },
+    "tarifa": "Reembolsável até 06/01/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "15/01, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (5/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/29788767/pexels-photo-29788767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14911611/pexels-photo-14911611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30614479/pexels-photo-30614479.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/6134356/pexels-photo-6134356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742001/pexels-photo-35742001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742007/pexels-photo-35742007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "11.345,56",
+     "por": "10.593,45",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 11.345,56."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 756,37 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.345,56",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 2,
+        "valor": "5.672,78",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 3,
+        "valor": "3.781,85",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 4,
+        "valor": "2.836,39",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 5,
+        "valor": "2.269,11",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 6,
+        "valor": "1.890,93",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 7,
+        "valor": "1.620,79",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 8,
+        "valor": "1.418,19",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 9,
+        "valor": "1.260,62",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 10,
+        "valor": "1.134,56",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 11,
+        "valor": "1.031,41",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 12,
+        "valor": "945,46",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 13,
+        "valor": "872,74",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 14,
+        "valor": "810,40",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 15,
+        "valor": "756,37",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.890,93 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.345,56",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 2,
+        "valor": "5.672,78",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 3,
+        "valor": "3.781,85",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 4,
+        "valor": "2.836,39",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 5,
+        "valor": "2.269,11",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 6,
+        "valor": "1.890,93",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.890,93 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "11.345,56",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 2,
+        "valor": "5.672,78",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 3,
+        "valor": "3.781,85",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 4,
+        "valor": "2.836,39",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 5,
+        "valor": "2.269,11",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       },
+       {
+        "n": 6,
+        "valor": "1.890,93",
+        "obs": "sem acréscimo",
+        "total": "11.345,56"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 300,
+   "pessoasTxt": "2 adultos + 2 crianças (12 anos)"
   }
  ],
  "campanhas": [
