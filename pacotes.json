@@ -89475,6 +89475,1362 @@
     ]
    },
    "cod": 305
+  },
+  {
+   "slug": "andressa-maceio-verano-pajucara-maragogi-milagres-17-a-22-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió no Verano Pajuçara com Maragogi e São Miguel dos Milagres",
+   "chamada": "Cinco noites em Pajuçara com café da manhã, transfer, city tour com Praia do Francês e passeios a Maragogi e São Miguel dos Milagres.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 6,
+   "noites": 5,
+   "ida": "2027-01-17",
+   "volta": "2027-01-22",
+   "idaTxt": "dom, 17 de jan",
+   "voltaTxt": "sex, 22 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Verano Pajuçara by Tropicalis, quarto Econômico casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City Tour panorâmico com Praia do Francês"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ]
+   ],
+   "pix": "11.260,08",
+   "parcelas": 15,
+   "parcela": "806,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTMyNDh8MI4mHi7fGpXxAxib0OudAow",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 17 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Salvador) · 8h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "07:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "09:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h30"
+      },
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "11:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1628",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "15:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "16:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Congonhas",
+      "Espera de 1h15 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 22 de jan",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "12:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "15:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1669",
+       "duracao": "3h05"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1238",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Verano Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 5,
+    "checkin": "17/01 (14h)",
+    "checkout": "22/01 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🏖️ Em Pajuçara, perto das piscinas naturais · piscina na cobertura",
+    "endereco": "Rua Jangadeiros Alagoanos, 1071 · Pajuçara, Maceió (AL)",
+    "descricao": "Hotel em Pajuçara, a poucos passos da praia e das famosas piscinas naturais, com piscina e terraço na cobertura com vista para a cidade e café da manhã com sabores regionais.",
+    "fotos": [
+     "https://media.omnibees.com/Images/10894/Property/1520842.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337284.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337287.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337286.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337306.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1329520.jpg"
+    ],
+    "quarto": {
+     "nome": "Econômico (cama de casal)",
+     "descricao": "Quarto com cama de casal, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337315.jpg",
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337335.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City Tour panorâmico com Praia do Francês",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pela orla de Maceió e tarde na Praia do Francês, no litoral sul.",
+     "info": []
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto 18/01 · melhor maré: 20 ou 21/01",
+     "descricao": "O \"Caribe brasileiro\": as famosas piscinas naturais de águas cristalinas e as praias de Maragogi.",
+     "info": [
+      "O passeio de lancha às piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 19/01",
+     "descricao": "Passeio pelo litoral norte de Alagoas, na Rota Ecológica dos Milagres: praias calmas, coqueirais e piscinas naturais.",
+     "info": [
+      "O banho nas piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 20/01 (0,4 m às 8h08) e 21/01 (0,2 m às 9h01)",
+     "descricao": "No dia previsto pra Maragogi (18/01) a maré baixa fica em 0,6 m às 6h04, cedo demais pro passeio. Dá pra pedir ao receptivo pra trocar Maragogi pra 20 ou 21/01; o dia 19/01 (0,5 m às 7h14) serve pra Milagres.",
+     "info": [
+      "Fonte: tábua de marés de Paripueira 2027"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "12.088,84",
+     "por": "11.260,08",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 12.088,84."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 805,92 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.088,84",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 2,
+        "valor": "6.044,42",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 3,
+        "valor": "4.029,61",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 4,
+        "valor": "3.022,21",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 5,
+        "valor": "2.417,77",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 6,
+        "valor": "2.014,81",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 7,
+        "valor": "1.726,98",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 8,
+        "valor": "1.511,11",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 9,
+        "valor": "1.343,20",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 10,
+        "valor": "1.208,88",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 11,
+        "valor": "1.098,99",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 12,
+        "valor": "1.007,40",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 13,
+        "valor": "929,91",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 14,
+        "valor": "863,49",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 15,
+        "valor": "805,92",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.014,81 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.088,84",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 2,
+        "valor": "6.044,42",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 3,
+        "valor": "4.029,61",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 4,
+        "valor": "3.022,21",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 5,
+        "valor": "2.417,77",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 6,
+        "valor": "2.014,81",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.014,81 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.088,84",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 2,
+        "valor": "6.044,42",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 3,
+        "valor": "4.029,61",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 4,
+        "valor": "3.022,21",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 5,
+        "valor": "2.417,77",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       },
+       {
+        "n": 6,
+        "valor": "2.014,81",
+        "obs": "sem acréscimo",
+        "total": "12.088,84"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 306,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 1,
+   "opcaoNome": "Verano Pajuçara + Maragogi e Milagres"
+  },
+  {
+   "slug": "andressa-japaratinga-lounge-resort-all-inclusive-17-a-22-jan",
+   "destino": "Japaratinga",
+   "titulo": "Japaratinga Lounge Resort All Inclusive Premium, no litoral norte de Alagoas",
+   "chamada": "Cinco noites All Inclusive Premium num resort de 87 mil m² pertinho de Maragogi, com transfer do aeroporto de Maceió.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "30016705",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 6,
+   "noites": 5,
+   "ida": "2027-01-17",
+   "volta": "2027-01-22",
+   "idaTxt": "dom, 17 de jan",
+   "voltaTxt": "sex, 22 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Japaratinga Lounge Resort, apto Smart"
+    ],
+    [
+     "🍹",
+     "All Inclusive Premium: refeições, petiscos e bebidas inclusas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Maceió / resort / aeroporto"
+    ]
+   ],
+   "pix": "23.525,78",
+   "parcelas": 15,
+   "parcela": "1.686,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTMyNTJ8MFJKpZEUZzFm5i1UleelKwA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 17 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Salvador) · 8h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "07:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "09:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h30"
+      },
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "11:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1628",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "15:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "16:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Congonhas",
+      "Espera de 1h15 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 22 de jan",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "12:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "15:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1669",
+       "duracao": "3h05"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1238",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Japaratinga Lounge Resort",
+    "regime": "All Inclusive Premium",
+    "noites": 5,
+    "checkin": "17/01 (15h)",
+    "checkout": "22/01 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🍹 All Inclusive Premium no litoral norte de Alagoas",
+    "endereco": "Japaratinga (AL), a cerca de 120 km do aeroporto de Maceió",
+    "mapa": "Japaratinga Lounge Resort, Japaratinga, Alagoas",
+    "descricao": "Resort de 87 mil m² numa área ainda pouco explorada do litoral alagoano, com prainhas, piscina de correnteza, quadras, salão de jogos, pub, academia e programação de lazer e shows. O All Inclusive Premium tem 6 pontos de consumo, com cardápios assinados por chefs da região. SPA e náutica são pagos à parte.",
+    "refeicoes": "Todas as refeições, petiscos, lanches e bebidas alcoólicas e não alcoólicas inclusos",
+    "fotos": [
+     "https://media.omnibees.com/Images/8259/Property/5545690.jpeg",
+     "https://media.omnibees.com/Images/8259/Property/5545680.jpeg",
+     "https://media.omnibees.com/Images/8259/Property/5545620.jpeg"
+    ],
+    "quarto": {
+     "nome": "Smart",
+     "descricao": "Apartamento para o casal, com ar-condicionado, TV e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Maceió / resort / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o resort em Japaratinga, no litoral norte, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "25.277,77",
+     "por": "23.525,78",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 25.277,77."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.685,18 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "25.277,77",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 2,
+        "valor": "12.638,89",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 3,
+        "valor": "8.425,92",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 4,
+        "valor": "6.319,44",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 5,
+        "valor": "5.055,55",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 6,
+        "valor": "4.212,96",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 7,
+        "valor": "3.611,11",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 8,
+        "valor": "3.159,72",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 9,
+        "valor": "2.808,64",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 10,
+        "valor": "2.527,78",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 11,
+        "valor": "2.297,98",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 12,
+        "valor": "2.106,48",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 13,
+        "valor": "1.944,44",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 14,
+        "valor": "1.805,56",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 15,
+        "valor": "1.685,18",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 4.212,96 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "25.277,77",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 2,
+        "valor": "12.638,89",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 3,
+        "valor": "8.425,92",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 4,
+        "valor": "6.319,44",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 5,
+        "valor": "5.055,55",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 6,
+        "valor": "4.212,96",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 4.212,96 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "25.277,77",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 2,
+        "valor": "12.638,89",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 3,
+        "valor": "8.425,92",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 4,
+        "valor": "6.319,44",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 5,
+        "valor": "5.055,55",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       },
+       {
+        "n": 6,
+        "valor": "4.212,96",
+        "obs": "sem acréscimo",
+        "total": "25.277,77"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 307,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 2,
+   "opcaoNome": "Japaratinga Lounge Resort All Inclusive"
+  },
+  {
+   "slug": "andressa-maceio-mar-resort-all-inclusive-ipioca-maragogi-17-a-22-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió Mar Resort All Inclusive, na Praia de Ipioca, com passeio a Maragogi",
+   "chamada": "Cinco noites All Inclusive na Praia de Ipioca, no litoral norte de Maceió, com transfer e passeio a Maragogi.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 6,
+   "noites": 5,
+   "ida": "2027-01-17",
+   "volta": "2027-01-22",
+   "idaTxt": "dom, 17 de jan",
+   "voltaTxt": "sex, 22 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Maceió Mar Resort, na Praia de Ipioca, apto Superior"
+    ],
+    [
+     "🍹",
+     "All Inclusive: refeições e bebidas inclusas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ]
+   ],
+   "pix": "20.546,05",
+   "parcelas": 15,
+   "parcela": "1.472,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTMyNTZ8MLfA63_OVhPcqNmsLhstf9I",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 17 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Salvador) · 8h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "07:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "09:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h30"
+      },
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "11:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1628",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "17/01",
+        "hora": "15:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "17/01",
+        "hora": "16:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Congonhas",
+      "Espera de 1h15 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 22 de jan",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h05",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "12:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "15:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "G3 1669",
+       "duracao": "3h05"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "17:10",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "18:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1238",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Maceió Mar Resort All Inclusive",
+    "regime": "All Inclusive",
+    "noites": 5,
+    "checkin": "17/01 (14h)",
+    "checkout": "22/01 (12h)",
+    "tarifa": "Reembolsável até 02/01/2027",
+    "destaque": "🍹 All Inclusive de frente pro mar em Ipioca",
+    "endereco": "Av. General Luiz de França Albuquerque, km 25 · Ipioca, Maceió (AL)",
+    "mapa": "Maceió Mar Resort All Inclusive, Ipioca, Maceió",
+    "descricao": "Resort All Inclusive na Praia de Ipioca, no litoral norte de Maceió, com estrutura de lazer pé na areia, piscinas e restaurantes.",
+    "refeicoes": "All Inclusive (pensão completa com bebidas)",
+    "fotos": [
+     "https://media.omnibees.com/Images/18516/Property/5380042.jpeg",
+     "https://media.omnibees.com/Images/18516/Property/1345161.jpg",
+     "https://media.omnibees.com/Images/18516/Property/1282514.jpg"
+    ],
+    "quarto": {
+     "nome": "Superior (1 cama de casal e 1 de solteiro)",
+     "descricao": "Apartamento com cama de casal e de solteiro, ar-condicionado e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o resort em Ipioca, na ida e na volta.",
+     "info": [
+      "Serviço regular"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Previsto 20/01 (0,4 m às 8h08, boa maré)",
+     "descricao": "O \"Caribe brasileiro\": as famosas piscinas naturais de águas cristalinas e as praias de Maragogi.",
+     "info": [
+      "O passeio de lancha às piscinas naturais depende da maré"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "22.073,76",
+     "por": "20.546,05",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 22.073,76."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.471,58 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.073,76",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 2,
+        "valor": "11.036,88",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 3,
+        "valor": "7.357,92",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 4,
+        "valor": "5.518,44",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 5,
+        "valor": "4.414,75",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 6,
+        "valor": "3.678,96",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 7,
+        "valor": "3.153,39",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 8,
+        "valor": "2.759,22",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 9,
+        "valor": "2.452,64",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 10,
+        "valor": "2.207,38",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 11,
+        "valor": "2.006,71",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 12,
+        "valor": "1.839,48",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 13,
+        "valor": "1.697,98",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 14,
+        "valor": "1.576,70",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 15,
+        "valor": "1.471,58",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.678,96 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.073,76",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 2,
+        "valor": "11.036,88",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 3,
+        "valor": "7.357,92",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 4,
+        "valor": "5.518,44",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 5,
+        "valor": "4.414,75",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 6,
+        "valor": "3.678,96",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.678,96 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.073,76",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 2,
+        "valor": "11.036,88",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 3,
+        "valor": "7.357,92",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 4,
+        "valor": "5.518,44",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 5,
+        "valor": "4.414,75",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       },
+       {
+        "n": 6,
+        "valor": "3.678,96",
+        "obs": "sem acréscimo",
+        "total": "22.073,76"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 308,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 3,
+   "opcaoNome": "Maceió Mar Resort All Inclusive + Maragogi"
   }
  ],
  "campanhas": [
