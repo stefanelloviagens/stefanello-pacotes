@@ -100151,14 +100151,18 @@
     "regimeDetalhe": {
      "ai": true,
      "titulo": "ALL INCLUSIVE: comida, bebida e lanches à vontade",
-     "resumo": "Tudo que é servido nos seis restaurantes e cinco bares do resort já está pago, sem precisar de reserva.",
+     "resumo": "Tudo que é servido nos seis restaurantes e cinco bares e lounges do resort já está pago, o dia inteiro, sem precisar de reserva.",
      "inclui": [
-      "Café da manhã, almoço e jantar",
+      "Café da manhã, almoço e jantar nos 6 restaurantes",
       "Lanches ao longo do dia",
-      "Bebidas nos bares e lounges do resort"
+      "Bebidas com e sem álcool nos 5 bares e lounges",
+      "Piscinas (inclusive só para adultos), academia e programação de atividades"
      ],
      "naoInclui": [
-      "Passeios fora do resort"
+      "Passeios fora do resort",
+      "Spa e massagens",
+      "Bebidas e serviços premium cobrados à parte pelo hotel (confirmar no check-in)",
+      "Gorjetas (opcionais)"
      ]
     },
     "fotos": [
@@ -100185,6 +100189,9 @@
      "descricao": "Traslado regular entre o Aeroporto de Cancún e o hotel na Zona Hoteleira.",
      "info": [
       "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A3258CE4D95F45A555D96B0829EC1FBE.jpg"
      ]
     },
     {
@@ -100419,8 +100426,8 @@
    "fotoOg": "https://photos.hotelbeds.com/giata/xl/00/008387/008387a_hb_s_016.jpg",
    "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
    "comparar": true,
-   "opcaoNome": "CANCÚN · 7 noites All Inclusive (15 a 22/03)",
-   "opcao": 2
+   "opcaoNome": "CANCÚN · 7 noites ALL INCLUSIVE (15 a 22/03)",
+   "opcao": 3
   },
   {
    "slug": "buzios-pousada-vila-do-mar-passeio-de-barco-4-pessoas-22-a-29-mai",
@@ -100801,6 +100808,449 @@
    "comparar": true,
    "opcaoNome": "BÚZIOS · 7 noites com café da manhã (22 a 29/05)",
    "opcao": 1
+  },
+  {
+   "slug": "cancun-krystal-punta-cancun-cafe-da-manha-4-pessoas-15-a-22-mar",
+   "destino": "Cancún",
+   "titulo": "Cancún no Krystal, em Punta Cancún, com café da manhã",
+   "chamada": "Sete noites no Krystal Cancún, em Punta Cancún, com café da manhã, voos LATAM saindo de Porto Alegre, transfer e seguro viagem.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
+   "foto": "https://media.omnibees.com/Images/4013/Property/2172285.jpg",
+   "img": "",
+   "pessoas": 4,
+   "dias": 9,
+   "noites": 7,
+   "ida": "2027-03-15",
+   "volta": "2027-03-22",
+   "idaTxt": "seg, 15 de mar",
+   "voltaTxt": "seg, 22 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre, conexão em Lima)"
+    ],
+    [
+     "🏨",
+     "Krystal Cancún, 2 quartos King Standard"
+    ],
+    [
+     "☕",
+     "Café da manhã (almoço, jantar e bebidas não inclusos)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🩺",
+     "Seguro viagem internacional"
+    ]
+   ],
+   "pix": "34.238,46",
+   "parcelas": 15,
+   "parcela": "2.434,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-28",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTQ3Mjd8MH-xZWIunSjW1ltPbI5W4KY",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 15 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima · 12h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/03",
+        "hora": "07:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "15/03",
+        "hora": "10:25",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2423",
+       "duracao": "4h55"
+      },
+      {
+       "saida": {
+        "data": "15/03",
+        "hora": "11:50",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "15/03",
+        "hora": "17:35",
+        "iata": "CUN",
+        "cidade": "Cancún",
+        "aeroporto": "Aeroporto Internacional de Cancún"
+       },
+       "voo": "LA 2456",
+       "duracao": "5h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h25 em Lima"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 22 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima · chega 23/03 às 6h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/03",
+        "hora": "16:10",
+        "iata": "CUN",
+        "cidade": "Cancún",
+        "aeroporto": "Aeroporto Internacional de Cancún"
+       },
+       "chegada": {
+        "data": "22/03",
+        "hora": "21:30",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2459",
+       "duracao": "5h20"
+      },
+      {
+       "saida": {
+        "data": "22/03",
+        "hora": "23:55",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "06:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 2422",
+       "duracao": "4h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h25 em Lima"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Krystal Cancún",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "15/03 (15h)",
+    "checkout": "22/03 (12h)",
+    "tarifa": "Reembolsável até 21/02/2027",
+    "destaque": "📍 Em Punta Cancún, perto das baladas, restaurantes e shoppings da Zona Hoteleira",
+    "endereco": "Punta Cancún · Zona Hoteleira, Cancún",
+    "mapa": "Krystal Cancun, Punta Cancun, Cancun",
+    "descricao": "Hotel de frente pro mar do Caribe em Punta Cancún, o centro de diversão da Zona Hoteleira. Tem piscina, spa, academia, restaurantes e bar, e fica pertinho das casas noturnas e restaurantes da região.",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "CAFÉ DA MANHÃ: as outras refeições são por conta",
+     "resumo": "Nesta opção só o café da manhã está incluso. Almoço, jantar e bebidas são pagos à parte, no hotel ou nos restaurantes da região.",
+     "inclui": [
+      "Café da manhã todos os dias",
+      "Wi-Fi",
+      "Piscina e academia do hotel"
+     ],
+     "naoInclui": [
+      "Almoço e jantar",
+      "Bebidas (inclusive no bar da piscina)",
+      "Lanches",
+      "Passeios, spa e massagens"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/4013/Property/2172285.jpg",
+     "https://media.omnibees.com/Images/4013/Property/2172283.jpg",
+     "https://media.omnibees.com/Images/4013/Property/65101.jpg"
+    ],
+    "quarto": {
+     "nome": "2 quartos King Standard",
+     "descricao": "Dois quartos de 32 m² com janelas do chão ao teto, cama king ou duas camas de casal, um para cada casal.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Cofre",
+      "Wi-Fi",
+      "Frigobar",
+      "Secador de cabelo",
+      "TV a cabo"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Cancún e o hotel na Zona Hoteleira, com encontro com o representante no primeiro dia.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A3258CE4D95F45A555D96B0829EC1FBE.jpg"
+     ]
+    },
+    {
+     "tipo": "Seguro",
+     "icone": "🩺",
+     "nome": "Seguro viagem",
+     "quando": "15 a 22/03",
+     "descricao": "Seguro viagem internacional pra todo o período da viagem, para as 4 pessoas.",
+     "info": [
+      "Plano Hero 60"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "36.497,98",
+     "por": "34.238,46",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 36.497,98."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 2.433,20 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "36.497,98",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 2,
+        "valor": "18.248,99",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 3,
+        "valor": "12.165,99",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 4,
+        "valor": "9.124,50",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 5,
+        "valor": "7.299,60",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 6,
+        "valor": "6.083,00",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 7,
+        "valor": "5.214,00",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 8,
+        "valor": "4.562,25",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 9,
+        "valor": "4.055,33",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 10,
+        "valor": "3.649,80",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 11,
+        "valor": "3.318,00",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 12,
+        "valor": "3.041,50",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 13,
+        "valor": "2.807,54",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 14,
+        "valor": "2.607,00",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 15,
+        "valor": "2.433,20",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 6.083,00 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "36.497,98",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 2,
+        "valor": "18.248,99",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 3,
+        "valor": "12.165,99",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 4,
+        "valor": "9.124,50",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 5,
+        "valor": "7.299,60",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 6,
+        "valor": "6.083,00",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 6.083,00 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "36.497,98",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 2,
+        "valor": "18.248,99",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 3,
+        "valor": "12.165,99",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 4,
+        "valor": "9.124,50",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 5,
+        "valor": "7.299,60",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       },
+       {
+        "n": 6,
+        "valor": "6.083,00",
+        "obs": "sem acréscimo",
+        "total": "36.497,98"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 329,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "4 pessoas (2 casais)",
+   "fotoOg": "https://media.omnibees.com/Images/4013/Property/2172285.jpg",
+   "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
+   "comparar": true,
+   "opcaoNome": "CANCÚN · 7 noites com café da manhã (15 a 22/03)",
+   "opcao": 2
   }
  ],
  "campanhas": [
