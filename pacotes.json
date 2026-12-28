@@ -89677,7 +89677,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado entre o Aeroporto de Maceió e o resort em Japaratinga, no litoral norte, na ida e na volta.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     }
    ],
@@ -89899,8 +89899,8 @@
    "inicial": false,
    "grupo": "andressa-maceio-17-a-22-jan-2027",
    "comparar": true,
-   "opcao": 5,
-   "opcaoNome": "Japaratinga Lounge Resort All Inclusive"
+   "opcao": 9,
+   "opcaoNome": "5 NOITES (17 a 22/01) · Japaratinga Lounge Resort All Inclusive"
   },
   {
    "slug": "andressa-maceio-mar-resort-all-inclusive-ipioca-maragogi-17-a-22-jan",
@@ -90107,7 +90107,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado entre o Aeroporto de Maceió e o resort em Ipioca, na ida e na volta.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -90117,6 +90117,7 @@
      "quando": "Previsto 20/01 (0,4 m às 8h08, boa maré)",
      "descricao": "O \"Caribe brasileiro\": as famosas piscinas naturais de águas cristalinas e as praias de Maragogi.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "O passeio de lancha às piscinas naturais depende da maré"
      ],
      "fotos": [
@@ -90346,8 +90347,8 @@
    "inicial": false,
    "grupo": "andressa-maceio-17-a-22-jan-2027",
    "comparar": true,
-   "opcao": 4,
-   "opcaoNome": "Maceió Mar Resort All Inclusive + Maragogi"
+   "opcao": 8,
+   "opcaoNome": "5 NOITES (17 a 22/01) · Maceió Mar Resort All Inclusive + Maragogi"
   },
   {
    "slug": "ana-buenos-aires-tango-tigre-delta-22-a-26-fev",
@@ -90499,7 +90500,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado regular entre o Aeroparque Jorge Newbery e o hotel no centro de Buenos Aires.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -90509,6 +90510,7 @@
      "quando": "Junto com o transfer de chegada ou saída",
      "descricao": "Passeio regular pelos principais pontos: Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca, Puerto Madero, Recoleta e Palermo.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída de hotéis da região central"
      ],
      "fotos": [
@@ -90524,6 +90526,7 @@
      "quando": "Uma noite a combinar",
      "descricao": "Jantar e show de tango na Señor Tango, uma das maiores e mais conhecidas casas de tango de Buenos Aires, com transfer de ida e volta.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Transfer incluso"
      ]
     },
@@ -90534,6 +90537,7 @@
      "quando": "Meio dia, saída pela manhã (8h45)",
      "descricao": "Passeio pela Av. del Libertador até Tigre, com tempo livre no Puerto de Frutos e cerca de 1 hora de barco pelo Delta do Paraná.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Duração de cerca de 4 horas",
       "Alimentação não inclusa"
      ]
@@ -90907,7 +90911,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado regular entre o Aeroparque Jorge Newbery e o hotel no centro de Buenos Aires.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -90917,6 +90921,7 @@
      "quando": "Junto com o transfer de chegada ou saída",
      "descricao": "Passeio regular pelos principais pontos: Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca, Puerto Madero, Recoleta e Palermo.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída de hotéis da região central"
      ],
      "fotos": [
@@ -90932,6 +90937,7 @@
      "quando": "Uma noite a combinar",
      "descricao": "Noite em San Telmo com jantar a partir das 19h e show de tango e folclore a partir das 20h15, com transfer desde o hotel.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Transfer incluso",
       "Duração de cerca de 2h30"
      ]
@@ -91329,7 +91335,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado regular entre o Aeroparque Jorge Newbery e o hotel no centro de Buenos Aires.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -91339,6 +91345,7 @@
      "quando": "Junto com o transfer de chegada ou saída",
      "descricao": "Passeio regular pelos principais pontos: Plaza de Mayo, Casa Rosada, Obelisco, San Telmo, La Boca, Puerto Madero, Recoleta e Palermo.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída de hotéis da região central"
      ],
      "fotos": [
@@ -91354,6 +91361,7 @@
      "quando": "Uma noite a combinar",
      "descricao": "Jantar e show de tango na Señor Tango, uma das maiores e mais conhecidas casas de tango de Buenos Aires, com transfer de ida e volta.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Transfer incluso"
      ]
     },
@@ -91364,6 +91372,7 @@
      "quando": "Meio dia, saída pela manhã (8h45)",
      "descricao": "Passeio pela Av. del Libertador até Tigre, com tempo livre no Puerto de Frutos e cerca de 1 hora de barco pelo Delta do Paraná.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Duração de cerca de 4 horas",
       "Alimentação não inclusa"
      ]
@@ -91804,7 +91813,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -91814,6 +91823,7 @@
      "quando": "Data a combinar com o receptivo (domingo a sexta)",
      "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com mar calmo protegido pelos corais de um lado e ondas do outro.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 7h20, retorno entre 16h30 e 17h"
      ],
      "fotos": [
@@ -91827,6 +91837,7 @@
      "quando": "Previsto 18/01 · melhor maré: 20 ou 21/01",
      "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
       "O catamarã às piscinas naturais é pago à parte e depende da maré"
      ],
@@ -91845,6 +91856,7 @@
      "quando": "Previsto 19/01",
      "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
       "As piscinas naturais de jangada são pagas à parte e dependem da maré"
      ],
@@ -91863,6 +91875,7 @@
      "quando": "Previsto 20/01",
      "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 7h20, chegada ao hotel entre 16h30 e 17h",
       "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
      ],
@@ -92100,7 +92113,7 @@
    "grupo": "andressa-maceio-17-a-22-jan-2027",
    "comparar": true,
    "opcao": 1,
-   "opcaoNome": "Verano Pajuçara + Maragogi, Milagres e Gunga"
+   "opcaoNome": "5 NOITES (17 a 22/01) · Verano Pajuçara + 4 passeios"
   },
   {
    "slug": "andressa-maceio-acqua-suites-pajucara-maragogi-milagres-gunga-17-a-22-jan",
@@ -92310,7 +92323,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -92320,6 +92333,7 @@
      "quando": "Data a combinar com o receptivo (domingo a sexta)",
      "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com mar calmo protegido pelos corais de um lado e ondas do outro.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 7h20, retorno entre 16h30 e 17h"
      ],
      "fotos": [
@@ -92333,6 +92347,7 @@
      "quando": "Previsto 18/01 · melhor maré: 20 ou 21/01",
      "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
       "O catamarã às piscinas naturais é pago à parte e depende da maré"
      ],
@@ -92351,6 +92366,7 @@
      "quando": "Previsto 19/01",
      "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
       "As piscinas naturais de jangada são pagas à parte e dependem da maré"
      ],
@@ -92369,6 +92385,7 @@
      "quando": "Previsto 20/01",
      "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 7h20, chegada ao hotel entre 16h30 e 17h",
       "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
      ],
@@ -92605,8 +92622,8 @@
    "inicial": false,
    "grupo": "andressa-maceio-17-a-22-jan-2027",
    "comparar": true,
-   "opcao": 2,
-   "opcaoNome": "Acqua Suites Pajuçara + Maragogi, Milagres e Gunga"
+   "opcao": 3,
+   "opcaoNome": "5 NOITES (17 a 22/01) · Acqua Suites + 4 passeios"
   },
   {
    "slug": "andressa-ipioca-beach-resort-maragogi-milagres-gunga-17-a-22-jan",
@@ -92816,7 +92833,7 @@
      "quando": "Na chegada e na volta",
      "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
      "info": [
-      "Serviço regular"
+      "Serviço regular, compartilhado"
      ]
     },
     {
@@ -92826,6 +92843,7 @@
      "quando": "Data a combinar com o receptivo (domingo a sexta)",
      "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com mar calmo protegido pelos corais de um lado e ondas do outro.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 7h20, retorno entre 16h30 e 17h"
      ],
      "fotos": [
@@ -92839,6 +92857,7 @@
      "quando": "Previsto 18/01 · melhor maré: 20 ou 21/01",
      "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
       "O catamarã às piscinas naturais é pago à parte e depende da maré"
      ],
@@ -92857,6 +92876,7 @@
      "quando": "Previsto 19/01",
      "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
       "As piscinas naturais de jangada são pagas à parte e dependem da maré"
      ],
@@ -92875,6 +92895,7 @@
      "quando": "Previsto 20/01",
      "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
      "info": [
+      "Passeio compartilhado com outros turistas",
       "Saída do litoral norte, chegada ao hotel no fim da tarde",
       "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
      ],
@@ -93111,8 +93132,2236 @@
    "inicial": false,
    "grupo": "andressa-maceio-17-a-22-jan-2027",
    "comparar": true,
-   "opcao": 3,
-   "opcaoNome": "Ipioca Beach Resort + Maragogi, Milagres e Gunga"
+   "opcao": 6,
+   "opcaoNome": "5 NOITES (17 a 22/01) · Ipioca Beach Resort + 4 passeios"
+  },
+  {
+   "slug": "andressa-maceio-verano-pajucara-7-noites-15-a-22-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió 7 noites no Verano Pajuçara com 5 passeios e Roda Gigante",
+   "chamada": "Sete noites com café da manhã, transfer, Praia do Francês com City Tour, Maragogi, São Miguel dos Milagres, Praia do Gunga, Praia de Ipioca e ingresso da Roda Gigante.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-15",
+   "volta": "2027-01-22",
+   "idaTxt": "sex, 15 de jan",
+   "voltaTxt": "sex, 22 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Verano Pajuçara by Tropicalis, quarto Econômico casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "Praia do Francês + City Tour panorâmico"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ],
+    [
+     "🥥",
+     "Passeio à Praia do Gunga"
+    ],
+    [
+     "🌺",
+     "Passeio à Praia de Ipioca (Hibiscus Beach Club)"
+    ],
+    [
+     "🎡",
+     "Ingresso da Roda Gigante de Maceió"
+    ]
+   ],
+   "pix": "11.741,25",
+   "parcelas": 15,
+   "parcela": "841,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTM0MDl8MFNbKjevxl60BPXLVSef2Js",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 15 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Salvador) · 8h50",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/01",
+        "hora": "07:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "15/01",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "15/01",
+        "hora": "11:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "15/01",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1628",
+       "duracao": "2h25"
+      },
+      {
+       "saida": {
+        "data": "15/01",
+        "hora": "15:05",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "15/01",
+        "hora": "16:15",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h20 em Congonhas",
+      "Espera de 1h20 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 22 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Salvador e Congonhas) · 8h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "12:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "14:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1917",
+       "duracao": "1h10"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "14:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "17:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1635",
+       "duracao": "2h40"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "19:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "21:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1284",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 45min em Salvador",
+      "Espera de 2h em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Verano Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "15/01 (14h)",
+    "checkout": "22/01 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🏖️ Em Pajuçara, perto das piscinas naturais · piscina na cobertura",
+    "endereco": "Rua Jangadeiros Alagoanos, 1071 · Pajuçara, Maceió (AL)",
+    "descricao": "Hotel em Pajuçara, a poucos passos da praia e das famosas piscinas naturais, com piscina e terraço na cobertura com vista para a cidade e café da manhã com sabores regionais.",
+    "fotos": [
+     "https://media.omnibees.com/Images/10894/Property/1520842.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337284.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337287.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337286.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337306.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1329520.jpg"
+    ],
+    "quarto": {
+     "nome": "Econômico (cama de casal)",
+     "descricao": "Quarto com cama de casal, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337315.jpg",
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337335.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/1F7D01C91BFEB29F44215750880F11F7.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "Praia do Francês + City Tour panorâmico",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com piscina natural protegida pelos corais de um lado e ondas do outro.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, retorno entre 16h30 e 17h"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A66B809707D70D835A1011C556CD5108.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Data a combinar · melhor maré: 20/01 ou 21/01",
+     "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "O catamarã às piscinas naturais é pago à parte e depende da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/70E92E59A06E170373F31F86B0D7676A.jpg",
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 19/01",
+     "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "As piscinas naturais de jangada são pagas à parte e dependem da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/5E074AAD94DDC8E46516174EBA3765CD.jpeg",
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🥥",
+     "nome": "Praia do Gunga",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, chegada ao hotel entre 16h30 e 17h",
+      "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/AF0990E021DD6DD068ED57B3CF6F72C9.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌺",
+     "nome": "Praia de Ipioca (Hibiscus Beach Club)",
+     "quando": "Previsto 21/01",
+     "descricao": "Praia tranquila de águas mornas e cristalinas no litoral norte, com o dia no Hibiscus Beach Club: DJ, música ao vivo, piscina e almoço à la carte.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Day-use do beach club pago no local: cerca de R$ 100 por pessoa"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/C984774FFDB1A4650EBC8E92BC962373.jpg"
+     ]
+    },
+    {
+     "tipo": "Ingresso",
+     "icone": "🎡",
+     "nome": "Roda Gigante de Maceió",
+     "quando": "Quando quiserem (14h às 22h, fechada às quartas)",
+     "descricao": "Ingresso pra roda gigante na orla de Pajuçara, com cabines fechadas e climatizadas e vista do mar e da cidade.",
+     "info": [
+      "Só o ingresso, sem transfer"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 20/01 (0,4 m às 8h08) e 21/01 (0,2 m às 9h01)",
+     "descricao": "No dia 22/01 o voo de volta sai às 12h50, então Maragogi fica melhor no dia 20 ou 21/01. O Gunga e o City Tour não dependem de maré.",
+     "info": [
+      "Fonte: tábua de marés de Paripueira 2027"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "12.605,92",
+     "por": "11.741,25",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 12.605,92."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 840,39 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.605,92",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 2,
+        "valor": "6.302,96",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 3,
+        "valor": "4.201,97",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 4,
+        "valor": "3.151,48",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 5,
+        "valor": "2.521,18",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 6,
+        "valor": "2.100,99",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 7,
+        "valor": "1.800,85",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 8,
+        "valor": "1.575,74",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 9,
+        "valor": "1.400,66",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 10,
+        "valor": "1.260,59",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 11,
+        "valor": "1.145,99",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 12,
+        "valor": "1.050,49",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 13,
+        "valor": "969,69",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 14,
+        "valor": "900,42",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 15,
+        "valor": "840,39",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.100,99 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.605,92",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 2,
+        "valor": "6.302,96",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 3,
+        "valor": "4.201,97",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 4,
+        "valor": "3.151,48",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 5,
+        "valor": "2.521,18",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 6,
+        "valor": "2.100,99",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.100,99 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "12.605,92",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 2,
+        "valor": "6.302,96",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 3,
+        "valor": "4.201,97",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 4,
+        "valor": "3.151,48",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 5,
+        "valor": "2.521,18",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       },
+       {
+        "n": 6,
+        "valor": "2.100,99",
+        "obs": "sem acréscimo",
+        "total": "12.605,92"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 314,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 2,
+   "opcaoNome": "7 NOITES (15 a 22/01) · Verano Pajuçara + 5 passeios e Roda Gigante"
+  },
+  {
+   "slug": "andressa-maceio-acqua-suites-7-noites-15-a-22-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió 7 noites no Acqua Suites com 5 passeios e Roda Gigante",
+   "chamada": "Sete noites com café da manhã, transfer, Praia do Francês com City Tour, Maragogi, São Miguel dos Milagres, Praia do Gunga, Praia de Ipioca e ingresso da Roda Gigante.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-15",
+   "volta": "2027-01-22",
+   "idaTxt": "sex, 15 de jan",
+   "voltaTxt": "sex, 22 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Acqua Suites, quarto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "Praia do Francês + City Tour panorâmico"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ],
+    [
+     "🥥",
+     "Passeio à Praia do Gunga"
+    ],
+    [
+     "🌺",
+     "Passeio à Praia de Ipioca (Hibiscus Beach Club)"
+    ],
+    [
+     "🎡",
+     "Ingresso da Roda Gigante de Maceió"
+    ]
+   ],
+   "pix": "13.755,51",
+   "parcelas": 15,
+   "parcela": "985,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTM0MTB8MGJLMwdHH8dxBjVhe60Qx-c",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 15 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Salvador) · 8h50",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/01",
+        "hora": "07:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "15/01",
+        "hora": "09:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "15/01",
+        "hora": "11:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "15/01",
+        "hora": "13:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1628",
+       "duracao": "2h25"
+      },
+      {
+       "saida": {
+        "data": "15/01",
+        "hora": "15:05",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "15/01",
+        "hora": "16:15",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 1916",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h20 em Congonhas",
+      "Espera de 1h20 em Salvador"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sex, 22 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Salvador e Congonhas) · 8h20",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "12:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "14:00",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "voo": "G3 1917",
+       "duracao": "1h10"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "14:45",
+        "iata": "SSA",
+        "cidade": "Salvador",
+        "aeroporto": "Aeroporto de Salvador"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "17:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1635",
+       "duracao": "2h40"
+      },
+      {
+       "saida": {
+        "data": "22/01",
+        "hora": "19:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "22/01",
+        "hora": "21:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1284",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 45min em Salvador",
+      "Espera de 2h em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Acqua Suites",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "15/01 (15h)",
+    "checkout": "22/01 (12h)",
+    "tarifa": "Reembolsável até 31/12/2026",
+    "destaque": "🌊 De frente pras piscinas naturais de Pajuçara · piscina de borda infinita",
+    "endereco": "Av. Dr. Antônio Gouveia · Pajuçara, Maceió (AL)",
+    "mapa": "Acqua Suites Hotel, Pajuçara, Maceió",
+    "descricao": "Hotel de design moderno à beira-mar de Pajuçara, em frente às piscinas naturais, com piscina de borda infinita, espaço fitness, Wi-Fi e café da manhã.",
+    "fotos": [
+     "http://media.omnibees.com/Images/5423/Property/146572.jpg",
+     "http://media.omnibees.com/Images/5423/Property/146570.jpg",
+     "http://media.omnibees.com/Images/5423/Property/146584.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard (1 cama de casal e 1 de solteiro)",
+     "descricao": "Quarto com uma cama de casal e uma de solteiro, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/1F7D01C91BFEB29F44215750880F11F7.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "Praia do Francês + City Tour panorâmico",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com piscina natural protegida pelos corais de um lado e ondas do outro.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, retorno entre 16h30 e 17h"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A66B809707D70D835A1011C556CD5108.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Data a combinar · melhor maré: 20/01 ou 21/01",
+     "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "O catamarã às piscinas naturais é pago à parte e depende da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/70E92E59A06E170373F31F86B0D7676A.jpg",
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 19/01",
+     "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "As piscinas naturais de jangada são pagas à parte e dependem da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/5E074AAD94DDC8E46516174EBA3765CD.jpeg",
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🥥",
+     "nome": "Praia do Gunga",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, chegada ao hotel entre 16h30 e 17h",
+      "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/AF0990E021DD6DD068ED57B3CF6F72C9.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌺",
+     "nome": "Praia de Ipioca (Hibiscus Beach Club)",
+     "quando": "Previsto 21/01",
+     "descricao": "Praia tranquila de águas mornas e cristalinas no litoral norte, com o dia no Hibiscus Beach Club: DJ, música ao vivo, piscina e almoço à la carte.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Day-use do beach club pago no local: cerca de R$ 100 por pessoa"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/C984774FFDB1A4650EBC8E92BC962373.jpg"
+     ]
+    },
+    {
+     "tipo": "Ingresso",
+     "icone": "🎡",
+     "nome": "Roda Gigante de Maceió",
+     "quando": "Quando quiserem (14h às 22h, fechada às quartas)",
+     "descricao": "Ingresso pra roda gigante na orla de Pajuçara, com cabines fechadas e climatizadas e vista do mar e da cidade.",
+     "info": [
+      "Só o ingresso, sem transfer"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 20/01 (0,4 m às 8h08) e 21/01 (0,2 m às 9h01)",
+     "descricao": "No dia 22/01 o voo de volta sai às 12h50, então Maragogi fica melhor no dia 20 ou 21/01. O Gunga e o City Tour não dependem de maré.",
+     "info": [
+      "Fonte: tábua de marés de Paripueira 2027"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "14.771,80",
+     "por": "13.755,51",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.771,80."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 984,79 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.771,80",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 2,
+        "valor": "7.385,90",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 3,
+        "valor": "4.923,93",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 4,
+        "valor": "3.692,95",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 5,
+        "valor": "2.954,36",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 6,
+        "valor": "2.461,97",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 7,
+        "valor": "2.110,26",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 8,
+        "valor": "1.846,47",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 9,
+        "valor": "1.641,31",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 10,
+        "valor": "1.477,18",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 11,
+        "valor": "1.342,89",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 12,
+        "valor": "1.230,98",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 13,
+        "valor": "1.136,29",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 14,
+        "valor": "1.055,13",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 15,
+        "valor": "984,79",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.461,97 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.771,80",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 2,
+        "valor": "7.385,90",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 3,
+        "valor": "4.923,93",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 4,
+        "valor": "3.692,95",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 5,
+        "valor": "2.954,36",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 6,
+        "valor": "2.461,97",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.461,97 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.771,80",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 2,
+        "valor": "7.385,90",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 3,
+        "valor": "4.923,93",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 4,
+        "valor": "3.692,95",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 5,
+        "valor": "2.954,36",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       },
+       {
+        "n": 6,
+        "valor": "2.461,97",
+        "obs": "sem acréscimo",
+        "total": "14.771,80"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 315,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 5,
+   "opcaoNome": "7 NOITES (15 a 22/01) · Acqua Suites + 5 passeios e Roda Gigante"
+  },
+  {
+   "slug": "andressa-maceio-verano-pajucara-7-noites-16-a-23-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió 7 noites no Verano Pajuçara com 5 passeios e Roda Gigante",
+   "chamada": "Sete noites com café da manhã, transfer, Praia do Francês com City Tour, Maragogi, São Miguel dos Milagres, Praia do Gunga, Praia de Ipioca e ingresso da Roda Gigante.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-16",
+   "volta": "2027-01-23",
+   "idaTxt": "sáb, 16 de jan",
+   "voltaTxt": "sáb, 23 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Verano Pajuçara by Tropicalis, quarto Econômico casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "Praia do Francês + City Tour panorâmico"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ],
+    [
+     "🥥",
+     "Passeio à Praia do Gunga"
+    ],
+    [
+     "🌺",
+     "Passeio à Praia de Ipioca (Hibiscus Beach Club)"
+    ],
+    [
+     "🎡",
+     "Ingresso da Roda Gigante de Maceió"
+    ]
+   ],
+   "pix": "13.396,23",
+   "parcelas": 15,
+   "parcela": "960,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTM0MTh8MF9Gm6mBnKj5iPY9Gs9ZlCQ",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 16 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Rio/Galeão) · 8h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "07:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "09:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h30"
+      },
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "11:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "12:10",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1446",
+       "duracao": "1h05"
+      },
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "14:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "16:30",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 2078",
+       "duracao": "2h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Congonhas",
+      "Espera de 1h50 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 23 de jan",
+     "cia": "GOL",
+     "resumo": "1 conexão em Brasília · 6h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/01",
+        "hora": "16:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "23/01",
+        "hora": "19:15",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1707",
+       "duracao": "2h25"
+      },
+      {
+       "saida": {
+        "data": "23/01",
+        "hora": "20:50",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "23/01",
+        "hora": "23:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1796",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h35 em Brasília"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Verano Pajuçara by Tropicalis",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "16/01 (14h)",
+    "checkout": "23/01 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🏖️ Em Pajuçara, perto das piscinas naturais · piscina na cobertura",
+    "endereco": "Rua Jangadeiros Alagoanos, 1071 · Pajuçara, Maceió (AL)",
+    "descricao": "Hotel em Pajuçara, a poucos passos da praia e das famosas piscinas naturais, com piscina e terraço na cobertura com vista para a cidade e café da manhã com sabores regionais.",
+    "fotos": [
+     "https://media.omnibees.com/Images/10894/Property/1520842.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337284.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337287.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337286.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1337306.jpg",
+     "https://media.omnibees.com/Images/10894/Property/1329520.jpg"
+    ],
+    "quarto": {
+     "nome": "Econômico (cama de casal)",
+     "descricao": "Quarto com cama de casal, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": [
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337315.jpg",
+      "https://media.omnibees.com/Images/10894/RoomTypes/1337335.jpg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/1F7D01C91BFEB29F44215750880F11F7.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "Praia do Francês + City Tour panorâmico",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com piscina natural protegida pelos corais de um lado e ondas do outro.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, retorno entre 16h30 e 17h"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A66B809707D70D835A1011C556CD5108.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Data a combinar · melhor maré: 21/01 ou 22/01",
+     "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "O catamarã às piscinas naturais é pago à parte e depende da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/70E92E59A06E170373F31F86B0D7676A.jpg",
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 20/01",
+     "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "As piscinas naturais de jangada são pagas à parte e dependem da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/5E074AAD94DDC8E46516174EBA3765CD.jpeg",
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🥥",
+     "nome": "Praia do Gunga",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, chegada ao hotel entre 16h30 e 17h",
+      "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/AF0990E021DD6DD068ED57B3CF6F72C9.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌺",
+     "nome": "Praia de Ipioca (Hibiscus Beach Club)",
+     "quando": "Previsto 22/01",
+     "descricao": "Praia tranquila de águas mornas e cristalinas no litoral norte, com o dia no Hibiscus Beach Club: DJ, música ao vivo, piscina e almoço à la carte.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Day-use do beach club pago no local: cerca de R$ 100 por pessoa"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/C984774FFDB1A4650EBC8E92BC962373.jpg"
+     ]
+    },
+    {
+     "tipo": "Ingresso",
+     "icone": "🎡",
+     "nome": "Roda Gigante de Maceió",
+     "quando": "Quando quiserem (14h às 22h, fechada às quartas)",
+     "descricao": "Ingresso pra roda gigante na orla de Pajuçara, com cabines fechadas e climatizadas e vista do mar e da cidade.",
+     "info": [
+      "Só o ingresso, sem transfer"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 21/01 (0,2 m às 9h01) e 22/01 (0,1 m às 9h47)",
+     "descricao": "A maré mais baixa da semana é no dia 22/01; como a Praia de Ipioca está prevista pra esse dia, vale pedir ao receptivo pra trocar com Maragogi. O Gunga e o City Tour não dependem de maré.",
+     "info": [
+      "Fonte: tábua de marés de Paripueira 2027"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "14.385,47",
+     "por": "13.396,23",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.385,47."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 959,03 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.385,47",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 2,
+        "valor": "7.192,73",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 3,
+        "valor": "4.795,16",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 4,
+        "valor": "3.596,37",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 5,
+        "valor": "2.877,09",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 6,
+        "valor": "2.397,58",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 7,
+        "valor": "2.055,07",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 8,
+        "valor": "1.798,18",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 9,
+        "valor": "1.598,39",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 10,
+        "valor": "1.438,55",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 11,
+        "valor": "1.307,77",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 12,
+        "valor": "1.198,79",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 13,
+        "valor": "1.106,57",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 14,
+        "valor": "1.027,53",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 15,
+        "valor": "959,03",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.397,58 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.385,47",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 2,
+        "valor": "7.192,73",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 3,
+        "valor": "4.795,16",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 4,
+        "valor": "3.596,37",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 5,
+        "valor": "2.877,09",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 6,
+        "valor": "2.397,58",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.397,58 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.385,47",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 2,
+        "valor": "7.192,73",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 3,
+        "valor": "4.795,16",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 4,
+        "valor": "3.596,37",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 5,
+        "valor": "2.877,09",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       },
+       {
+        "n": 6,
+        "valor": "2.397,58",
+        "obs": "sem acréscimo",
+        "total": "14.385,47"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 316,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 4,
+   "opcaoNome": "7 NOITES (16 a 23/01) · Verano Pajuçara + 5 passeios e Roda Gigante"
+  },
+  {
+   "slug": "andressa-maceio-acqua-suites-7-noites-16-a-23-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió 7 noites no Acqua Suites com 5 passeios e Roda Gigante",
+   "chamada": "Sete noites com café da manhã, transfer, Praia do Francês com City Tour, Maragogi, São Miguel dos Milagres, Praia do Gunga, Praia de Ipioca e ingresso da Roda Gigante.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-01-16",
+   "volta": "2027-01-23",
+   "idaTxt": "sáb, 16 de jan",
+   "voltaTxt": "sáb, 23 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Gol saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Acqua Suites, quarto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "Praia do Francês + City Tour panorâmico"
+    ],
+    [
+     "🏝️",
+     "Passeio a Maragogi"
+    ],
+    [
+     "🌿",
+     "Passeio a São Miguel dos Milagres"
+    ],
+    [
+     "🥥",
+     "Passeio à Praia do Gunga"
+    ],
+    [
+     "🌺",
+     "Passeio à Praia de Ipioca (Hibiscus Beach Club)"
+    ],
+    [
+     "🎡",
+     "Ingresso da Roda Gigante de Maceió"
+    ]
+   ],
+   "pix": "15.446,95",
+   "parcelas": 15,
+   "parcela": "1.107,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-27",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY1OTM0MjB8MF_4LCsWq0lA9AD6Zaz8S6s",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 16 de jan",
+     "cia": "GOL",
+     "resumo": "2 conexões (Congonhas e Rio/Galeão) · 8h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "07:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "09:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h30"
+      },
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "11:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "12:10",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1446",
+       "duracao": "1h05"
+      },
+      {
+       "saida": {
+        "data": "16/01",
+        "hora": "14:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "16/01",
+        "hora": "16:30",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "G3 2078",
+       "duracao": "2h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Congonhas",
+      "Espera de 1h50 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 23 de jan",
+     "cia": "GOL",
+     "resumo": "1 conexão em Brasília · 6h40",
+     "bagagem": [
+      "1 mala de mão",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/01",
+        "hora": "16:50",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "23/01",
+        "hora": "19:15",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "G3 1707",
+       "duracao": "2h25"
+      },
+      {
+       "saida": {
+        "data": "23/01",
+        "hora": "20:50",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "23/01",
+        "hora": "23:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1796",
+       "duracao": "2h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h35 em Brasília"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Acqua Suites",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "16/01 (15h)",
+    "checkout": "23/01 (12h)",
+    "tarifa": "Reembolsável até 01/01/2027",
+    "destaque": "🌊 De frente pras piscinas naturais de Pajuçara · piscina de borda infinita",
+    "endereco": "Av. Dr. Antônio Gouveia · Pajuçara, Maceió (AL)",
+    "mapa": "Acqua Suites Hotel, Pajuçara, Maceió",
+    "descricao": "Hotel de design moderno à beira-mar de Pajuçara, em frente às piscinas naturais, com piscina de borda infinita, espaço fitness, Wi-Fi e café da manhã.",
+    "fotos": [
+     "http://media.omnibees.com/Images/5423/Property/146572.jpg",
+     "http://media.omnibees.com/Images/5423/Property/146570.jpg",
+     "http://media.omnibees.com/Images/5423/Property/146584.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard (1 cama de casal e 1 de solteiro)",
+     "descricao": "Quarto com uma cama de casal e uma de solteiro, ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado entre o Aeroporto de Maceió e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/1F7D01C91BFEB29F44215750880F11F7.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "Praia do Francês + City Tour panorâmico",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Panorâmico pelo centro histórico e pela orla de Maceió e dia na Praia do Francês, no litoral sul, com piscina natural protegida pelos corais de um lado e ondas do outro.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, retorno entre 16h30 e 17h"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A66B809707D70D835A1011C556CD5108.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Passeio a Maragogi",
+     "quando": "Data a combinar · melhor maré: 21/01 ou 22/01",
+     "descricao": "O \"Caribe brasileiro\": dia no beach club Pontal de Maragogi, sem day-use, com as famosas piscinas naturais de águas cristalinas.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "O catamarã às piscinas naturais é pago à parte e depende da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/70E92E59A06E170373F31F86B0D7676A.jpg",
+      "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33191060/pexels-photo-33191060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31223469/pexels-photo-31223469.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌿",
+     "nome": "São Miguel dos Milagres",
+     "quando": "Previsto 20/01",
+     "descricao": "Rota Ecológica dos Milagres: dia no restaurante Milagres do Porto, na Praia do Porto da Rua, com piscina e beach bar, praias calmas e coqueirais.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 6h20, chegada ao hotel entre 17h30 e 18h",
+      "As piscinas naturais de jangada são pagas à parte e dependem da maré"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/5E074AAD94DDC8E46516174EBA3765CD.jpeg",
+      "https://images.pexels.com/photos/35287666/pexels-photo-35287666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/17731276/pexels-photo-17731276.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10876885/pexels-photo-10876885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30016960/pexels-photo-30016960.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🥥",
+     "nome": "Praia do Gunga",
+     "quando": "Data a combinar com o receptivo",
+     "descricao": "Uma das praias mais bonitas do Brasil, com coqueirais, falésias coloridas e águas cristalinas. A chegada é de barco pela Lagoa do Roteiro e o dia fica no restaurante Gunga Beach.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída a partir das 7h20, chegada ao hotel entre 16h30 e 17h",
+      "Barco até a praia pago no local: cerca de R$ 55 por pessoa, em espécie"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/AF0990E021DD6DD068ED57B3CF6F72C9.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌺",
+     "nome": "Praia de Ipioca (Hibiscus Beach Club)",
+     "quando": "Previsto 22/01",
+     "descricao": "Praia tranquila de águas mornas e cristalinas no litoral norte, com o dia no Hibiscus Beach Club: DJ, música ao vivo, piscina e almoço à la carte.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Day-use do beach club pago no local: cerca de R$ 100 por pessoa"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/C984774FFDB1A4650EBC8E92BC962373.jpg"
+     ]
+    },
+    {
+     "tipo": "Ingresso",
+     "icone": "🎡",
+     "nome": "Roda Gigante de Maceió",
+     "quando": "Quando quiserem (14h às 22h, fechada às quartas)",
+     "descricao": "Ingresso pra roda gigante na orla de Pajuçara, com cabines fechadas e climatizadas e vista do mar e da cidade.",
+     "info": [
+      "Só o ingresso, sem transfer"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "Melhores manhãs: 21/01 (0,2 m às 9h01) e 22/01 (0,1 m às 9h47)",
+     "descricao": "A maré mais baixa da semana é no dia 22/01; como a Praia de Ipioca está prevista pra esse dia, vale pedir ao receptivo pra trocar com Maragogi. O Gunga e o City Tour não dependem de maré.",
+     "info": [
+      "Fonte: tábua de marés de Paripueira 2027"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "16.590,55",
+     "por": "15.446,95",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.590,55."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.106,04 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.590,55",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 2,
+        "valor": "8.295,27",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 3,
+        "valor": "5.530,18",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 4,
+        "valor": "4.147,64",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 5,
+        "valor": "3.318,11",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 6,
+        "valor": "2.765,09",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 7,
+        "valor": "2.370,08",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 8,
+        "valor": "2.073,82",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 9,
+        "valor": "1.843,39",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 10,
+        "valor": "1.659,05",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 11,
+        "valor": "1.508,23",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 12,
+        "valor": "1.382,55",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 13,
+        "valor": "1.276,20",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 14,
+        "valor": "1.185,04",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 15,
+        "valor": "1.106,04",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.765,09 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.590,55",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 2,
+        "valor": "8.295,27",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 3,
+        "valor": "5.530,18",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 4,
+        "valor": "4.147,64",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 5,
+        "valor": "3.318,11",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 6,
+        "valor": "2.765,09",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.765,09 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.590,55",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 2,
+        "valor": "8.295,27",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 3,
+        "valor": "5.530,18",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 4,
+        "valor": "4.147,64",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 5,
+        "valor": "3.318,11",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       },
+       {
+        "n": 6,
+        "valor": "2.765,09",
+        "obs": "sem acréscimo",
+        "total": "16.590,55"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 317,
+   "inicial": false,
+   "grupo": "andressa-maceio-17-a-22-jan-2027",
+   "comparar": true,
+   "opcao": 7,
+   "opcaoNome": "7 NOITES (16 a 23/01) · Acqua Suites + 5 passeios e Roda Gigante"
   }
  ],
  "campanhas": [
