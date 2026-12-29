@@ -2,7 +2,7 @@
 const map = require("./og-map.json");
 
 module.exports = async (req, res) => {
-  const item = map[String(req.query.s || "").split("~")[0]];
+  const item = map[String(req.query.s || "").split("--")[0]];
   if (!item) { res.statusCode = 404; return res.end("not found"); }
   const log = [];
   for (const u of (Array.isArray(item) ? item : [item.resized, item.src])) {
