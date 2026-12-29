@@ -580,8 +580,9 @@ def head(title, desc, url, img):
         cands = [og_img] + [u for u in OG_CANDS if u != og_img]
         lista = []
         for u in cands:
-            lista.append(u if "pexels" in u else "https://images.weserv.nl/?url=" + quote(u, safe="") + "&w=1200&h=630&fit=cover&output=jpg&q=80")
-        lista += [u for u in cands if "pexels" not in u][:2]
+            # pexels bloqueia o servidor: passa tudo pelo weserv (reduz e converte pra jpg)
+            lista.append("https://images.weserv.nl/?url=" + quote(u, safe="") + "&w=1200&h=630&fit=cover&output=jpg&q=80")
+        lista += cands[:2]
         OG_MAP[chave] = lista
         import hashlib
         og_img = f"{SITE}/og/{chave}.jpg?v=" + hashlib.md5(lista[0].encode()).hexdigest()[:8]

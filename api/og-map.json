@@ -4,7 +4,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263568.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263569.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34284196/pexels-photo-34284196.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34284196%2Fpexels-photo-34284196.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.infotravel.com.br/image/upload/041BA25B846F549DAC7FF2B63BD5B6F3.jpg",
 "https://media.omnibees.com/Images/2372/RoomTypes/1263572.jpg"
 ],
@@ -19,18 +19,20 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263568.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263569.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34284196/pexels-photo-34284196.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34284196%2Fpexels-photo-34284196.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.infotravel.com.br/image/upload/041BA25B846F549DAC7FF2B63BD5B6F3.jpg",
 "https://media.omnibees.com/Images/2372/RoomTypes/1263572.jpg"
 ],
 "rio-de-janeiro-black-friday": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2Fded2558df287bbe98c234ceb1bbd1fe6.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/ded2558df287bbe98c234ceb1bbd1fe6.jpg"
 ],
 "ilheus-itacare-black-friday": [
-"https://images.pexels.com/photos/30096921/pexels-photo-30096921.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30096921%2Fpexels-photo-30096921.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F19406%2FProperty%2F1276866.png&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/30096921/pexels-photo-30096921.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/19406/Property/1276866.png"
 ],
 "rio-e-recife-janeiro-opcoes-porto-seguro-orquideas": [
@@ -40,69 +42,83 @@
 "https://media.omnibees.com/Images/10328/Property/529766.jpeg"
 ],
 "rio-de-janeiro-mar-palace-copacabana-13-a-17-janeiro": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2F792ef776e96dec6a8fc75bb43b0be94e.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/792ef776e96dec6a8fc75bb43b0be94e.jpg"
 ],
 "rio-de-janeiro-windsor-asturias-janeiro": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2010%2FProperty%2F734623.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2010/Property/734623.jpg"
 ],
 "rio-de-janeiro-windsor-asturias-janeiro-opcao-2": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2010%2FProperty%2F734623.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2010/Property/734623.jpg"
 ],
 "rio-de-janeiro-savoy-othon-black-friday": [
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F28625892%2Fpexels-photo-28625892.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.pexels.com/photos/28625892/pexels-photo-28625892.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
 ],
 "porto-seguro-trancoso-arraial-orquideas-familia-14-a-21-jan": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10328%2FProperty%2F613126.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10328/Property/613126.jpg"
 ],
 "rio-e-recife-janeiro-opcoes-recife-el-aram": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14849%2FProperty%2F1193370.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14849/Property/1193370.jpg"
 ],
 "rio-e-recife-janeiro-opcoes-recife-el-aram-passeios": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14849%2FProperty%2F1193370.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14849/Property/1193370.jpg"
 ],
 "andressa-maceio-verano-pajucara-7-noites-15-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "andressa-maceio-acqua-suites-7-noites-15-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=http%3A%2F%2Fmedia.omnibees.com%2FImages%2F5423%2FProperty%2F146572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "http://media.omnibees.com/Images/5423/Property/146572.jpg"
 ],
 "maceio-verano-pajucara-maragogi-milagres-gunga-7-noites-15-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "maceio-acqua-suites-maragogi-milagres-gunga-7-noites-15-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=http%3A%2F%2Fmedia.omnibees.com%2FImages%2F5423%2FProperty%2F146572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "http://media.omnibees.com/Images/5423/Property/146572.jpg"
 ],
 "maceio-ipioca-beach-resort-maragogi-milagres-gunga-7-noites-15-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14043%2FProperty%2F5383515.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14043/Property/5383515.jpeg"
 ],
 "rio-de-janeiro-e-angra-dos-reis-copacabana-pao-de-acucar-cristo-16-a-22-jan": [
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
 ],
 "rio-de-janeiro-windsor-copa-cristo-cha-do-forte-black-november-16-a-20-jan": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2014%2FProperty%2F724694.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2014/Property/724694.jpg"
 ],
 "rio-e-recife-janeiro-opcoes": [
@@ -118,63 +134,72 @@
 "https://i.t4w.mobi/h/BR/1027418/1045914/1045914_6037Property425860.jpg"
 ],
 "rio-de-janeiro-windsor-plaza-copacabana-familia-3-adultos-2-criancas": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2022%2FProperty%2F1128965.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2022/Property/1128965.jpg"
 ],
 "rio-de-janeiro-mar-palace-copacabana-black-november": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2F792ef776e96dec6a8fc75bb43b0be94e.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/792ef776e96dec6a8fc75bb43b0be94e.jpg"
 ],
 "ilheus-cana-brava-all-inclusive-black-november": [
 "https://images.weserv.nl/?url=https%3A%2F%2Fcanabravaresort.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDUP3492-1-1420x948.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2281%2FRoomTypes%2F1496275.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2281%2FRoomTypes%2F1497133.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/30096921/pexels-photo-30096921.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30096921%2Fpexels-photo-30096921.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://canabravaresort.com.br/wp-content/uploads/2026/08/DUP3492-1-1420x948.jpg",
 "https://media.omnibees.com/Images/2281/RoomTypes/1496275.jpg"
 ],
 "foz-do-iguacu-nadai-cataratas-marco-das-3-fronteiras-aquafoz-16-a-20-jan": [
-"https://images.pexels.com/photos/26851097/pexels-photo-26851097.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F26851097%2Fpexels-photo-26851097.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2Fc_crop%2Ch_480%2Cw_800%2F775C56243561186DA8358CE14657E328.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/26851097/pexels-photo-26851097.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/775C56243561186DA8358CE14657E328.jpg"
 ],
 "foz-do-iguacu-nadai-cataratas-parque-das-aves-16-a-20-jan": [
-"https://images.pexels.com/photos/26851097/pexels-photo-26851097.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F26851097%2Fpexels-photo-26851097.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2Fc_crop%2Ch_480%2Cw_800%2F775C56243561186DA8358CE14657E328.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/26851097/pexels-photo-26851097.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/775C56243561186DA8358CE14657E328.jpg"
 ],
 "andressa-maceio-verano-pajucara-7-noites-16-a-23-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "andressa-maceio-acqua-suites-7-noites-16-a-23-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=http%3A%2F%2Fmedia.omnibees.com%2FImages%2F5423%2FProperty%2F146572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "http://media.omnibees.com/Images/5423/Property/146572.jpg"
 ],
 "maceio-verano-pajucara-maragogi-milagres-gunga-7-noites-16-a-23-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "maceio-acqua-suites-maragogi-milagres-gunga-7-noites-16-a-23-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=http%3A%2F%2Fmedia.omnibees.com%2FImages%2F5423%2FProperty%2F146572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "http://media.omnibees.com/Images/5423/Property/146572.jpg"
 ],
 "maceio-ipioca-beach-resort-maragogi-milagres-gunga-7-noites-16-a-23-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14043%2FProperty%2F5383515.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14043/Property/5383515.jpeg"
 ],
 "andressa-japaratinga-lounge-resort-all-inclusive-17-a-22-jan": [
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F8259%2FProperty%2F5545690.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F8259%2FProperty%2F5545680.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F8259%2FProperty%2F5545620.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/30016705/pexels-photo-30016705.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30016705%2Fpexels-photo-30016705.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/8259/Property/5545690.jpeg",
 "https://media.omnibees.com/Images/8259/Property/5545680.jpeg"
 ],
@@ -182,38 +207,44 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F18516%2FProperty%2F5380042.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F18516%2FProperty%2F1345161.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F18516%2FProperty%2F1282514.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/18516/Property/5380042.jpeg",
 "https://media.omnibees.com/Images/18516/Property/1345161.jpg"
 ],
 "andressa-maceio-verano-pajucara-maragogi-milagres-17-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "andressa-maceio-acqua-suites-pajucara-maragogi-milagres-gunga-17-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=http%3A%2F%2Fmedia.omnibees.com%2FImages%2F5423%2FProperty%2F146572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "http://media.omnibees.com/Images/5423/Property/146572.jpg"
 ],
 "andressa-ipioca-beach-resort-maragogi-milagres-gunga-17-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14043%2FProperty%2F5383515.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14043/Property/5383515.jpeg"
 ],
 "maceio-verano-pajucara-maragogi-milagres-gunga-5-noites-17-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "maceio-acqua-suites-maragogi-milagres-gunga-5-noites-17-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=http%3A%2F%2Fmedia.omnibees.com%2FImages%2F5423%2FProperty%2F146572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "http://media.omnibees.com/Images/5423/Property/146572.jpg"
 ],
 "maceio-ipioca-beach-resort-maragogi-milagres-gunga-5-noites-17-a-22-jan": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14043%2FProperty%2F5383515.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14043/Property/5383515.jpeg"
 ],
 "nordeste-ferias-janeiro-3-adultos-opcoes": [
@@ -231,53 +262,63 @@
 "https://media.omnibees.com/Images/1083/Property/53351.jpg"
 ],
 "porto-seguro-trancoso-arraial-vitoria-regia-2-adultos-1-crianca-janeiro": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5929%2FProperty%2F5914900.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5929/Property/5914900.jpeg"
 ],
 "porto-seguro-trancoso-arraial-vitoria-regia-4-adultos-janeiro": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5929%2FProperty%2F5914900.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5929/Property/5914900.jpeg"
 ],
 "porto-seguro-trancoso-arraial-vitoria-regia-7-pessoas-janeiro": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5929%2FProperty%2F5914900.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5929/Property/5914900.jpeg"
 ],
 "natal-gb-hoteis-ponta-negra-pipa-genipabu-19-a-26-jan": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F13108%2FProperty%2F1593887.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/13108/Property/1593887.jpg"
 ],
 "natal-sirius-beach-pipa-genipabu-19-a-26-jan": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F22082%2FProperty%2F2209783.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/22082/Property/2209783.jpg"
 ],
 "natal-majestic-ponta-negra-pipa-genipabu-19-a-26-jan": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fimages.trvl-media.com%2Flodging%2F5000000%2F4920000%2F4919700%2F4919660%2Fac8e278c.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://images.trvl-media.com/lodging/5000000/4920000/4919700/4919660/ac8e278c.jpg"
 ],
 "nordeste-ferias-janeiro-2-adultos-porto-seguro-portobello-park-passeios": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4537%2FProperty%2F615610.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4537/Property/615610.jpg"
 ],
 "nordeste-ferias-janeiro-2-adultos-porto-de-galinhas-marulhos-passeios": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F6022%2FProperty%2F208784.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/6022/Property/208784.jpg"
 ],
 "nordeste-ferias-janeiro-2-adultos-porto-de-galinhas-marulhos": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F6022%2FProperty%2F208784.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/6022/Property/208784.jpg"
 ],
 "nordeste-ferias-janeiro-2-adultos-porto-seguro-portobello": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.staticontent.com%2Fmedia%2Fpictures%2F2264d00e-710f-4288-a24e-efbdfd69358c&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.staticontent.com/media/pictures/2264d00e-710f-4288-a24e-efbdfd69358c"
 ],
 "nordeste-ferias-janeiro-3-adultos-opcoes-porto-de-galinhas-enotel": [
@@ -289,18 +330,21 @@
 "https://media.omnibees.com/Images/3090/Property/1542080.jpg"
 ],
 "nordeste-ferias-janeiro-3-adultos-opcoes-porto-de-galinhas-marulhos": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F6022%2FProperty%2F208784.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/6022/Property/208784.jpg"
 ],
 "nordeste-ferias-janeiro-3-adultos-opcoes-porto-seguro-portobello": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.staticontent.com%2Fmedia%2Fpictures%2F2264d00e-710f-4288-a24e-efbdfd69358c&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.staticontent.com/media/pictures/2264d00e-710f-4288-a24e-efbdfd69358c"
 ],
 "rio-de-janeiro-savoy-othon-cristo-cha-do-forte-23-a-30-jan": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Firp.cdn-website.com%2Fcb1967a4%2Fdms3rep%2Fmulti%2Fopt%2Fsavoy-1-1920w.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/savoy-1-1920w.jpg"
 ],
 "nordeste-ferias-janeiro-3-adultos-opcoes-ilheus-cana-brava": [
@@ -312,8 +356,9 @@
 "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/ce989636.jpg"
 ],
 "rio-de-janeiro-mar-palace-copacabana-cristo-familia-23-a-30-jan": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2F792ef776e96dec6a8fc75bb43b0be94e.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/792ef776e96dec6a8fc75bb43b0be94e.jpg"
 ],
 "punta-cana-all-inclusive-grand-sirenis-24-a-31-jan-black-november": [
@@ -337,26 +382,30 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F2000000%2F1700000%2F1691900%2F1691881%2F94d4ab07_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F2000000%2F1700000%2F1691900%2F1691881%2F543a22b3_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F2000000%2F1700000%2F1691900%2F1691881%2F8a6e9dd0_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/2646067/pexels-photo-2646067.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F2646067%2Fpexels-photo-2646067.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://i.travelapi.com/lodging/2000000/1700000/1691900/1691881/b5afe8a6_z.jpg",
 "https://i.travelapi.com/lodging/2000000/1700000/1691900/1691881/94d4ab07_z.jpg"
 ],
 "rio-de-janeiro-regency-copacabana-cristo-familia-25-jan-a-1-fev": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F12%2F122300%2F122300a_hb_ro_008.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/12/122300/122300a_hb_ro_008.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-26-jan-a-2-fev": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-trancoso-arraial-vitoria-regia-familia-26-jan-a-2-fev": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5929%2FProperty%2F5914900.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5929/Property/5914900.jpeg"
 ],
 "passagem-porto-alegre-kansas-city-31-jan-a-30-jul": [
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F349506%2Fpexels-photo-349506.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.pexels.com/photos/349506/pexels-photo-349506.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
 ],
 "praia-do-forte-iberostar-all-inclusive-carnaval-6-a-13-fev": [
@@ -364,7 +413,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263568.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263569.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34284196/pexels-photo-34284196.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34284196%2Fpexels-photo-34284196.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.infotravel.com.br/image/upload/041BA25B846F549DAC7FF2B63BD5B6F3.jpg",
 "https://media.omnibees.com/Images/2372/RoomTypes/1263572.jpg"
 ],
@@ -421,8 +470,9 @@
 "https://media.omnibees.com/Images/3081/Property/5908723.jpg"
 ],
 "fortaleza-canoa-quebrada-lagoinha-paracuru-12-a-19-fev": [
-"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F8032816%2Fpexels-photo-8032816.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1393%2FProperty%2F5931906.png&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/1393/Property/5931906.png"
 ],
 "jericoacoara-pousada-numei-12-a-19-fev-black-november": [
@@ -432,13 +482,15 @@
 "https://media.omnibees.com/Images/17895/Property/5427598.jpeg"
 ],
 "natal-sirius-beach-pipa-genipabu-cunhau-12-a-19-fev-black-november": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F22082%2FProperty%2F2209783.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/22082/Property/2209783.jpg"
 ],
 "porto-seguro-trancoso-arraial-portobello-park-meia-pensao-12-a-19-fev-familia": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4537%2FProperty%2F615600.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4537/Property/615600.jpg"
 ],
 "aracaju-makai-resort-all-inclusive-12-a-19-fev": [
@@ -458,8 +510,9 @@
 "https://media.omnibees.com/Images/1900/Property/1213491.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-12-a-19-fev": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-de-galinhas-ou-porto-seguro-fevereiro-familia-opcoes-porto-2-life": [
@@ -471,7 +524,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213491.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213492.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213493.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/1900/Property/1213499.jpg",
 "https://media.omnibees.com/Images/1900/Property/1213491.jpg"
 ],
@@ -490,7 +543,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213491.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213492.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213493.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/1900/Property/1213499.jpg",
 "https://media.omnibees.com/Images/1900/Property/1213491.jpg"
 ],
@@ -499,63 +552,74 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213491.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213492.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1900%2FProperty%2F1213493.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/1900/Property/1213499.jpg",
 "https://media.omnibees.com/Images/1900/Property/1213491.jpg"
 ],
 "porto-seguro-trancoso-arraial-brisa-da-praia-2-adultos-1-crianca": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2F9508EA8EB9E5BDC6DC479CB3774EEA4E.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/9508EA8EB9E5BDC6DC479CB3774EEA4E.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-15-a-22-fev": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-16-a-23-fev-gol": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-16-a-23-fev": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "porto-de-galinhas-pousada-atlantic-1-semana-2-adultos-1-crianca": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F17201%2FProperty%2F5935292.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/17201/Property/5935292.jpg"
 ],
 "porto-de-galinhas-pousada-atlantic-1-semana-black-november": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F17201%2FProperty%2F5935292.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/17201/Property/5935292.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-maragogi-16-a-23-fev-azul": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "rio-de-janeiro-windsor-guanabara-cristo-passeio-de-barco-16-a-20-fev": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2019%2FProperty%2F188154.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2019/Property/188154.jpg"
 ],
 "guarapari-pousada-doce-vida-city-tour-17-a-24-fev": [
-"https://images.pexels.com/photos/15181120/pexels-photo-15181120.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F15181120%2Fpexels-photo-15181120.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F16714%2FProperty%2F5379444.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/15181120/pexels-photo-15181120.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/16714/Property/5379444.jpeg"
 ],
 "porto-de-galinhas-maragogi-carneiros": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2FD410B52E56B626DF65F9C08170E62019.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/D410B52E56B626DF65F9C08170E62019.jpg"
 ],
 "ana-buenos-aires-tango-tigre-delta-18-a-22-fev": [
-"https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39485112%2Fpexels-photo-39485112.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F53517%2FProperty%2F5690532.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/53517/Property/5690532.jpeg"
 ],
 "maceio-pratagy-all-inclusive-19-a-26-fev-2-adultos-2-criancas": [
@@ -568,18 +632,21 @@
 "https://media.omnibees.com/Images/3958/Property/1136843.png"
 ],
 "ana-buenos-aires-tango-tigre-delta-22-a-26-fev": [
-"https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39485112%2Fpexels-photo-39485112.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F53517%2FProperty%2F5690532.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/53517/Property/5690532.jpeg"
 ],
 "ana-buenos-aires-city-tour-tango-el-aljibe-22-a-26-fev": [
-"https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39485112%2Fpexels-photo-39485112.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F53517%2FProperty%2F5690532.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/53517/Property/5690532.jpeg"
 ],
 "porto-de-galinhas-jardins-do-porto-maragogi-23-fev-a-2-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "maceio-acqua-inn-maragogi-milagres-frances-23-fev-a-2-mar": [
@@ -613,13 +680,15 @@
 "https://media.omnibees.com/Images/3090/Property/1542080.jpg"
 ],
 "recife-boa-viagem-maragogi-gratis-2-passeios-25-fev-a-3-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14849%2FProperty%2F1193370.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14849/Property/1193370.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-26-fev-a-5-mar": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-de-galinhas-ou-porto-seguro-fevereiro-familia-opcoes": [
@@ -633,8 +702,9 @@
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "ilheus-itacare-fazenda-de-cacau-pousada-praia-bela-super-promo-black": [
-"https://images.pexels.com/photos/30096921/pexels-photo-30096921.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30096921%2Fpexels-photo-30096921.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4071%2FProperty%2F5372946.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/30096921/pexels-photo-30096921.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4071/Property/5372946.jpg"
 ],
 "maceio-verano-pajucara-maragogi-milagres-gunga-27-fev-a-6-mar-casal": [
@@ -689,8 +759,9 @@
 "https://media.omnibees.com/Images/3958/Property/1136843.png"
 ],
 "maceio-verano-pajucara-maragogi-milagres-27-fev-a-6-mar": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "maceio-acqua-inn-maragogi-milagres-gunga-27-fev-a-6-mar": [
@@ -706,8 +777,9 @@
 "https://media.omnibees.com/Images/14140/Property/5352088.jpg"
 ],
 "aracaju-pousada-mangaba-xingo-mangue-seco-27-fev-a-6-mar": [
-"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F37993631%2Fpexels-photo-37993631.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F52414%2FProperty%2F5452100.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/52414/Property/5452100.jpeg"
 ],
 "aracaju-makai-resort-all-inclusive-27-fev-a-6-mar-transfer-gratis": [
@@ -719,31 +791,37 @@
 "https://media.omnibees.com/Images/6758/Property/1684914.jpg"
 ],
 "maragogi-pousada-ponta-de-mangue-28-fev-a-6-mar": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F11743%2FProperty%2F1095994.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/11743/Property/1095994.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "porto-de-galinhas-amada-terra-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F17203%2FProperty%2F1682200.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/17203/Property/1682200.jpg"
 ],
 "recife-boa-viagem-maragogi-gratis-black-november-28-fev-a-6-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14849%2FProperty%2F1193377.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14849/Property/1193377.jpg"
 ],
 "porto-de-galinhas-porto-sol-flats-recife-olinda-maragogi-carneiros-cabo-28-fev-a-6-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fimages.trvl-media.com%2Flodging%2F47000000%2F46260000%2F46253900%2F46253857%2F68588529.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://images.trvl-media.com/lodging/47000000/46260000/46253900/46253857/68588529.jpg"
 ],
 "rota-dos-corais-grupo-com-guia-recife-porto-de-galinhas-milagres-maceio-2-a-12-mar": [
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
 ],
 "maceio-verano-pajucara-maragogi-milagres-3-a-10-mar-casal": [
@@ -753,13 +831,15 @@
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "fortaleza-atlas-beach-praia-do-futuro-canoa-quebrada-lagoinha-paracuru-3-a-10-mar": [
-"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F8032816%2Fpexels-photo-8032816.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F51852%2FProperty%2F5953813.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/51852/Property/5953813.jpeg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-3-a-10-mar-latam": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-nauticomar-all-inclusive-3-a-10-mar": [
@@ -771,18 +851,21 @@
 "https://media.omnibees.com/Images/1325/Property/166764.jpg"
 ],
 "fortaleza-atlas-beach-cumbuco-canoa-quebrada-lagoinha-3-a-10-mar": [
-"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F8032816%2Fpexels-photo-8032816.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F51852%2FProperty%2F5953813.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/51852/Property/5953813.jpeg"
 ],
 "fortaleza-atlas-beach-city-tour-cumbuco-lagoinha-3-a-10-mar": [
-"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F8032816%2Fpexels-photo-8032816.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F51852%2FProperty%2F5953813.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/51852/Property/5953813.jpeg"
 ],
 "porto-seguro-trancoso-arraial-orquideas-praia-hotel-4-a-11-mar": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10328%2FProperty%2F613126.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10328/Property/613126.jpg"
 ],
 "salvador-b-hotel-city-tour-ilha-dos-frades-itaparica-6-a-13-mar": [
@@ -792,28 +875,33 @@
 "https://media.omnibees.com/Images/6116/Property/885915.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-7-a-13-mar-black-november": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-trancoso-arraial-black-friday": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-7-a-13-mar": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-marco-black-november": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-8-a-15-mar": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-arcobaleno-all-inclusive-city-tour-trancoso-8-a-15-mar": [
@@ -825,13 +913,15 @@
 "https://media.omnibees.com/Images/1900/Property/1213491.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-carneiros-maragogi-9-a-16-mar": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "lisboa-vip-executive-saldanha-belem-sintra-cascais-10-a-17-mar": [
-"https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F1534560%2Fpexels-photo-1534560.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1600&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fimages.trvl-media.com%2Flodging%2F1000000%2F180000%2F177000%2F176962%2F9c6076d7.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg?auto=compress&cs=tinysrgb&w=1600",
 "https://images.trvl-media.com/lodging/1000000/180000/177000/176962/9c6076d7.jpg"
 ],
 "joao-pessoa-smart-hotel-tambau-city-tour-14-a-21-mar": [
@@ -845,8 +935,9 @@
 "https://media.omnibees.com/Images/19569/Property/1404453.jpg"
 ],
 "recife-boa-viagem-maragogi-gratis-black-november": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F14849%2FProperty%2F1193370.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/14849/Property/1193370.jpg"
 ],
 "cancun-krystal-grand-all-inclusive-4-pessoas-15-a-22-mar": [
@@ -873,8 +964,9 @@
 "https://media.omnibees.com/Images/4907/Property/1068540.jpeg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-23-a-30-mar": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-seguro-nauticomar-all-inclusive-luau-toa-toa-23-a-30-mar": [
@@ -894,13 +986,15 @@
 "https://media.omnibees.com/Images/1900/Property/1213491.jpg"
 ],
 "maragogi-pousada-ponta-de-mangue-23-a-30-mar": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F11743%2FProperty%2F1095994.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/11743/Property/1095994.jpg"
 ],
 "aracaju-real-praia-xingo-mangue-seco-24-a-31-mar": [
-"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F37993631%2Fpexels-photo-37993631.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F3186%2FProperty%2F874972.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/3186/Property/874972.jpeg"
 ],
 "aracaju-makai-resort-all-inclusive-24-a-31-mar-transfer-gratis": [
@@ -912,38 +1006,45 @@
 "https://media.omnibees.com/Images/6758/Property/1684914.jpg"
 ],
 "aracaju-pousada-mangaba-xingo-mangue-seco-praia-do-saco-24-a-31-mar": [
-"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F37993631%2Fpexels-photo-37993631.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F52414%2FProperty%2F5452100.jpeg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/52414/Property/5452100.jpeg"
 ],
 "rio-de-janeiro-savoy-othon-cristo-25-a-29-mar": [
-"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F10322305%2Fpexels-photo-10322305.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Firp.cdn-website.com%2Fcb1967a4%2Fdms3rep%2Fmulti%2Fopt%2Fsavoy-1-1920w.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/10322305/pexels-photo-10322305.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://irp.cdn-website.com/cb1967a4/dms3rep/multi/opt/savoy-1-1920w.jpg"
 ],
 "uruguai-montevideu-punta-del-este-colonia-pascoa-26-a-31-mar": [
-"https://images.pexels.com/photos/18986795/pexels-photo-18986795.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18986795%2Fpexels-photo-18986795.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fhg-static.hyperguest.com%2F60432%2Fimages%2Fimage_4242617_original.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18986795/pexels-photo-18986795.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://hg-static.hyperguest.com/60432/images/image_4242617_original.jpg"
 ],
 "curitiba-ilha-do-mel-morretes-pascoa-black-november": [
-"https://images.pexels.com/photos/36926687/pexels-photo-36926687.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F36926687%2Fpexels-photo-36926687.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.infotravel.com.br%2Fimage%2Fupload%2FD8554C5249D6FA8EEEAED47DCB37AF8B.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/36926687/pexels-photo-36926687.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.infotravel.com.br/image/upload/D8554C5249D6FA8EEEAED47DCB37AF8B.jpg"
 ],
 "espirito-santo-festa-da-penha-grupo-com-guia-30-mar-a-6-abr": [
-"https://images.pexels.com/photos/9545492/pexels-photo-9545492.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F9545492%2Fpexels-photo-9545492.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fimages.trvl-media.com%2Flodging%2F92000000%2F91630000%2F91625200%2F91625111%2F846986f3.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/9545492/pexels-photo-9545492.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://images.trvl-media.com/lodging/92000000/91630000/91625200/91625111/846986f3.jpg"
 ],
 "vila-velha-quality-suites-praia-da-costa-guarapari-anchieta-manguinhos-30-mar-a-6-abr": [
-"https://images.pexels.com/photos/9545492/pexels-photo-9545492.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F9545492%2Fpexels-photo-9545492.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F1991%2FProperty%2F85055.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/9545492/pexels-photo-9545492.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/1991/Property/85055.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-31-mar-a-7-abr": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "aracaju-makai-resort-all-inclusive-2-a-8-abr-transfer-gratis": [
@@ -955,48 +1056,57 @@
 "https://media.omnibees.com/Images/6758/Property/1684914.jpg"
 ],
 "aracaju-xingo-mangue-seco-black-friday": [
-"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F37993631%2Fpexels-photo-37993631.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F52414%2FProperty%2F5450790.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/37993631/pexels-photo-37993631.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/52414/Property/5450790.jpg"
 ],
 "belo-horizonte-nobile-inn-pampulha-city-tour-ouro-preto-mariana-2-a-9-abr": [
-"https://images.pexels.com/photos/36598407/pexels-photo-36598407.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F36598407%2Fpexels-photo-36598407.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5702%2FProperty%2F568524.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/36598407/pexels-photo-36598407.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5702/Property/568524.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-2-a-9-abr": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-de-galinhas-pousada-atlantic-recife-olinda-maragogi-carneiros-cabo-4-a-11-abr": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F17201%2FProperty%2F5935292.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/17201/Property/5935292.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-maracaipe-recife-olinda-maragogi-carneiros-cabo-5-a-12-abr": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "porto-seguro-trancoso-arraial-porto-geraes-abril-black-november": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fi.travelapi.com%2Flodging%2F7000000%2F6480000%2F6473300%2F6473203%2Fc6906748_z.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://i.travelapi.com/lodging/7000000/6480000/6473300/6473203/c6906748_z.jpg"
 ],
 "porto-de-galinhas-marulhos-resort-muro-alto-5-a-12-abr": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F6022%2FProperty%2F208784.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/6022/Property/208784.jpg"
 ],
 "porto-de-galinhas-pousada-casamar-recife-olinda-maragogi-carneiros-cabo-5-a-12-abr": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F9513%2FProperty%2F1187895.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/9513/Property/1187895.jpg"
 ],
 "cumbuco-vila-das-dunas-paracuru-privativo-7-a-14-abr": [
-"https://images.pexels.com/photos/39531464/pexels-photo-39531464.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39531464%2Fpexels-photo-39531464.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F52551%2FProperty%2F5265352.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39531464/pexels-photo-39531464.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/52551/Property/5265352.jpg"
 ],
 "punta-cana-impressive-all-inclusive-8-a-16-abr": [
@@ -1012,43 +1122,50 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263572.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263568.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2372%2FRoomTypes%2F1263569.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/34284196/pexels-photo-34284196.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34284196%2Fpexels-photo-34284196.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.infotravel.com.br/image/upload/041BA25B846F549DAC7FF2B63BD5B6F3.jpg",
 "https://media.omnibees.com/Images/2372/RoomTypes/1263572.jpg"
 ],
 "natal-sirius-beach-pipa-genipabu-maracajau-24-a-30-abr": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F22082%2FProperty%2F2209783.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/22082/Property/2209783.jpg"
 ],
 "fortaleza-hotel-praia-centro-canoa-quebrada-lagoinha-paracuru-28-abr-a-5-mai": [
-"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F8032816%2Fpexels-photo-8032816.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F3218%2FProperty%2F46467.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/8032816/pexels-photo-8032816.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/3218/Property/46467.jpg"
 ],
 "porto-de-galinhas-jardins-do-porto-carneiros-maragogi-28-abr-a-5-mai": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F4395%2FProperty%2F5456640.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/4395/Property/5456640.jpg"
 ],
 "natal-praiamar-fique-7-pague-6-black-november-29-abr-a-6-mai": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2623%2FProperty%2F744281.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2623/Property/744281.jpg"
 ],
 "porto-de-galinhas-beach-class-muro-alto-recife-olinda-maragogi-carneiros-cabo-1-a-8-mai": [
-"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F4716938%2Fpexels-photo-4716938.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F12286%2FProperty%2F978635.png&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/4716938/pexels-photo-4716938.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/12286/Property/978635.png"
 ],
 "natal-praiamar-fique-7-pague-6-pipa-genipabu-cunhau-7-a-14-mai": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F2623%2FProperty%2F744281.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/2623/Property/744281.jpg"
 ],
 "natal-sirius-beach-black-november": [
-"https://images.pexels.com/photos/40226142/pexels-photo-40226142.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F40226142%2Fpexels-photo-40226142.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F22082%2FProperty%2F5439952.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/40226142/pexels-photo-40226142.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/22082/Property/5439952.jpg"
 ],
 "natal-costeira-palace-all-inclusive-black-november": [
@@ -1056,18 +1173,20 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472723.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472727.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472728.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/20428/Property/1473655.jpg",
 "https://media.omnibees.com/Images/20428/Property/1472723.jpg"
 ],
 "natal-gb-hoteis-ponta-negra-pipa-genipabu-7-a-14-mai": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F13108%2FProperty%2F1593887.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/13108/Property/1593887.jpg"
 ],
 "natal-gb-hoteis-ponta-negra-pipa-genipabu-cunhau-7-a-14-mai": [
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F13108%2FProperty%2F1593887.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/13108/Property/1593887.jpg"
 ],
 "buzios-pousada-vila-do-mar-passeio-de-barco-4-pessoas-22-a-29-mai": [
@@ -1097,28 +1216,33 @@
 "https://images.trvl-media.com/lodging/72000000/71120000/71115500/71115444/v2/ff1e55c2_edited_4a46.jpg"
 ],
 "santiago-hub-providencia-city-tour-8-a-13-jun": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "copa-feminina-2027-brasil-x-nova-zelandia-maracana-23-a-25-jun": [
-"https://images.pexels.com/photos/15926258/pexels-photo-15926258.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F15926258%2Fpexels-photo-15926258.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fcf.bstatic.com%2Fxdata%2Fimages%2Fhotel%2Fmax1024x768%2F486803106.jpg%3Fk%3D51bf0a4bc1ad9ef3195c06a7d071712abbe35cd1a8909a45b0ea3773a4c4d2ba&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/15926258/pexels-photo-15926258.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486803106.jpg?k=51bf0a4bc1ad9ef3195c06a7d071712abbe35cd1a8909a45b0ea3773a4c4d2ba"
 ],
 "copa-feminina-2027-brasil-x-nova-zelandia-maracana-24-a-25-jun": [
-"https://images.pexels.com/photos/15926258/pexels-photo-15926258.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F15926258%2Fpexels-photo-15926258.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fcf.bstatic.com%2Fxdata%2Fimages%2Fhotel%2Fmax1024x768%2F486803106.jpg%3Fk%3D51bf0a4bc1ad9ef3195c06a7d071712abbe35cd1a8909a45b0ea3773a4c4d2ba&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/15926258/pexels-photo-15926258.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486803106.jpg?k=51bf0a4bc1ad9ef3195c06a7d071712abbe35cd1a8909a45b0ea3773a4c4d2ba"
 ],
 "copa-feminina-2027-brasil-x-coreia-do-norte-neo-quimica-arena-28-a-30-jun": [
-"https://images.pexels.com/photos/31364450/pexels-photo-31364450.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31364450%2Fpexels-photo-31364450.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fcf.bstatic.com%2Fxdata%2Fimages%2Fhotel%2Fmax1024x768%2F576235287.jpg%3Fk%3Db776a383faaf04171d3b3c3daa82aefcb0aca3746fc5ce84f0b9de00e5c65496&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31364450/pexels-photo-31364450.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576235287.jpg?k=b776a383faaf04171d3b3c3daa82aefcb0aca3746fc5ce84f0b9de00e5c65496"
 ],
 "copa-feminina-2027-brasil-x-coreia-do-norte-neo-quimica-arena-29-a-30-jun": [
-"https://images.pexels.com/photos/31364450/pexels-photo-31364450.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31364450%2Fpexels-photo-31364450.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fcf.bstatic.com%2Fxdata%2Fimages%2Fhotel%2Fmax1024x768%2F576235287.jpg%3Fk%3Db776a383faaf04171d3b3c3daa82aefcb0aca3746fc5ce84f0b9de00e5c65496&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/31364450/pexels-photo-31364450.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576235287.jpg?k=b776a383faaf04171d3b3c3daa82aefcb0aca3746fc5ce84f0b9de00e5c65496"
 ],
 "ushuaia-neve-altos-ushuaia-tierra-del-fuego-ski-cerro-castor-3-a-9-jul": [
@@ -1128,13 +1252,15 @@
 "https://images.trvl-media.com/lodging/10000000/9350000/9341300/9341286/3455eb43.jpg"
 ],
 "copa-feminina-2027-brasil-mane-garrincha-brasilia-3-a-5-jul": [
-"https://images.pexels.com/photos/30179018/pexels-photo-30179018.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30179018%2Fpexels-photo-30179018.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fcf.bstatic.com%2Fxdata%2Fimages%2Fhotel%2Fmax1024x768%2F856940584.jpg%3Fk%3Dad7e92b6421eccb6493e90a5196969e6c97e4a94c67664d18a6bbac9ef0e98bf&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/30179018/pexels-photo-30179018.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856940584.jpg?k=ad7e92b6421eccb6493e90a5196969e6c97e4a94c67664d18a6bbac9ef0e98bf"
 ],
 "copa-feminina-2027-brasil-mane-garrincha-brasilia-4-a-5-jul": [
-"https://images.pexels.com/photos/30179018/pexels-photo-30179018.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30179018%2Fpexels-photo-30179018.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fcf.bstatic.com%2Fxdata%2Fimages%2Fhotel%2Fmax1024x768%2F856940584.jpg%3Fk%3Dad7e92b6421eccb6493e90a5196969e6c97e4a94c67664d18a6bbac9ef0e98bf&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/30179018/pexels-photo-30179018.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://cf.bstatic.com/xdata/images/hotel/max1024x768/856940584.jpg?k=ad7e92b6421eccb6493e90a5196969e6c97e4a94c67664d18a6bbac9ef0e98bf"
 ],
 "punta-cana-all-inclusive-ferias-julho-black-november": [
@@ -1142,23 +1268,26 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F7619%2FProperty%2F362228.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F7619%2FProperty%2F362229.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F7619%2FProperty%2F362230.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/2646067/pexels-photo-2646067.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F2646067%2Fpexels-photo-2646067.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://i.travelapi.com/lodging/2000000/1700000/1691900/1691881/b5afe8a6_z.jpg",
 "https://media.omnibees.com/Images/7619/Property/362228.jpg"
 ],
 "santiago-do-chile-vina-del-mar-valparaiso-vinicola-11-a-18-jul": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-hub-providencia-farellones-ski-day-valle-nevado-11-a-16-jul": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "maceio-verano-pajucara-maragogi-milagres-16-a-23-jul": [
-"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F18149722%2Fpexels-photo-18149722.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F10894%2FProperty%2F1520842.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/18149722/pexels-photo-18149722.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/10894/Property/1520842.jpg"
 ],
 "santiago-do-chile-temporada-de-neve-opcoes-ski-18-a-25-jul": [
@@ -1166,13 +1295,15 @@
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-do-chile-city-tour-gratis-vinhedo-undurraga-valle-nevado-18-a-25-jul": [
-"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F33606787%2Fpexels-photo-33606787.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-do-chile-1-semana-neve-farellones-ski-day-valle-nevado-18-a-25-jul": [
-"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F33606787%2Fpexels-photo-33606787.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "jericoacoara-pousada-calamarina-23-a-30-jul-5-pessoas": [
@@ -1186,7 +1317,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472723.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472727.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472728.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/20428/Property/1473655.jpg",
 "https://media.omnibees.com/Images/20428/Property/1472723.jpg"
 ],
@@ -1195,7 +1326,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472723.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472727.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472728.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/20428/Property/1473655.jpg",
 "https://media.omnibees.com/Images/20428/Property/1472723.jpg"
 ],
@@ -1204,7 +1335,7 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472723.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472727.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472728.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/20428/Property/1473655.jpg",
 "https://media.omnibees.com/Images/20428/Property/1472723.jpg"
 ],
@@ -1213,13 +1344,14 @@
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472723.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472727.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F20428%2FProperty%2F1472728.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
-"https://images.pexels.com/photos/31021957/pexels-photo-31021957.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31021957%2Fpexels-photo-31021957.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://media.omnibees.com/Images/20428/Property/1473655.jpg",
 "https://media.omnibees.com/Images/20428/Property/1472723.jpg"
 ],
 "santiago-do-chile-neve-farellones-ski-day-valle-nevado-26-jul-a-1-ago": [
-"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F33606787%2Fpexels-photo-33606787.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "jericoacoara-pousada-calamarina-26-jul-a-2-ago-5-pessoas": [
@@ -1237,13 +1369,15 @@
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-do-chile-1-semana-neve-farellones-ski-day-valle-nevado-1-a-8-ago": [
-"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F33606787%2Fpexels-photo-33606787.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/33606787/pexels-photo-33606787.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-hub-providencia-farellones-ski-day-valle-nevado-4-a-9-ago": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-do-chile-temporada-de-neve-opcoes-ski-7-a-14-ago": [
@@ -1251,23 +1385,27 @@
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "santiago-hub-providencia-valle-nevado-farellones-vinicola-7-a-14-ago": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "porto-seguro-vitoria-regia-familia-com-passeios-7-a-14-ago": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5929%2FProperty%2F1220257.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5929/Property/1220257.jpg"
 ],
 "porto-seguro-vitoria-regia-familia-so-transfer-7-a-14-ago": [
-"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F34722367%2Fpexels-photo-34722367.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.omnibees.com%2FImages%2F5929%2FProperty%2F1220257.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/34722367/pexels-photo-34722367.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://media.omnibees.com/Images/5929/Property/1220257.jpg"
 ],
 "santiago-hub-providencia-vina-valparaiso-valle-nevado-11-a-16-ago": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "jericoacoara-ferias-de-agosto-pousada-numei-18-a-25-ago": [
@@ -1283,19 +1421,23 @@
 "https://media.staticontent.com/media/pictures/9a2afef2-8fa9-4303-8a27-a5cd262511be/1280x720"
 ],
 "patagonia-buenos-aires-e-ushuaia-tierra-del-fuego-28-ago-a-4-set": [
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39485112%2Fpexels-photo-39485112.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.pexels.com/photos/39485112/pexels-photo-39485112.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
 ],
 "patagonia-buenos-aires-el-calafate-perito-moreno-e-ushuaia-28-ago-a-4-set": [
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F31822185%2Fpexels-photo-31822185.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.pexels.com/photos/31822185/pexels-photo-31822185.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop"
 ],
 "santiago-hub-providencia-vina-valparaiso-valle-nevado-vinicola-28-ago-a-1-set": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ],
 "neve-santiago": [
-"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+"https://images.weserv.nl/?url=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F39436814%2Fpexels-photo-39436814.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26w%3D1200%26h%3D630%26fit%3Dcrop&w=1200&h=630&fit=cover&output=jpg&q=80",
 "https://images.weserv.nl/?url=https%3A%2F%2Fphotos.hotelbeds.com%2Fgiata%2Fxl%2F69%2F696925%2F696925a_hb_a_010_20260909_182139.jpg&w=1200&h=630&fit=cover&output=jpg&q=80",
+"https://images.pexels.com/photos/39436814/pexels-photo-39436814.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
 "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg"
 ]
 }
