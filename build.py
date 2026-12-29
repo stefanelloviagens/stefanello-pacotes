@@ -585,7 +585,7 @@ def head(title, desc, url, img):
         lista += cands[:2]
         OG_MAP[chave] = lista
         import hashlib
-        og_img = f"{SITE}/og/{chave}.jpg?v=" + hashlib.md5(lista[0].encode()).hexdigest()[:8]
+        og_img = f"{SITE}/og/{chave}~" + hashlib.md5(lista[0].encode()).hexdigest()[:8] + ".jpg"
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(url)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(og_img)}"><meta property="og:image:secure_url" content="{e(og_img)}"><meta property="og:image:type" content="image/jpeg">{'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if ('pexels' in og_img or '/og/' in og_img) else ''}<meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(og_img)}"><meta property="og:locale" content="pt_BR">
