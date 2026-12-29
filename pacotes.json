@@ -101251,6 +101251,1300 @@
    "comparar": true,
    "opcaoNome": "CANCÚN · 7 noites com café da manhã (15 a 22/03)",
    "opcao": 2
+  },
+  {
+   "slug": "joao-pessoa-smart-hotel-tambau-city-tour-14-a-21-mar",
+   "destino": "João Pessoa",
+   "titulo": "João Pessoa no Smart Hotel, em Tambaú, com city tour",
+   "chamada": "Sete noites na orla de Tambaú com café da manhã, voos GOL até Recife, transfer Recife / João Pessoa / Recife e city tour pela cidade onde o sol nasce primeiro.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/99E2666423D33CA17D7B45A09438B8F1.jpg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-14",
+   "volta": "2027-03-21",
+   "idaTxt": "dom, 14 de mar",
+   "voltaTxt": "dom, 21 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre, até Recife)"
+    ],
+    [
+     "🏨",
+     "Smart Hotel, em Tambaú, quarto Standard casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer Recife / João Pessoa / Recife"
+    ],
+    [
+     "🏛️",
+     "City tour em João Pessoa"
+    ]
+   ],
+   "pix": "8.027,94",
+   "parcelas": 15,
+   "parcela": "575,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-29",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDA2NDd8MF5QGexEoVJmsNVEjvJa1J4",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 14 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h15",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/03",
+        "hora": "10:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "14/03",
+        "hora": "12:15",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1277",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "14/03",
+        "hora": "13:50",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "14/03",
+        "hora": "16:55",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1620",
+       "duracao": "3h05"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h35 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "dom, 21 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h15",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "21/03",
+        "hora": "10:40",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "21/03",
+        "hora": "14:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1615",
+       "duracao": "3h25"
+      },
+      {
+       "saida": {
+        "data": "21/03",
+        "hora": "15:15",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "21/03",
+        "hora": "16:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1278",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Smart Hotel João Pessoa",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "14/03 (14h)",
+    "checkout": "21/03 (12h)",
+    "tarifa": "Reembolsável até 11/03/2027",
+    "destaque": "🏖️ Na orla de Tambaú, com piscina na cobertura e vista pro mar",
+    "endereco": "Av. Nossa Senhora dos Navegantes, 602 · Tambaú, João Pessoa (PB)",
+    "mapa": "Smart Hotel, Av. Nossa Senhora dos Navegantes 602, Tambaú, João Pessoa",
+    "descricao": "Hotel em Tambaú, o bairro mais animado da orla de João Pessoa, perto da praia, de bares, restaurantes e da feirinha de artesanato. Tem piscina na cobertura com vista pro mar e café da manhã.",
+    "fotos": [
+     "https://media.omnibees.com/Images/2493/Property/1297366.png"
+    ],
+    "quarto": {
+     "nome": "Standard Casal",
+     "descricao": "Quarto de casal com ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Recife / hotel em João Pessoa / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular em veículo climatizado entre o Aeroporto de Recife e o hotel na orla de João Pessoa (cerca de 2h de estrada).",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour em João Pessoa",
+     "quando": "Data a combinar (terça a domingo)",
+     "descricao": "Dia inteiro com guia: Farol do Cabo Branco e Ponta do Seixas (o ponto mais oriental das Américas), Estação Cabo Branco, Centro Histórico, Praça Antenor Navarro, Hotel Globo, Mercado de Artesanato e degustação de cachaças no Empório Tem de Quê.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Algumas paradas são panorâmicas"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/99E2666423D33CA17D7B45A09438B8F1.jpg"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "8.611,59",
+     "por": "8.027,94",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 8.611,59."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 574,11 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.611,59",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 2,
+        "valor": "4.305,80",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 3,
+        "valor": "2.870,53",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 4,
+        "valor": "2.152,90",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 5,
+        "valor": "1.722,32",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 6,
+        "valor": "1.435,27",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 7,
+        "valor": "1.230,23",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 8,
+        "valor": "1.076,45",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 9,
+        "valor": "956,84",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 10,
+        "valor": "861,16",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 11,
+        "valor": "782,87",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 12,
+        "valor": "717,63",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 13,
+        "valor": "662,43",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 14,
+        "valor": "615,11",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 15,
+        "valor": "574,11",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.435,27 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.611,59",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 2,
+        "valor": "4.305,80",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 3,
+        "valor": "2.870,53",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 4,
+        "valor": "2.152,90",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 5,
+        "valor": "1.722,32",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 6,
+        "valor": "1.435,27",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.435,27 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "8.611,59",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 2,
+        "valor": "4.305,80",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 3,
+        "valor": "2.870,53",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 4,
+        "valor": "2.152,90",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 5,
+        "valor": "1.722,32",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       },
+       {
+        "n": 6,
+        "valor": "1.435,27",
+        "obs": "sem acréscimo",
+        "total": "8.611,59"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 330,
+   "inicial": true,
+   "fotoOg": "https://media.omnibees.com/Images/2493/Property/1297366.png"
+  },
+  {
+   "slug": "vila-velha-quality-suites-praia-da-costa-guarapari-anchieta-manguinhos-30-mar-a-6-abr",
+   "destino": "Vila Velha e Vitória",
+   "titulo": "Espírito Santo: Vila Velha, Guarapari, Anchieta e Manguinhos",
+   "chamada": "Sete noites no Quality Suites, na Praia da Costa, com café da manhã, voos GOL, transfer, city tour por Vitória e Vila Velha e passeios às praias de Guarapari, Anchieta e Manguinhos.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "9545492",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-30",
+   "volta": "2027-04-06",
+   "idaTxt": "ter, 30 de mar",
+   "voltaTxt": "ter, 6 de abr",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Quality Suites Vila Velha, Suíte Superior casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏙️",
+     "City tour por Vitória e Vila Velha"
+    ],
+    [
+     "🏖️",
+     "Passeio à Praia de Guarapari"
+    ],
+    [
+     "⛪",
+     "Passeio à Praia de Anchieta"
+    ],
+    [
+     "🦐",
+     "Passeio à Praia de Manguinhos"
+    ]
+   ],
+   "pix": "8.404,20",
+   "parcelas": 15,
+   "parcela": "601,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-29",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDA2MjV8MNBDny7Qt4gBlQ4gz1yKGsk",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 30 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 4h15",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "12:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "13:45",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1123",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "14:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "16:25",
+        "iata": "VIX",
+        "cidade": "Vitória",
+        "aeroporto": "Aeroporto de Vitória"
+       },
+       "voo": "G3 1348",
+       "duracao": "1h30"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 6 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h55",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/04",
+        "hora": "09:25",
+        "iata": "VIX",
+        "cidade": "Vitória",
+        "aeroporto": "Aeroporto de Vitória"
+       },
+       "chegada": {
+        "data": "06/04",
+        "hora": "11:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1349",
+       "duracao": "1h40"
+      },
+      {
+       "saida": {
+        "data": "06/04",
+        "hora": "14:40",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "06/04",
+        "hora": "16:20",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1280",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h35 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Quality Suites Vila Velha",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "30/03 (14h)",
+    "checkout": "06/04 (12h)",
+    "tarifa": "Reembolsável até 26/03/2027",
+    "destaque": "🏖️ Na Praia da Costa, a praia mais famosa de Vila Velha",
+    "endereco": "Av. Antônio Gil Veloso, 856 · Praia da Costa, Vila Velha (ES)",
+    "mapa": "Quality Suites Vila Velha, Av. Antonio Gil Veloso 856",
+    "descricao": "Hotel da rede Choice na orla da Praia da Costa, com suítes amplas e café da manhã, perto de restaurantes, do Convento da Penha e da Terceira Ponte.",
+    "fotos": [
+     "https://media.omnibees.com/Images/1991/Property/85055.jpg"
+    ],
+    "quarto": {
+     "nome": "Suíte Superior Casal",
+     "descricao": "Suíte de casal com ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Vitória / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Vitória e o hotel em Vila Velha.",
+     "info": [
+      "Serviço regular, compartilhado",
+      "1 mala de até 23 kg por pessoa no transfer"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/3D44FBDCC62F6E1E655687DA56D283AF.png"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏙️",
+     "nome": "City tour por Vitória e Vila Velha",
+     "quando": "Seg, ter, qui, sex ou dom (fora dos dias de chegada e volta)",
+     "descricao": "Orlas de Camburi, Praia do Canto e Praia da Costa, Terceira Ponte, Convento da Penha, Catedral de Vitória, Hortomercado, Espaço Baleia Jubarte e o monumento Vitória 360º.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Não inclui a van de subida do Convento da Penha, o ingresso do Espaço Baleia Jubarte e o almoço"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Praia de Guarapari",
+     "quando": "Segundas, quartas ou sábados",
+     "descricao": "Caminhada pelas principais praias do centro de Guarapari e tour a pé pelo centro histórico, com tempo pra banho de mar. Passeio de escuna opcional.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Cerca de 1h de Vitória pela Rodovia do Sol"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/15181120/pexels-photo-15181120.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛪",
+     "nome": "Praia de Anchieta",
+     "quando": "Quintas ou domingos",
+     "descricao": "Passeio a Anchieta, no litoral sul capixaba, cidade do Santuário Nacional de São José de Anchieta.",
+     "info": [
+      "Passeio compartilhado com outros turistas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🦐",
+     "nome": "Praia de Manguinhos",
+     "quando": "Terças ou sextas",
+     "descricao": "Vila de pescadores na Serra, famosa pela moqueca capixaba e pelo clima tranquilo de praia.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Alimentação não inclusa"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "9.008,11",
+     "por": "8.404,20",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.008,11."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 600,54 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.008,11",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 2,
+        "valor": "4.504,06",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 3,
+        "valor": "3.002,70",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 4,
+        "valor": "2.252,03",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 5,
+        "valor": "1.801,62",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 6,
+        "valor": "1.501,35",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 7,
+        "valor": "1.286,87",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 8,
+        "valor": "1.126,01",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 9,
+        "valor": "1.000,90",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 10,
+        "valor": "900,81",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 11,
+        "valor": "818,92",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 12,
+        "valor": "750,68",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 13,
+        "valor": "692,93",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 14,
+        "valor": "643,44",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 15,
+        "valor": "600,54",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.501,35 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.008,11",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 2,
+        "valor": "4.504,06",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 3,
+        "valor": "3.002,70",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 4,
+        "valor": "2.252,03",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 5,
+        "valor": "1.801,62",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 6,
+        "valor": "1.501,35",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.501,35 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.008,11",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 2,
+        "valor": "4.504,06",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 3,
+        "valor": "3.002,70",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 4,
+        "valor": "2.252,03",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 5,
+        "valor": "1.801,62",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       },
+       {
+        "n": 6,
+        "valor": "1.501,35",
+        "obs": "sem acréscimo",
+        "total": "9.008,11"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 331,
+   "inicial": true,
+   "fotoOg": "https://media.omnibees.com/Images/1991/Property/85055.jpg"
+  },
+  {
+   "slug": "maragogi-pousada-ponta-de-mangue-23-a-30-mar",
+   "destino": "Maragogi",
+   "titulo": "Maragogi: pousada pé no verde, a 1 km das piscinas naturais de Galés",
+   "chamada": "Sete noites em Maragogi, o Caribe brasileiro, numa pousada cercada de natureza a 450 m da Praia de Ponta de Mangue e a 1 km das piscinas naturais de Galés, com café da manhã e transfer do aeroporto de Recife.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "18149722",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-03-23",
+   "volta": "2027-03-30",
+   "idaTxt": "ter, 23 de mar",
+   "voltaTxt": "ter, 30 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre, até Recife)"
+    ],
+    [
+     "🏨",
+     "Pousada Ponta de Mangue, apto Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Recife / pousada / aeroporto"
+    ]
+   ],
+   "pix": "8.867,10",
+   "parcelas": 15,
+   "parcela": "634,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-29",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDA2NzZ8MNrGkGHrrIvGHbGrz2Um3xU",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 23 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 7h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/03",
+        "hora": "07:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "08:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "23/03",
+        "hora": "11:40",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "14:50",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "G3 1614",
+       "duracao": "3h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h05 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 30 de mar",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "11:00",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "14:25",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1615",
+       "duracao": "3h25"
+      },
+      {
+       "saida": {
+        "data": "30/03",
+        "hora": "16:10",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "30/03",
+        "hora": "17:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1278",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h45 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Ponta de Mangue",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "23/03 (14h)",
+    "checkout": "30/03 (12h)",
+    "tarifa": "Reembolsável até 15/03/2027",
+    "destaque": "🏝️ A 1 km das piscinas naturais de Galés e a 450 m da Praia de Ponta de Mangue, por trilha dentro da pousada",
+    "endereco": "Rodovia AL-101 Norte, km 105 · Maragogi (AL)",
+    "mapa": "Pousada Ponta de Mangue, Maragogi",
+    "descricao": "Pousada cercada de verde na Praia de Ponta de Mangue, em Maragogi. Uma trilha de 450 m dentro da propriedade, entre árvores e o canto dos pássaros, leva até a praia de água transparente e azulada. Fica a 1 km das piscinas naturais de Galés e a 8 km do centro de Maragogi, com piscinas, recepção 24 horas, Wi-Fi nas áreas comuns e café da manhã.",
+    "fotos": [
+     "https://media.omnibees.com/Images/11743/Property/1095994.jpg",
+     "https://media.omnibees.com/Images/11743/Property/832290.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/832288.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1318943.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1155252.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1095768.jpg",
+     "https://media.omnibees.com/Images/11743/Property/720706.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1092976.jpg",
+     "https://media.omnibees.com/Images/11743/Property/1155253.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/1318968.jpeg",
+     "https://media.omnibees.com/Images/11743/Property/735107.jpg"
+    ],
+    "quarto": {
+     "nome": "Apartamento Casal",
+     "descricao": "Apartamento confortável pra casal, com ar-condicionado, TV e frigobar.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/11743/Property/1138697.jpeg",
+      "https://media.omnibees.com/Images/11743/Property/1243501.jpeg",
+      "https://media.omnibees.com/Images/11743/Property/1243506.jpeg"
+     ]
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto de Recife → pousada → aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Traslado regular entre o Aeroporto de Recife e a pousada em Maragogi. Na volta, a saída da pousada é cerca de 5h antes do voo.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/33EC8E9745FB96430802049096688A17.jpg"
+     ]
+    },
+    {
+     "tipo": "Dica",
+     "icone": "🌊",
+     "nome": "Melhor maré pras piscinas naturais",
+     "quando": "24/03 (0,2 m às 10h55) e 25/03 (0,3 m às 11h31)",
+     "descricao": "As piscinas naturais de Galés ficam no auge com a maré baixa. Nessa viagem, os melhores dias são 24 e 25 de março, no fim da manhã. O passeio de lancha pode ser contratado direto em Maragogi.",
+     "info": [
+      "Fonte: tábua de marés de Paripueira 2027"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "9.503,52",
+     "por": "8.867,10",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 9.503,52."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 633,57 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.503,52",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 2,
+        "valor": "4.751,76",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 3,
+        "valor": "3.167,84",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 4,
+        "valor": "2.375,88",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 5,
+        "valor": "1.900,70",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 6,
+        "valor": "1.583,92",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 7,
+        "valor": "1.357,65",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 8,
+        "valor": "1.187,94",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 9,
+        "valor": "1.055,95",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 10,
+        "valor": "950,35",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 11,
+        "valor": "863,96",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 12,
+        "valor": "791,96",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 13,
+        "valor": "731,04",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 14,
+        "valor": "678,82",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 15,
+        "valor": "633,57",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.583,92 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.503,52",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 2,
+        "valor": "4.751,76",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 3,
+        "valor": "3.167,84",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 4,
+        "valor": "2.375,88",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 5,
+        "valor": "1.900,70",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 6,
+        "valor": "1.583,92",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.583,92 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "9.503,52",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 2,
+        "valor": "4.751,76",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 3,
+        "valor": "3.167,84",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 4,
+        "valor": "2.375,88",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 5,
+        "valor": "1.900,70",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       },
+       {
+        "n": 6,
+        "valor": "1.583,92",
+        "obs": "sem acréscimo",
+        "total": "9.503,52"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 332,
+   "inicial": true
   }
  ],
  "campanhas": [
