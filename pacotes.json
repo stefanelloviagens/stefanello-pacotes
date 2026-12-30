@@ -103802,6 +103802,1282 @@
    "comparar": true,
    "opcaoNome": "BÚZIOS · 7 noites com café, Pousada Villegaignon (10 a 17/05)",
    "opcao": 1
+  },
+  {
+   "slug": "andressa-ilheus-cana-brava-all-inclusive-12-a-18-jan",
+   "destino": "Ilhéus",
+   "titulo": "Ilhéus: Cana Brava All Inclusive Resort",
+   "chamada": "Seis noites no Cana Brava, pé na areia no litoral sul da Bahia, com tudo incluído, voos LATAM saindo de Porto Alegre e transfer.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive",
+   "foto": "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/a263d454.jpg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-01-12",
+   "volta": "2027-01-18",
+   "idaTxt": "ter, 12 de jan",
+   "voltaTxt": "seg, 18 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Cana Brava All Inclusive Resort, Apartamento Luxo"
+    ],
+    [
+     "🍹",
+     "All Inclusive: refeições, petiscos e bebidas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto"
+    ]
+   ],
+   "pix": "20.545,42",
+   "parcelas": 15,
+   "parcela": "1.471,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU2OTN8MLi_9mcdgOOc_MTLRCOTNlw",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 12 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/01",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/01",
+        "hora": "12:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4597",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "12/01",
+        "hora": "15:00",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "12/01",
+        "hora": "17:10",
+        "iata": "IOS",
+        "cidade": "Ilhéus",
+        "aeroporto": "Aeroporto de Ilhéus"
+       },
+       "voo": "LA 3254",
+       "duracao": "2h10"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 18 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h10",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "18/01",
+        "hora": "10:50",
+        "iata": "IOS",
+        "cidade": "Ilhéus",
+        "aeroporto": "Aeroporto de Ilhéus"
+       },
+       "chegada": {
+        "data": "18/01",
+        "hora": "13:00",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3593",
+       "duracao": "2h10"
+      },
+      {
+       "saida": {
+        "data": "18/01",
+        "hora": "15:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "18/01",
+        "hora": "17:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3630",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h15 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Cana Brava All Inclusive Resort",
+    "regime": "All inclusive",
+    "noites": 6,
+    "checkin": "12/01 (15h)",
+    "checkout": "18/01 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "Acesso direto à praia · piscina de borda infinita",
+    "endereco": "Rodovia Ilhéus–Canavieiras · Ilhéus (BA)",
+    "descricao": "Resort no litoral sul da Bahia, na terra do chocolate, com acesso direto à praia e três piscinas, entre elas a nova piscina de borda infinita. Tem caiaque e stand-up paddle, o Cana Adventure (tirolesa, arvorismo e parede de escalada), quadras, recreação com monitores, Clubinho do Sol para crianças a partir de 3 anos e Baby Copa 24h.",
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE: 3 restaurantes e 7 bares liberados",
+     "resumo": "Tudo que é servido nos restaurantes e bares do resort já está pago, o dia inteiro.",
+     "inclui": [
+      "Café da manhã completo",
+      "Almoço variado",
+      "Jantares temáticos todos os dias",
+      "Petiscos ao longo do dia: pizzas, hambúrgueres, massas e frutos do mar",
+      "Bebidas à vontade nos 7 bares, com e sem álcool",
+      "Atividades: caiaque, stand-up paddle, tirolesa, arvorismo e escalada"
+     ],
+     "naoInclui": [
+      "Bebidas importadas e rótulos premium",
+      "Serviços de spa e massagens",
+      "Passeios fora do resort"
+     ]
+    },
+    "fotos": [
+     "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/a263d454.jpg",
+     "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/ce989636.jpg",
+     "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/7cc51722.jpg",
+     "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/e1d360c3.jpg",
+     "https://images.trvl-media.com/lodging/4000000/3960000/3957900/3957885/c0a65163.jpg",
+     "https://media.infotravel.com.br/image/upload/c_crop,h_480,w_800/340A4B965C503EC713987E7449D9CFDF.png"
+    ],
+    "quarto": {
+     "nome": "Apartamento Luxo",
+     "descricao": "Apartamento com varanda e brisa do mar, com 1 cama de casal + 2 de solteiro (ou casal + solteiro + sofá-cama). Acomoda até 4 pessoas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Varanda",
+      "TV",
+      "Frigobar",
+      "Cofre",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/2281/RoomTypes/5903083.png",
+      "https://media.omnibees.com/Images/2281/RoomTypes/1496275.jpg",
+      "https://media.omnibees.com/Images/2281/RoomTypes/1497133.jpeg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Ilhéus e o resort, na ida e na volta. Pode ter espera de até 40 minutos.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "22.051,39",
+     "por": "20.545,42",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 22.051,39."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.470,09 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.051,39",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 2,
+        "valor": "11.025,69",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 3,
+        "valor": "7.350,46",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 4,
+        "valor": "5.512,85",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 5,
+        "valor": "4.410,28",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 6,
+        "valor": "3.675,23",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 7,
+        "valor": "3.150,20",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 8,
+        "valor": "2.756,42",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 9,
+        "valor": "2.450,15",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 10,
+        "valor": "2.205,14",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 11,
+        "valor": "2.004,67",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 12,
+        "valor": "1.837,62",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 13,
+        "valor": "1.696,26",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 14,
+        "valor": "1.575,10",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 15,
+        "valor": "1.470,09",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.675,23 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.051,39",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 2,
+        "valor": "11.025,69",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 3,
+        "valor": "7.350,46",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 4,
+        "valor": "5.512,85",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 5,
+        "valor": "4.410,28",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 6,
+        "valor": "3.675,23",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.675,23 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.051,39",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 2,
+        "valor": "11.025,69",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 3,
+        "valor": "7.350,46",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 4,
+        "valor": "5.512,85",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 5,
+        "valor": "4.410,28",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       },
+       {
+        "n": 6,
+        "valor": "3.675,23",
+        "obs": "sem acréscimo",
+        "total": "22.051,39"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 336,
+   "inicial": false,
+   "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
+   "opcao": 1,
+   "opcaoNome": "CANA BRAVA · Ilhéus/BA (12 a 18/01)",
+   "comparar": true,
+   "internacional": false
+  },
+  {
+   "slug": "andressa-vila-gale-alagoas-all-inclusive-14-a-20-jan",
+   "destino": "Barra de Santo Antônio",
+   "titulo": "Vila Galé Alagoas All Inclusive",
+   "chamada": "Seis noites no Vila Galé Alagoas, resort pé na areia na Praia do Carro Quebrado, com tudo incluído, voos LATAM e transfer do aeroporto de Maceió.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.omnibees.com/Images/13580/Property/5856197.jpg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-01-14",
+   "volta": "2027-01-20",
+   "idaTxt": "qui, 14 de jan",
+   "voltaTxt": "qua, 20 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Vila Galé Alagoas, Apartamento"
+    ],
+    [
+     "🍹",
+     "All Inclusive: refeições, lanches e bebidas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Maceió / resort / aeroporto"
+    ]
+   ],
+   "pix": "21.197,77",
+   "parcelas": 15,
+   "parcela": "1.519,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU2OTB8MGIJ7k1bqSIRG_ftoKuMOx8",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 14 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Brasília · 6h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/01",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "14/01",
+        "hora": "13:35",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "LA 3952",
+       "duracao": "2h30"
+      },
+      {
+       "saida": {
+        "data": "14/01",
+        "hora": "14:45",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "14/01",
+        "hora": "17:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "LA 3760",
+       "duracao": "2h25"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Brasília"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 20 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "20/01",
+        "hora": "13:15",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "20/01",
+        "hora": "16:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3451",
+       "duracao": "3h05"
+      },
+      {
+       "saida": {
+        "data": "20/01",
+        "hora": "17:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "20/01",
+        "hora": "19:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3422",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Vila Galé Alagoas",
+    "regime": "All Inclusive",
+    "noites": 6,
+    "checkin": "14/01 (15h)",
+    "checkout": "20/01 (12h)",
+    "tarifa": "Não reembolsável",
+    "destaque": "🏖️ Pé na areia na Praia do Carro Quebrado, a 40 km de Maceió",
+    "endereco": "Barra de Santo Antônio (AL)",
+    "mapa": "Vila Galé Alagoas, Barra de Santo Antônio",
+    "descricao": "Resort grande e completo: 4 piscinas (uma de 100 m), parque aquático, 7 restaurantes, 5 bares, spa, boate e quadra de beach tênis, de frente pra Praia do Carro Quebrado, com coqueiros e falésias.",
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE: refeições e bebidas inclusas",
+     "resumo": "As refeições e as bebidas servidas nos restaurantes e bares do resort já estão pagas.",
+     "inclui": [
+      "Café da manhã, almoço e jantar",
+      "Lanches ao longo do dia",
+      "Bebidas com e sem álcool nos bares do resort",
+      "Piscinas, parque aquático e programação de atividades"
+     ],
+     "naoInclui": [
+      "Spa e massagens",
+      "Passeios fora do resort",
+      "Bebidas e serviços premium cobrados à parte (confirmar no check-in)"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/13580/Property/5856197.jpg",
+     "https://media.omnibees.com/Images/13580/Property/5853255.jpg",
+     "https://media.omnibees.com/Images/13580/Property/5853256.jpg"
+    ],
+    "quarto": {
+     "nome": "Apartamento",
+     "descricao": "Apartamento de casal com ar-condicionado e TV.",
+     "comodidades": [],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Maceió e o resort em Barra de Santo Antônio. Pode ter espera de cerca de 50 minutos no aeroporto. Na volta, a saída é cerca de 5h antes do voo.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/35FBEE47AEC40E00AEAB425B2A4C15EC.JPEG"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "22.774,23",
+     "por": "21.197,77",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 22.774,23."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.518,28 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.774,23",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 2,
+        "valor": "11.387,11",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 3,
+        "valor": "7.591,41",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 4,
+        "valor": "5.693,56",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 5,
+        "valor": "4.554,85",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 6,
+        "valor": "3.795,70",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 7,
+        "valor": "3.253,46",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 8,
+        "valor": "2.846,78",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 9,
+        "valor": "2.530,47",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 10,
+        "valor": "2.277,42",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 11,
+        "valor": "2.070,38",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 12,
+        "valor": "1.897,85",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 13,
+        "valor": "1.751,86",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 14,
+        "valor": "1.626,73",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 15,
+        "valor": "1.518,28",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 3.795,70 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.774,23",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 2,
+        "valor": "11.387,11",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 3,
+        "valor": "7.591,41",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 4,
+        "valor": "5.693,56",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 5,
+        "valor": "4.554,85",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 6,
+        "valor": "3.795,70",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 3.795,70 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "22.774,23",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 2,
+        "valor": "11.387,11",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 3,
+        "valor": "7.591,41",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 4,
+        "valor": "5.693,56",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 5,
+        "valor": "4.554,85",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       },
+       {
+        "n": 6,
+        "valor": "3.795,70",
+        "obs": "sem acréscimo",
+        "total": "22.774,23"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 337,
+   "inicial": false,
+   "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
+   "comparar": true,
+   "opcao": 2,
+   "opcaoNome": "VILA GALÉ ALAGOAS · Barra de Santo Antônio/AL (14 a 20/01)",
+   "fotoOg": "https://media.omnibees.com/Images/13580/Property/5856197.jpg"
+  },
+  {
+   "slug": "andressa-maceio-mar-resort-all-inclusive-14-a-20-jan",
+   "destino": "Maceió",
+   "titulo": "Maceió Mar Resort All Inclusive, em Ipioca",
+   "chamada": "Seis noites no Maceió Mar Resort, de frente pras piscinas naturais de Ipioca, com tudo incluído, voos LATAM e transfer.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.omnibees.com/Images/18516/Property/5380042.jpeg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-01-14",
+   "volta": "2027-01-20",
+   "idaTxt": "qui, 14 de jan",
+   "voltaTxt": "qua, 20 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Maceió Mar Resort, apto Superior"
+    ],
+    [
+     "🍹",
+     "All Inclusive: refeições, lanches e bebidas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto"
+    ]
+   ],
+   "pix": "24.886,17",
+   "parcelas": 15,
+   "parcela": "1.783,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU2OTV8MPEe-9F5Mktm0Mphu8oOfbo",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 14 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Brasília · 6h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/01",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "14/01",
+        "hora": "13:35",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "LA 3952",
+       "duracao": "2h30"
+      },
+      {
+       "saida": {
+        "data": "14/01",
+        "hora": "14:45",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "14/01",
+        "hora": "17:10",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "voo": "LA 3760",
+       "duracao": "2h25"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Brasília"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 20 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 6h",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "20/01",
+        "hora": "13:15",
+        "iata": "MCZ",
+        "cidade": "Maceió",
+        "aeroporto": "Aeroporto Zumbi dos Palmares"
+       },
+       "chegada": {
+        "data": "20/01",
+        "hora": "16:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 3451",
+       "duracao": "3h05"
+      },
+      {
+       "saida": {
+        "data": "20/01",
+        "hora": "17:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "20/01",
+        "hora": "19:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3422",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h10 em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Maceió Mar Resort All Inclusive",
+    "regime": "All Inclusive",
+    "noites": 6,
+    "checkin": "14/01 (15h)",
+    "checkout": "20/01 (12h)",
+    "tarifa": "Reembolsável até 30/12/2026",
+    "destaque": "🍹 All Inclusive de frente pro mar em Ipioca",
+    "endereco": "Av. General Luiz de França Albuquerque, km 25 · Ipioca, Maceió (AL)",
+    "mapa": "Maceió Mar Resort All Inclusive, Ipioca, Maceió",
+    "descricao": "Resort All Inclusive na Praia de Ipioca, onde começa a barreira de corais, com piscinas naturais de águas mornas em frente, estrutura de lazer pé na areia, piscinas e restaurantes.",
+    "refeicoes": "All Inclusive (pensão completa com bebidas)",
+    "fotos": [
+     "https://media.omnibees.com/Images/18516/Property/5380042.jpeg",
+     "https://media.omnibees.com/Images/18516/Property/1345161.jpg",
+     "https://media.omnibees.com/Images/18516/Property/1282514.jpg"
+    ],
+    "quarto": {
+     "nome": "Superior (1 cama de casal e 1 de solteiro)",
+     "descricao": "Apartamento com cama de casal e de solteiro, ar-condicionado e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": []
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE: refeições e bebidas inclusas",
+     "resumo": "As refeições e as bebidas servidas nos restaurantes e bares do resort já estão pagas.",
+     "inclui": [
+      "Café da manhã, almoço e jantar",
+      "Lanches ao longo do dia",
+      "Bebidas com e sem álcool nos bares do resort"
+     ],
+     "naoInclui": [
+      "Passeios fora do resort",
+      "Bebidas e serviços premium cobrados à parte (confirmar no check-in)"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Maceió e o resort no litoral norte, no horário do voo.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "26.740,25",
+     "por": "24.886,17",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 26.740,25."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.782,68 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "26.740,25",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 2,
+        "valor": "13.370,12",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 3,
+        "valor": "8.913,42",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 4,
+        "valor": "6.685,06",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 5,
+        "valor": "5.348,05",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 6,
+        "valor": "4.456,71",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 7,
+        "valor": "3.820,04",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 8,
+        "valor": "3.342,53",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 9,
+        "valor": "2.971,14",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 10,
+        "valor": "2.674,03",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 11,
+        "valor": "2.430,93",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 12,
+        "valor": "2.228,35",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 13,
+        "valor": "2.056,94",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 14,
+        "valor": "1.910,02",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 15,
+        "valor": "1.782,68",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 4.456,71 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "26.740,25",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 2,
+        "valor": "13.370,12",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 3,
+        "valor": "8.913,42",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 4,
+        "valor": "6.685,06",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 5,
+        "valor": "5.348,05",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 6,
+        "valor": "4.456,71",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 4.456,71 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "26.740,25",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 2,
+        "valor": "13.370,12",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 3,
+        "valor": "8.913,42",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 4,
+        "valor": "6.685,06",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 5,
+        "valor": "5.348,05",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       },
+       {
+        "n": 6,
+        "valor": "4.456,71",
+        "obs": "sem acréscimo",
+        "total": "26.740,25"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 338,
+   "inicial": false,
+   "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
+   "comparar": true,
+   "opcao": 3,
+   "opcaoNome": "MACEIÓ MAR RESORT · Ipioca, Maceió/AL (14 a 20/01)",
+   "fotoOg": "https://media.omnibees.com/Images/18516/Property/5380042.jpeg"
   }
  ],
  "campanhas": [
