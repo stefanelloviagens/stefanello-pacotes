@@ -100427,7 +100427,7 @@
    "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
    "comparar": true,
    "opcaoNome": "CANCÚN · 7 noites ALL INCLUSIVE (15 a 22/03)",
-   "opcao": 3
+   "opcao": 6
   },
   {
    "slug": "buzios-pousada-vila-do-mar-passeio-de-barco-4-pessoas-22-a-29-mai",
@@ -100807,7 +100807,7 @@
    "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
    "comparar": true,
    "opcaoNome": "BÚZIOS · 7 noites com café da manhã (22 a 29/05)",
-   "opcao": 1
+   "opcao": 2
   },
   {
    "slug": "cancun-krystal-punta-cancun-cafe-da-manha-4-pessoas-15-a-22-mar",
@@ -101250,7 +101250,7 @@
    "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
    "comparar": true,
    "opcaoNome": "CANCÚN · 7 noites com café da manhã (15 a 22/03)",
-   "opcao": 2
+   "opcao": 5
   },
   {
    "slug": "joao-pessoa-smart-hotel-tambau-city-tour-14-a-21-mar",
@@ -102542,6 +102542,1278 @@
    },
    "cod": 332,
    "inicial": true
+  },
+  {
+   "slug": "cancun-imperial-las-perlas-sem-refeicao-4-pessoas-15-a-22-mar",
+   "destino": "Cancún",
+   "titulo": "Cancún econômico no Imperial las Perlas, na Zona Hoteleira",
+   "chamada": "Sete noites no Imperial las Perlas, de frente pro mar na Zona Hoteleira, só hospedagem, com voos LATAM, transfer e seguro viagem. A opção mais em conta pra Cancún.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
+   "foto": "https://photos.hotelbeds.com/giata/xl/13/134311/134311a_hb_ro_013_20260107_203705.jpg",
+   "img": "",
+   "pessoas": 4,
+   "dias": 9,
+   "noites": 7,
+   "ida": "2027-03-15",
+   "volta": "2027-03-22",
+   "idaTxt": "seg, 15 de mar",
+   "voltaTxt": "seg, 22 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre, conexão em Lima)"
+    ],
+    [
+     "🏨",
+     "Imperial las Perlas, 2 quartos Double Standard"
+    ],
+    [
+     "🛏️",
+     "Só hospedagem (refeições não inclusas)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🩺",
+     "Seguro viagem internacional"
+    ]
+   ],
+   "pix": "25.732,37",
+   "parcelas": 15,
+   "parcela": "1.827,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU2NTZ8MLNJBHcCUi4jL8wtIh_UhCE",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 15 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima · 12h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/03",
+        "hora": "07:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "15/03",
+        "hora": "10:25",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2423",
+       "duracao": "4h55"
+      },
+      {
+       "saida": {
+        "data": "15/03",
+        "hora": "11:50",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "15/03",
+        "hora": "17:35",
+        "iata": "CUN",
+        "cidade": "Cancún",
+        "aeroporto": "Aeroporto Internacional de Cancún"
+       },
+       "voo": "LA 2456",
+       "duracao": "5h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h25 em Lima"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 22 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima · chega 23/03 às 6h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/03",
+        "hora": "16:10",
+        "iata": "CUN",
+        "cidade": "Cancún",
+        "aeroporto": "Aeroporto Internacional de Cancún"
+       },
+       "chegada": {
+        "data": "22/03",
+        "hora": "21:30",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2459",
+       "duracao": "5h20"
+      },
+      {
+       "saida": {
+        "data": "22/03",
+        "hora": "23:55",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "06:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 2422",
+       "duracao": "4h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h25 em Lima"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Imperial las Perlas",
+    "regime": "Sem refeição",
+    "noites": 7,
+    "checkin": "15/03 (15h)",
+    "checkout": "22/03 (12h)",
+    "tarifa": "Reembolsável até 24/02/2027",
+    "destaque": "🏖️ Pé na areia na Zona Hoteleira, a 10 minutos da área de compras e baladas",
+    "endereco": "Zona Hoteleira, Cancún",
+    "mapa": "Imperial Las Perlas Hotel, Cancun",
+    "descricao": "Hotel familiar de frente pro mar do Caribe, com acesso direto à praia, piscina, piscina infantil, restaurante, Wi-Fi grátis e esportes aquáticos (caiaque e parasail). Fica a 25 minutos do aeroporto e a 10 minutos da principal área de compras e vida noturna.",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "SÓ HOSPEDAGEM: nenhuma refeição inclusa",
+     "resumo": "Nesta opção não tem refeição inclusa, nem o café da manhã. Dá pra comer no restaurante do hotel (pago à parte) ou nos restaurantes da Zona Hoteleira.",
+     "inclui": [
+      "Hospedagem",
+      "Wi-Fi grátis",
+      "Piscina e acesso direto à praia"
+     ],
+     "naoInclui": [
+      "Café da manhã (o hotel oferece com cobrança à parte)",
+      "Almoço e jantar",
+      "Bebidas e lanches"
+     ]
+    },
+    "fotos": [
+     "https://photos.hotelbeds.com/giata/xl/13/134311/134311a_hb_ro_013_20260107_203705.jpg",
+     "https://photos.hotelbeds.com/giata/xl/13/134311/134311a_hb_r_001_20251004_213612.jpg",
+     "https://photos.hotelbeds.com/giata/xl/13/134311/134311a_hb_ro_008_20251004_192000.jpg"
+    ],
+    "quarto": {
+     "nome": "2 quartos Double Standard",
+     "descricao": "Dois quartos Double Standard, um para cada casal.",
+     "comodidades": [],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Cancún e o hotel na Zona Hoteleira, com encontro com o representante no primeiro dia.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A3258CE4D95F45A555D96B0829EC1FBE.jpg"
+     ]
+    },
+    {
+     "tipo": "Seguro",
+     "icone": "🩺",
+     "nome": "Seguro viagem",
+     "quando": "15 a 22/03",
+     "descricao": "Seguro viagem internacional pra todo o período da viagem, para as 4 pessoas.",
+     "info": [
+      "Plano Hero 30"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "27.393,17",
+     "por": "25.732,37",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 27.393,17."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.826,21 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "27.393,17",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 2,
+        "valor": "13.696,58",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 3,
+        "valor": "9.131,06",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 4,
+        "valor": "6.848,29",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 5,
+        "valor": "5.478,63",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 6,
+        "valor": "4.565,53",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 7,
+        "valor": "3.913,31",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 8,
+        "valor": "3.424,15",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 9,
+        "valor": "3.043,69",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 10,
+        "valor": "2.739,32",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 11,
+        "valor": "2.490,29",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 12,
+        "valor": "2.282,76",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 13,
+        "valor": "2.107,17",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 14,
+        "valor": "1.956,65",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 15,
+        "valor": "1.826,21",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 4.565,53 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "27.393,17",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 2,
+        "valor": "13.696,58",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 3,
+        "valor": "9.131,06",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 4,
+        "valor": "6.848,29",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 5,
+        "valor": "5.478,63",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 6,
+        "valor": "4.565,53",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 4.565,53 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "27.393,17",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 2,
+        "valor": "13.696,58",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 3,
+        "valor": "9.131,06",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 4,
+        "valor": "6.848,29",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 5,
+        "valor": "5.478,63",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       },
+       {
+        "n": 6,
+        "valor": "4.565,53",
+        "obs": "sem acréscimo",
+        "total": "27.393,17"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 333,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "4 pessoas (2 casais)",
+   "fotoOg": "https://photos.hotelbeds.com/giata/xl/13/134311/134311a_hb_ro_013_20260107_203705.jpg",
+   "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
+   "comparar": true,
+   "opcaoNome": "CANCÚN · 7 noites SÓ HOSPEDAGEM, Imperial las Perlas (15 a 22/03)",
+   "opcao": 3
+  },
+  {
+   "slug": "cancun-maya-caribe-faranda-all-inclusive-4-pessoas-15-a-22-mar",
+   "destino": "Cancún",
+   "titulo": "Cancún All Inclusive econômico no Maya Caribe by Faranda",
+   "chamada": "Sete noites no Maya Caribe by Faranda, pé na areia na Zona Hoteleira, com tudo incluído, voos LATAM, transfer e seguro viagem.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
+   "foto": "https://photos.hotelbeds.com/giata/xl/00/008410/008410a_hb_a_019.jpg",
+   "img": "",
+   "pessoas": 4,
+   "dias": 9,
+   "noites": 7,
+   "ida": "2027-03-15",
+   "volta": "2027-03-22",
+   "idaTxt": "seg, 15 de mar",
+   "voltaTxt": "seg, 22 de mar",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre, conexão em Lima)"
+    ],
+    [
+     "🏨",
+     "Maya Caribe by Faranda, 2 quartos Double Standard"
+    ],
+    [
+     "🍹",
+     "All Inclusive: refeições, lanches e bebidas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🩺",
+     "Seguro viagem internacional"
+    ]
+   ],
+   "pix": "34.195,96",
+   "parcelas": 15,
+   "parcela": "2.432,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU2NjF8MJdBc2bSfL_I_sSU8o3lEac",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 15 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima · 12h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/03",
+        "hora": "07:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "15/03",
+        "hora": "10:25",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2423",
+       "duracao": "4h55"
+      },
+      {
+       "saida": {
+        "data": "15/03",
+        "hora": "11:50",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "15/03",
+        "hora": "17:35",
+        "iata": "CUN",
+        "cidade": "Cancún",
+        "aeroporto": "Aeroporto Internacional de Cancún"
+       },
+       "voo": "LA 2456",
+       "duracao": "5h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h25 em Lima"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 22 de mar",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Lima · chega 23/03 às 6h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/03",
+        "hora": "16:10",
+        "iata": "CUN",
+        "cidade": "Cancún",
+        "aeroporto": "Aeroporto Internacional de Cancún"
+       },
+       "chegada": {
+        "data": "22/03",
+        "hora": "21:30",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "voo": "LA 2459",
+       "duracao": "5h20"
+      },
+      {
+       "saida": {
+        "data": "22/03",
+        "hora": "23:55",
+        "iata": "LIM",
+        "cidade": "Lima",
+        "aeroporto": "Aeroporto Jorge Chávez"
+       },
+       "chegada": {
+        "data": "23/03",
+        "hora": "06:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 2422",
+       "duracao": "4h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h25 em Lima"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Maya Caribe by Faranda",
+    "regime": "All Inclusive",
+    "noites": 7,
+    "checkin": "15/03 (15h)",
+    "checkout": "22/03 (12h)",
+    "tarifa": "Reembolsável até 25/02/2027",
+    "destaque": "🏖️ Na primeira linha da praia, com praia privativa, na Zona Hoteleira",
+    "endereco": "Zona Hoteleira, Cancún",
+    "mapa": "Hotel Maya Caribe by Faranda, Cancun",
+    "descricao": "Hotel em estilo mexicano na primeira linha da praia de Cancún, com praia privativa, piscina, terraço com espreguiçadeiras e vista pro mar, restaurante de cozinha local e internacional e bar na piscina. Fica perto do centro, das lojas e da vida noturna.",
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE: refeições e bebidas inclusas",
+     "resumo": "As refeições e as bebidas servidas no restaurante e nos bares do hotel já estão pagas.",
+     "inclui": [
+      "Café da manhã, almoço e jantar no restaurante do hotel",
+      "Lanches no bar da piscina",
+      "Bebidas com e sem álcool nos bares do hotel"
+     ],
+     "naoInclui": [
+      "Passeios fora do hotel",
+      "Bebidas e serviços premium cobrados à parte pelo hotel (confirmar no check-in)",
+      "Gorjetas (opcionais)"
+     ]
+    },
+    "fotos": [
+     "https://photos.hotelbeds.com/giata/xl/00/008410/008410a_hb_a_019.jpg",
+     "https://photos.hotelbeds.com/giata/xl/00/008410/008410a_hb_ro_039.jpg",
+     "https://photos.hotelbeds.com/giata/xl/00/008410/008410a_hb_r_002.jpg"
+    ],
+    "quarto": {
+     "nome": "2 quartos Double Standard",
+     "descricao": "Dois quartos Double Standard, um para cada casal.",
+     "comodidades": [],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o Aeroporto de Cancún e o hotel na Zona Hoteleira, com encontro com o representante no primeiro dia.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A3258CE4D95F45A555D96B0829EC1FBE.jpg"
+     ]
+    },
+    {
+     "tipo": "Seguro",
+     "icone": "🩺",
+     "nome": "Seguro viagem",
+     "quando": "15 a 22/03",
+     "descricao": "Seguro viagem internacional pra todo o período da viagem, para as 4 pessoas.",
+     "info": [
+      "Plano Hero 30"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "36.478,93",
+     "por": "34.195,96",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 36.478,93."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 2.431,93 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "36.478,93",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 2,
+        "valor": "18.239,47",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 3,
+        "valor": "12.159,64",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 4,
+        "valor": "9.119,73",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 5,
+        "valor": "7.295,79",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 6,
+        "valor": "6.079,82",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 7,
+        "valor": "5.211,28",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 8,
+        "valor": "4.559,87",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 9,
+        "valor": "4.053,21",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 10,
+        "valor": "3.647,89",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 11,
+        "valor": "3.316,27",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 12,
+        "valor": "3.039,91",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 13,
+        "valor": "2.806,07",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 14,
+        "valor": "2.605,64",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 15,
+        "valor": "2.431,93",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 6.079,82 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "36.478,93",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 2,
+        "valor": "18.239,47",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 3,
+        "valor": "12.159,64",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 4,
+        "valor": "9.119,73",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 5,
+        "valor": "7.295,79",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 6,
+        "valor": "6.079,82",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 6.079,82 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "36.478,93",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 2,
+        "valor": "18.239,47",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 3,
+        "valor": "12.159,64",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 4,
+        "valor": "9.119,73",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 5,
+        "valor": "7.295,79",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       },
+       {
+        "n": 6,
+        "valor": "6.079,82",
+        "obs": "sem acréscimo",
+        "total": "36.478,93"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 334,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "4 pessoas (2 casais)",
+   "fotoOg": "https://photos.hotelbeds.com/giata/xl/00/008410/008410a_hb_a_019.jpg",
+   "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
+   "comparar": true,
+   "opcaoNome": "CANCÚN · 7 noites ALL INCLUSIVE, Maya Caribe (15 a 22/03)",
+   "opcao": 4
+  },
+  {
+   "slug": "buzios-pousada-villegaignon-4-pessoas-10-a-17-mai",
+   "destino": "Búzios",
+   "titulo": "Búzios econômico na Pousada Villegaignon, no centro",
+   "chamada": "Sete noites no centro de Búzios, pertinho da Rua das Pedras e da Orla Bardot, com café da manhã, voos LATAM até o Rio (Santos Dumont) e transfer Rio / Búzios / Rio.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas · All inclusive no Caribe",
+   "foto": "https://media.omnibees.com/Images/6214/Property/2241058.jpg",
+   "img": "",
+   "pessoas": 4,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-05-10",
+   "volta": "2027-05-17",
+   "idaTxt": "seg, 10 de mai",
+   "voltaTxt": "seg, 17 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, Porto Alegre / Rio Santos Dumont, conexão em Congonhas)"
+    ],
+    [
+     "🏨",
+     "Pousada Villegaignon, 2 apartamentos Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer Rio / Búzios / Rio"
+    ]
+   ],
+   "pix": "13.878,66",
+   "parcelas": 15,
+   "parcela": "991,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU2Njh8MEvtZKIXnI6dPD__48of4fE",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 10 de mai",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 3h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/05",
+        "hora": "12:45",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "10/05",
+        "hora": "14:20",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3159",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "10/05",
+        "hora": "15:35",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "10/05",
+        "hora": "16:35",
+        "iata": "SDU",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Santos Dumont"
+       },
+       "voo": "LA 3950",
+       "duracao": "1h"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 17 de mai",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 4h25",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "17/05",
+        "hora": "16:50",
+        "iata": "SDU",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Santos Dumont"
+       },
+       "chegada": {
+        "data": "17/05",
+        "hora": "18:00",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "LA 3951",
+       "duracao": "1h10"
+      },
+      {
+       "saida": {
+        "data": "17/05",
+        "hora": "19:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "17/05",
+        "hora": "21:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3162",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h30 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Villegaignon",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "10/05 (14h)",
+    "checkout": "17/05 (12h)",
+    "tarifa": "Reembolsável até 24/04/2027",
+    "destaque": "📍 No centro, perto da Orla Bardot, da Rua das Pedras e das praias",
+    "endereco": "Centro, Armação dos Búzios (RJ)",
+    "mapa": "Pousada Villegaignon, Búzios",
+    "descricao": "Pousada aconchegante de 23 apartamentos no centro de Búzios, com piscina e café da manhã. Fica perto da Orla Bardot, da Rua das Pedras, das praias de João Fernandes e Ferradura, e de mercados, farmácias, restaurantes e da vida noturna.",
+    "fotos": [
+     "https://media.omnibees.com/Images/6214/Property/2241058.jpg",
+     "https://media.omnibees.com/Images/6214/Property/1107068.jpg",
+     "https://media.omnibees.com/Images/6214/Property/1141410.jpg"
+    ],
+    "quarto": {
+     "nome": "2 apartamentos Standard",
+     "descricao": "Dois apartamentos Standard no térreo, um para cada casal.",
+     "comodidades": [],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer Rio / Búzios / Rio",
+     "quando": "Na chegada e na volta",
+     "descricao": "Traslado regular entre o aeroporto do Rio e a pousada em Búzios, de carro ou van, com cerca de 3h de viagem.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/589133B83A7DBC552FE3C3628B7FEA75.png"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "14.854,92",
+     "por": "13.878,66",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 14.854,92."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 990,33 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.854,92",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 2,
+        "valor": "7.427,46",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 3,
+        "valor": "4.951,64",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 4,
+        "valor": "3.713,73",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 5,
+        "valor": "2.970,98",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 6,
+        "valor": "2.475,82",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 7,
+        "valor": "2.122,13",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 8,
+        "valor": "1.856,87",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 9,
+        "valor": "1.650,55",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 10,
+        "valor": "1.485,49",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 11,
+        "valor": "1.350,45",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 12,
+        "valor": "1.237,91",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 13,
+        "valor": "1.142,69",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 14,
+        "valor": "1.061,07",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 15,
+        "valor": "990,33",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.475,82 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.854,92",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 2,
+        "valor": "7.427,46",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 3,
+        "valor": "4.951,64",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 4,
+        "valor": "3.713,73",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 5,
+        "valor": "2.970,98",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 6,
+        "valor": "2.475,82",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.475,82 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "14.854,92",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 2,
+        "valor": "7.427,46",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 3,
+        "valor": "4.951,64",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 4,
+        "valor": "3.713,73",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 5,
+        "valor": "2.970,98",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       },
+       {
+        "n": 6,
+        "valor": "2.475,82",
+        "obs": "sem acréscimo",
+        "total": "14.854,92"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 335,
+   "inicial": false,
+   "internacional": false,
+   "pessoasTxt": "4 pessoas (2 casais)",
+   "fotoOg": "https://media.omnibees.com/Images/6214/Property/2241058.jpg",
+   "grupo": "orcamento-4-pessoas-cancun-ou-buzios-2027",
+   "comparar": true,
+   "opcaoNome": "BÚZIOS · 7 noites com café, Pousada Villegaignon (10 a 17/05)",
+   "opcao": 1
   }
  ],
  "campanhas": [
