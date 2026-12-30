@@ -104231,7 +104231,7 @@
    "cod": 336,
    "inicial": false,
    "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
-   "opcao": 1,
+   "opcao": 3,
    "opcaoNome": "CANA BRAVA · Ilhéus/BA (12 a 18/01)",
    "comparar": true,
    "internacional": false
@@ -104653,7 +104653,7 @@
    "inicial": false,
    "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
    "comparar": true,
-   "opcao": 2,
+   "opcao": 4,
    "opcaoNome": "VILA GALÉ ALAGOAS · Barra de Santo Antônio/AL (14 a 20/01)",
    "fotoOg": "https://media.omnibees.com/Images/13580/Property/5856197.jpg"
   },
@@ -105075,9 +105075,928 @@
    "inicial": false,
    "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
    "comparar": true,
-   "opcao": 3,
+   "opcao": 5,
    "opcaoNome": "MACEIÓ MAR RESORT · Ipioca, Maceió/AL (14 a 20/01)",
    "fotoOg": "https://media.omnibees.com/Images/18516/Property/5380042.jpeg"
+  },
+  {
+   "slug": "andressa-aracaju-makai-all-inclusive-12-a-18-jan",
+   "destino": "Aracaju",
+   "titulo": "Aracaju All Inclusive no Makai Resort, pé na areia, com 15% OFF",
+   "chamada": "Sete noites ALL INCLUSIVE no Makai Resort, pé na areia em Aracaju, com comida e bebida à vontade, mais de 10 atrações de lazer e 15% OFF na hospedagem.",
+   "black": false,
+   "selo": "🏷️ 15% OFF no resort · All Inclusive",
+   "foto": "https://media.omnibees.com/Images/6758/Property/1684939.jpg",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 pessoas",
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-01-12",
+   "volta": "2027-01-18",
+   "idaTxt": "ter, 12 de jan",
+   "voltaTxt": "seg, 18 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Makai Resort Aracaju, apto Superior"
+    ],
+    [
+     "🍹",
+     "All Inclusive: refeições, lanches e bebidas"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / resort / aeroporto"
+    ]
+   ],
+   "pix": "14.868,05",
+   "parcelas": 15,
+   "parcela": "1.065,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU3MDJ8MJrXVPvhtrcN-H5_KDbJ-cU",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 12 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 5h55",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/01",
+        "hora": "11:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/01",
+        "hora": "12:55",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4597",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "12/01",
+        "hora": "14:25",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "12/01",
+        "hora": "17:00",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "voo": "LA 4646",
+       "duracao": "2h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h30 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 18 de jan",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 8h30",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "18/01",
+        "hora": "10:45",
+        "iata": "AJU",
+        "cidade": "Aracaju",
+        "aeroporto": "Aeroporto de Aracaju"
+       },
+       "chegada": {
+        "data": "18/01",
+        "hora": "13:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4703",
+       "duracao": "2h45"
+      },
+      {
+       "saida": {
+        "data": "18/01",
+        "hora": "17:30",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "18/01",
+        "hora": "19:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 3422",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 4h em Guarulhos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Makai Resort Aracaju",
+    "regime": "All Inclusive",
+    "noites": 6,
+    "checkin": "12/01 (14h30)",
+    "checkout": "18/01 (12h)",
+    "tarifa": "Reembolsável até 04/01/2027",
+    "destaque": "🏷️ 15% OFF no resort · 🏖️ pé na areia em Aracaju",
+    "endereco": "Orla de Aracaju (SE), a 6 km do centro",
+    "descricao": "Resort ALL INCLUSIVE pé na areia, a 6 km do centro de Aracaju: comida e bebida à vontade, na hora que quiser. São 208 apartamentos amplos e mais de 10 atrações de lazer, como piscinas, paintball, quadras poliesportivas e slackline, além de clube infantil, jantares temáticos e danceteria à noite.",
+    "fotos": [
+     "https://media.omnibees.com/Images/6758/Property/1684939.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684914.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684917.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684916.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684934.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684944.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684937.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684964.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684928.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684945.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1684972.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685057.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685104.jpg",
+     "https://media.omnibees.com/Images/6758/Property/1685234.jpg"
+    ],
+    "quarto": {
+     "nome": "Superior",
+     "descricao": "Apartamento de 30 m² com varanda e vista para o jardim, cama de casal e possibilidade de cama extra. Acomoda até 3 pessoas.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Varanda",
+      "TV a cabo",
+      "Wi-Fi",
+      "Cofre",
+      "Secador de cabelo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685264.jpg",
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685256.jpg",
+      "https://media.omnibees.com/Images/6758/RoomTypes/1685255.jpg"
+     ]
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE incluído",
+     "resumo": "Comida e bebida à vontade no resort, na hora que quiser, com jantares temáticos à noite.",
+     "inclui": [
+      "Café da manhã, almoço e jantar",
+      "Lanches ao longo do dia",
+      "Bebidas à vontade",
+      "Jantares temáticos"
+     ],
+     "naoInclui": [
+      "Passeios fora do resort"
+     ]
+    },
+    "refeicoes": "All inclusive: comida e bebida à vontade",
+    "mapa": "Makai Resort Aracaju"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / resort / aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Recepção no Aeroporto de Aracaju e traslado até o resort, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "15.968,28",
+     "por": "14.868,05",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 15.968,28."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.064,55 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.968,28",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 2,
+        "valor": "7.984,14",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 3,
+        "valor": "5.322,76",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 4,
+        "valor": "3.992,07",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 5,
+        "valor": "3.193,66",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 6,
+        "valor": "2.661,38",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 7,
+        "valor": "2.281,18",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 8,
+        "valor": "1.996,04",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 9,
+        "valor": "1.774,25",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 10,
+        "valor": "1.596,83",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 11,
+        "valor": "1.451,66",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 12,
+        "valor": "1.330,69",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 13,
+        "valor": "1.228,33",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 14,
+        "valor": "1.140,59",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 15,
+        "valor": "1.064,55",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.661,38 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.968,28",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 2,
+        "valor": "7.984,14",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 3,
+        "valor": "5.322,76",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 4,
+        "valor": "3.992,07",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 5,
+        "valor": "3.193,66",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 6,
+        "valor": "2.661,38",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.661,38 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "15.968,28",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 2,
+        "valor": "7.984,14",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 3,
+        "valor": "5.322,76",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 4,
+        "valor": "3.992,07",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 5,
+        "valor": "3.193,66",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       },
+       {
+        "n": 6,
+        "valor": "2.661,38",
+        "obs": "sem acréscimo",
+        "total": "15.968,28"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 339,
+   "inicial": false,
+   "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
+   "comparar": true,
+   "opcaoNome": "MAKAI ALL INCLUSIVE · Aracaju/SE (12 a 18/01)",
+   "opcao": 1
+  },
+  {
+   "slug": "andressa-porto-seguro-arcobaleno-all-inclusive-12-a-18-jan",
+   "destino": "Porto Seguro",
+   "titulo": "Porto Seguro no Resort Arcobaleno All Inclusive + City Tour",
+   "chamada": "Sete noites All Inclusive Premium na beira-mar de Porto Seguro, com comida e bebida à vontade, transfer e city tour. Voos GOL saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.omnibees.com/Images/1900/Property/1213499.jpg",
+   "img": "",
+   "inicial": false,
+   "pessoas": 2,
+   "dias": 7,
+   "noites": 6,
+   "ida": "2027-01-12",
+   "volta": "2027-01-18",
+   "idaTxt": "ter, 12 de jan",
+   "voltaTxt": "seg, 18 de jan",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (AZUL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Resort Arcobaleno, apto Standard (All Inclusive Premium)"
+    ],
+    [
+     "🍹",
+     "Comida e bebida à vontade o dia todo"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto GRÁTIS"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ]
+   ],
+   "pix": "16.034,96",
+   "parcelas": 15,
+   "parcela": "1.149,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDU3MDF8MIEo_7c8vmejzun9I_6Wpaw",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 12 de jan",
+     "cia": "AZUL",
+     "resumo": "1 conexão em Belo Horizonte (Confins) · 4h25",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/01",
+        "hora": "11:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "12/01",
+        "hora": "13:35",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "voo": "AD 2740",
+       "duracao": "2h10"
+      },
+      {
+       "saida": {
+        "data": "12/01",
+        "hora": "14:35",
+        "iata": "CNF",
+        "cidade": "Belo Horizonte",
+        "aeroporto": "Confins"
+       },
+       "chegada": {
+        "data": "12/01",
+        "hora": "15:50",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "AD 2606",
+       "duracao": "1h15"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h em Confins"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 18 de jan",
+     "cia": "AZUL",
+     "resumo": "1 conexão em Campinas (Viracopos) · 7h40",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "18/01",
+        "hora": "10:15",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "18/01",
+        "hora": "12:15",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "voo": "AD 2999",
+       "duracao": "2h"
+      },
+      {
+       "saida": {
+        "data": "18/01",
+        "hora": "16:10",
+        "iata": "VCP",
+        "cidade": "Campinas",
+        "aeroporto": "Viracopos"
+       },
+       "chegada": {
+        "data": "18/01",
+        "hora": "17:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 2657",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h55 em Viracopos"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Resort Villaggio Arcobaleno",
+    "regime": "All inclusive premium",
+    "noites": 6,
+    "checkin": "12/01 (15h)",
+    "checkout": "18/01 (12h)",
+    "destaque": "🏖️ Pé na areia na Praia de Taperapuã, all inclusive premium",
+    "endereco": "Av. Beira Mar · Praia de Taperapuã, Porto Seguro (BA)",
+    "descricao": "Resort pé na areia na Praia de Taperapuã, a 6 km do aeroporto e do centro de Porto Seguro. Tem 3 piscinas (infantil, adulto e esportes), hidromassagem, saunas, sala de massagem, salão de jogos, academia, playground, miniclube, 2 restaurantes, 2 bares e quadra de tênis.",
+    "fotos": [
+     "https://media.omnibees.com/Images/1900/Property/1213499.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213491.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213492.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213493.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213494.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213495.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213496.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213497.jpg",
+     "https://media.omnibees.com/Images/1900/Property/1213498.jpg",
+     "https://media.omnibees.com/Images/1900/Property/174525.jpg",
+     "https://media.omnibees.com/Images/1900/Property/174526.jpg",
+     "https://media.omnibees.com/Images/1900/Property/174527.jpg",
+     "https://media.omnibees.com/Images/1900/Property/174530.jpg",
+     "https://media.omnibees.com/Images/1900/Property/174534.jpg",
+     "https://media.omnibees.com/Images/1900/Property/555538.jpg",
+     "https://media.omnibees.com/Images/1900/Property/555539.jpg",
+     "https://media.omnibees.com/Images/1900/Property/555540.jpg",
+     "https://media.omnibees.com/Images/1900/Property/555542.jpg",
+     "https://media.omnibees.com/Images/1900/Property/555543.jpg",
+     "https://media.omnibees.com/Images/1900/Property/719077.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719100.jpg",
+     "https://media.omnibees.com/Images/1900/Property/719151.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719152.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719153.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719154.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719155.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719156.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719157.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719158.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719159.jpeg",
+     "https://media.omnibees.com/Images/1900/Property/719275.jpeg"
+    ],
+    "quarto": {
+     "nome": "Standard – All Inclusive Premium",
+     "descricao": "Apto de 35 m² com varanda (vista lateral ou jardim), com 1 cama de casal + 1 de solteiro ou 2 de casal.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Varanda",
+      "Frigobar",
+      "Cofre",
+      "TV a cabo",
+      "Wi-Fi",
+      "Secador de cabelo",
+      "Telefone"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/1900/RoomTypes/268335.jpg",
+      "https://media.omnibees.com/Images/1900/RoomTypes/268333.jpg",
+      "https://media.omnibees.com/Images/1900/RoomTypes/268334.jpg"
+     ]
+    },
+    "regimeDetalhe": {
+     "ai": true,
+     "titulo": "ALL INCLUSIVE PREMIUM: comida e bebida à vontade",
+     "resumo": "Tudo que é servido nos restaurantes e bares do resort já está pago, sem conta pra acertar no fim.",
+     "inclui": [
+      "Café da manhã, almoço e jantar",
+      "Lanches e petiscos ao longo do dia",
+      "Bebidas à vontade, com e sem álcool (cervejas, drinks da casa, refrigerantes, sucos e água)",
+      "Uso da estrutura de lazer e da programação de recreação",
+      "Bebidas premium do pacote All Inclusive Premium"
+     ],
+     "naoInclui": [
+      "Bebidas importadas e rótulos premium",
+      "Serviços de spa e massagens",
+      "Passeios fora do resort"
+     ]
+    },
+    "refeicoes": "All inclusive premium: todas as refeições e bebidas inclusas",
+    "tarifa": "Não reembolsável"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto · GRÁTIS",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Sai cerca de 40 min depois do pouso",
+      "Válido para hotéis em Porto Seguro"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "13/01, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada (9/03)",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "17.225,53",
+     "por": "16.034,96",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 17.225,53."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.148,37 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "17.225,53",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 2,
+        "valor": "8.612,76",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 3,
+        "valor": "5.741,84",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 4,
+        "valor": "4.306,38",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 5,
+        "valor": "3.445,11",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 6,
+        "valor": "2.870,92",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 7,
+        "valor": "2.460,79",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 8,
+        "valor": "2.153,19",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 9,
+        "valor": "1.913,95",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 10,
+        "valor": "1.722,55",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 11,
+        "valor": "1.565,96",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 12,
+        "valor": "1.435,46",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 13,
+        "valor": "1.325,04",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 14,
+        "valor": "1.230,39",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 15,
+        "valor": "1.148,37",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.870,92 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "17.225,53",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 2,
+        "valor": "8.612,76",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 3,
+        "valor": "5.741,84",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 4,
+        "valor": "4.306,38",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 5,
+        "valor": "3.445,11",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 6,
+        "valor": "2.870,92",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.870,92 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "17.225,53",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 2,
+        "valor": "8.612,76",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 3,
+        "valor": "5.741,84",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 4,
+        "valor": "4.306,38",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 5,
+        "valor": "3.445,11",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       },
+       {
+        "n": 6,
+        "valor": "2.870,92",
+        "obs": "sem acréscimo",
+        "total": "17.225,53"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 340,
+   "grupo": "andressa-all-inclusive-7-dias-janeiro-2027",
+   "comparar": true,
+   "opcaoNome": "ARCOBALENO ALL INCLUSIVE · Porto Seguro/BA (12 a 18/01)",
+   "pessoasTxt": "2 pessoas",
+   "opcao": 2
   }
  ],
  "campanhas": [
