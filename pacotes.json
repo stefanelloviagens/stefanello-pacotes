@@ -105997,6 +105997,1288 @@
    "opcaoNome": "ARCOBALENO ALL INCLUSIVE · Porto Seguro/BA (12 a 18/01)",
    "pessoasTxt": "2 pessoas",
    "opcao": 2
+  },
+  {
+   "slug": "ilheus-itacare-fazenda-de-cacau-pousada-praia-bela-28-abr-a-5-mai",
+   "destino": "Ilhéus",
+   "titulo": "Ilhéus com City Tour + Fazenda de Cacau + Itacaré",
+   "chamada": "Sete noites na Praia dos Milionários, em Ilhéus: a terra de Jorge Amado, do chocolate e das praias mais lindas do sul da Bahia.",
+   "black": false,
+   "selo": "Super promo Black",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-04-28",
+   "volta": "2027-05-05",
+   "idaTxt": "qua, 28 de abr",
+   "voltaTxt": "qua, 5 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Pousada Praia Bela, Suíte Standard Térrea (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City Tour Histórico e Panorâmico em Ilhéus"
+    ],
+    [
+     "🍫",
+     "Passeio a Fazenda de Cacau"
+    ],
+    [
+     "🏝️",
+     "Passeio a Itacaré"
+    ]
+   ],
+   "pix": "6.509,65",
+   "parcelas": 15,
+   "parcela": "466,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "foto": "30096921",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 28 de abr",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h15",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "28/04",
+        "hora": "07:55",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "28/04",
+        "hora": "09:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1273",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "28/04",
+        "hora": "11:05",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "28/04",
+        "hora": "13:10",
+        "iata": "IOS",
+        "cidade": "Ilhéus",
+        "aeroporto": "Aeroporto de Ilhéus"
+       },
+       "voo": "G3 1526",
+       "duracao": "2h05"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h35 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 5 de mai",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h20",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/05",
+        "hora": "14:10",
+        "iata": "IOS",
+        "cidade": "Ilhéus",
+        "aeroporto": "Aeroporto de Ilhéus"
+       },
+       "chegada": {
+        "data": "05/05",
+        "hora": "16:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1527",
+       "duracao": "2h20"
+      },
+      {
+       "saida": {
+        "data": "05/05",
+        "hora": "17:45",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "05/05",
+        "hora": "19:30",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1540",
+       "duracao": "1h45"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h15 em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Praia Bela - Ilhéus",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "28/04 (14h)",
+    "checkout": "05/05 (12h)",
+    "tarifa": "Reembolsável até 28/03/2027",
+    "destaque": "Na Praia dos Milionários, com piscinas",
+    "endereco": "Rodovia Ilhéus–Olivença, km 2,5 · Praia dos Milionários, Ilhéus (BA)",
+    "descricao": "Pousada na Praia dos Milionários, no caminho de Olivença, com piscinas, área de lazer, café da manhã caprichado e Wi-Fi.",
+    "fotos": [
+     "https://media.omnibees.com/Images/4071/Property/5372946.jpg",
+     "https://media.omnibees.com/Images/4071/Property/5372948.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1281201.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1281207.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1281219.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1281221.jpg",
+     "https://media.omnibees.com/Images/4071/Property/5372950.jpg",
+     "https://media.omnibees.com/Images/4071/Property/5372956.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1281210.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1032007.jpg",
+     "https://media.omnibees.com/Images/4071/Property/1086413.jpg"
+    ],
+    "quarto": {
+     "nome": "Suíte Standard Térrea",
+     "descricao": "Suíte no térreo, com fácil acesso às áreas comuns e às piscinas da pousada.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Frigobar",
+      "Wi-Fi",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/4071/RoomTypes/5363412.jpg",
+      "https://media.omnibees.com/Images/4071/RoomTypes/1077821.jpg",
+      "https://media.omnibees.com/Images/4071/RoomTypes/5363425.jpg",
+      "https://media.omnibees.com/Images/4071/Property/1077935.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto → hotel → aeroporto",
+     "quando": "Na chegada e na volta",
+     "descricao": "Transfer regular entre o Aeroporto Jorge Amado e o hotel, na ida e na volta.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City Tour Histórico e Panorâmico em Ilhéus",
+     "quando": "Seg, qua e sex · 8h às 12h",
+     "descricao": "Um passeio pela Ilhéus de Jorge Amado: Catedral de São Sebastião, o famoso Bar Vesúvio e o centro histórico, com as histórias dos romances do escritor.",
+     "info": [
+      "Passeio compartilhado com outros turistas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🍫",
+     "nome": "Fazenda de Cacau e seus derivados",
+     "quando": "Ter e qui · 8h às 13h",
+     "descricao": "Visita a uma fazenda de cacau: da plantação e do fruto até o chocolate de origem, com as histórias e causos da época dos coronéis do cacau.",
+     "info": [
+      "Passeio compartilhado com outros turistas"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏝️",
+     "nome": "Itacaré com praias urbanas",
+     "quando": "Sábados · 8h às 17h (ou conforme programação)",
+     "descricao": "Estrada pela BA-001 no meio da Mata Atlântica até Itacaré, com paradas nas praias do Resende, Tiririca e da Concha.",
+     "info": [
+      "Passeio compartilhado com outros turistas"
+     ]
+    }
+   ],
+   "cod": 341,
+   "pagamento": {
+    "pix": {
+     "de": "6.981,53",
+     "por": "6.509,65",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.981,53."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 465,44 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.981,53",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 2,
+        "valor": "3.490,76",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 3,
+        "valor": "2.327,18",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 4,
+        "valor": "1.745,38",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 5,
+        "valor": "1.396,31",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 6,
+        "valor": "1.163,59",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 7,
+        "valor": "997,36",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 8,
+        "valor": "872,69",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 9,
+        "valor": "775,73",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 10,
+        "valor": "698,15",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 11,
+        "valor": "634,68",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 12,
+        "valor": "581,79",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 13,
+        "valor": "537,04",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 14,
+        "valor": "498,68",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 15,
+        "valor": "465,44",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.163,59 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.981,53",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 2,
+        "valor": "3.490,76",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 3,
+        "valor": "2.327,18",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 4,
+        "valor": "1.745,38",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 5,
+        "valor": "1.396,31",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 6,
+        "valor": "1.163,59",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.163,59 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.981,53",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 2,
+        "valor": "3.490,76",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 3,
+        "valor": "2.327,18",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 4,
+        "valor": "1.745,38",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 5,
+        "valor": "1.396,31",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       },
+       {
+        "n": 6,
+        "valor": "1.163,59",
+        "obs": "sem acréscimo",
+        "total": "6.981,53"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "inicial": true,
+   "pessoasTxt": "2 pessoas",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDkwMjF8MLwFJ1ipKxkB6fcAokRVvyc"
+  },
+  {
+   "slug": "porto-seguro-trancoso-arraial-casa-blanca-8-a-15-mai",
+   "destino": "Porto Seguro",
+   "titulo": "Porto Seguro, Trancoso e Arraial d'Ajuda no Hotel Casa Blanca",
+   "chamada": "Sete noites em Porto Seguro com café da manhã, voos GOL, transfer, city tour e passeios a Trancoso e Arraial d'Ajuda: a Bahia 3 em 1.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "34722367",
+   "img": "",
+   "inicial": true,
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-05-08",
+   "volta": "2027-05-15",
+   "idaTxt": "sáb, 8 de mai",
+   "voltaTxt": "sáb, 15 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (GOL saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "Hotel Casa Blanca, Quarto Duplo (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto"
+    ],
+    [
+     "🏛️",
+     "City tour com praia em Porto Seguro"
+    ],
+    [
+     "🏖️",
+     "Passeio a Trancoso"
+    ],
+    [
+     "🌴",
+     "Passeio de praia em Arraial d'Ajuda"
+    ]
+   ],
+   "pix": "5.487,97",
+   "parcelas": 15,
+   "parcela": "393,00",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDkwNDd8MKoclsZf_yOCcaOGGvzN4gs",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sáb, 8 de mai",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 5h45",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "08/05",
+        "hora": "13:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "08/05",
+        "hora": "15:10",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1281",
+       "duracao": "1h35"
+      },
+      {
+       "saida": {
+        "data": "08/05",
+        "hora": "17:30",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "08/05",
+        "hora": "19:20",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "voo": "G3 1504",
+       "duracao": "1h50"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h20 em Congonhas"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 15 de mai",
+     "cia": "GOL",
+     "resumo": "1 conexão em São Paulo (Congonhas) · 6h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "15/05",
+        "hora": "11:45",
+        "iata": "BPS",
+        "cidade": "Porto Seguro",
+        "aeroporto": "Aeroporto de Porto Seguro"
+       },
+       "chegada": {
+        "data": "15/05",
+        "hora": "13:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "voo": "G3 1503",
+       "duracao": "2h10"
+      },
+      {
+       "saida": {
+        "data": "15/05",
+        "hora": "16:55",
+        "iata": "CGH",
+        "cidade": "São Paulo",
+        "aeroporto": "Congonhas"
+       },
+       "chegada": {
+        "data": "15/05",
+        "hora": "18:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "G3 1538",
+       "duracao": "1h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h em Congonhas"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Hotel Casa Blanca Porto Seguro",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "08/05 (14h)",
+    "checkout": "15/05 (12h)",
+    "tarifa": "Reembolsável até 02/05/2027",
+    "destaque": "🏊 Piscina ao ar livre, perto da Praia do Cruzeiro e do centro",
+    "endereco": "Porto Seguro (BA)",
+    "mapa": "Hotel Casa Blanca Porto Seguro",
+    "descricao": "Hotel com piscina ao ar livre, bar, lounge, jardim e terraço, Wi-Fi grátis e café da manhã, perto da Praia do Cruzeiro, da Praia de Curuípe e do Centro Cultural de Porto Seguro.",
+    "fotos": [
+     "https://media.omnibees.com/Images/10729/Property/1493982.jpg",
+     "https://media.omnibees.com/Images/10729/Property/5351533.jpeg",
+     "https://media.omnibees.com/Images/10729/Property/534834.jpg"
+    ],
+    "quarto": {
+     "nome": "Quarto Duplo",
+     "descricao": "Quarto duplo com TV a cabo e banheiro privativo.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV a cabo",
+      "Wi-Fi"
+     ],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Serviço regular do aeroporto de Porto Seguro até o hotel e de volta, de cortesia no pacote.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏛️",
+     "nome": "City tour com praia em Porto Seguro",
+     "quando": "09/05, dia seguinte à chegada (já agendado pelo receptivo)",
+     "descricao": "Passeio pela Cidade Alta, berço do Brasil, com igrejas do século XVI e vista do mar.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Pré-agendado pelo receptivo pro dia seguinte à chegada",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/31848008/pexels-photo-31848008.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34722332/pexels-photo-34722332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/34748982/pexels-photo-34748982.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Passeio a Trancoso",
+     "quando": "Saída entre 8h e 9h · retorno por volta das 15h30",
+     "descricao": "Dia em Trancoso, a 68 km, com o famoso Quadrado e praias de água clara.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/29788767/pexels-photo-29788767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14911611/pexels-photo-14911611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/30614479/pexels-photo-30614479.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌊",
+     "nome": "Passeio de praia em Arraial d'Ajuda",
+     "quando": "Dia inteiro",
+     "descricao": "Visita ao charmoso vilarejo de Arraial d'Ajuda, com até 4h livres nas praias.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Saída do hotel",
+      "Passeio em veículo compartilhado (regular)"
+     ],
+     "fotos": [
+      "https://images.pexels.com/photos/6134356/pexels-photo-6134356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742001/pexels-photo-35742001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35742007/pexels-photo-35742007.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "5.884,38",
+     "por": "5.487,97",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.884,38."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 392,29 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.884,38",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 2,
+        "valor": "2.942,19",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 3,
+        "valor": "1.961,46",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 4,
+        "valor": "1.471,10",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 5,
+        "valor": "1.176,88",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 6,
+        "valor": "980,73",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 7,
+        "valor": "840,63",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 8,
+        "valor": "735,55",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 9,
+        "valor": "653,82",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 10,
+        "valor": "588,44",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 11,
+        "valor": "534,94",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 12,
+        "valor": "490,37",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 13,
+        "valor": "452,64",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 14,
+        "valor": "420,31",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 15,
+        "valor": "392,29",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 980,73 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.884,38",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 2,
+        "valor": "2.942,19",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 3,
+        "valor": "1.961,46",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 4,
+        "valor": "1.471,10",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 5,
+        "valor": "1.176,88",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 6,
+        "valor": "980,73",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 980,73 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.884,38",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 2,
+        "valor": "2.942,19",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 3,
+        "valor": "1.961,46",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 4,
+        "valor": "1.471,10",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 5,
+        "valor": "1.176,88",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       },
+       {
+        "n": 6,
+        "valor": "980,73",
+        "obs": "sem acréscimo",
+        "total": "5.884,38"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 342,
+   "pessoasTxt": "2 pessoas"
+  },
+  {
+   "slug": "porto-de-galinhas-recanto-dos-corais-carneiros-5-a-12-mai",
+   "destino": "Porto de Galinhas",
+   "titulo": "Porto de Galinhas na Pousada Recanto dos Corais com Praia dos Carneiros",
+   "chamada": "Sete noites no centrinho de Porto de Galinhas com café da manhã, voo direto da Azul, transfer e passeio à Praia dos Carneiros.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-05-05",
+   "volta": "2027-05-12",
+   "idaTxt": "qua, 5 de mai",
+   "voltaTxt": "qua, 12 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (AZUL, voo direto Porto Alegre / Recife)"
+    ],
+    [
+     "🏨",
+     "Pousada Recanto dos Corais, apto Master Casal (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto de Recife / pousada / aeroporto"
+    ],
+    [
+     "🏝️",
+     "Passeio à Praia dos Carneiros"
+    ]
+   ],
+   "pix": "6.470,44",
+   "parcelas": 15,
+   "parcela": "462,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-30",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MDkwNzh8MHNgfLz3J1eWG26XV3boQdA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 5 de mai",
+     "cia": "AZUL",
+     "resumo": "Voo direto · 4h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "05/05",
+        "hora": "07:40",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "05/05",
+        "hora": "11:45",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "voo": "AD 4151",
+       "duracao": "4h05"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 12 de mai",
+     "cia": "AZUL",
+     "resumo": "Voo direto · 4h30",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "12/05",
+        "hora": "17:20",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto do Recife"
+       },
+       "chegada": {
+        "data": "12/05",
+        "hora": "21:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 4150",
+       "duracao": "4h30"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Pousada Recanto dos Corais",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "05/05 (14h)",
+    "checkout": "12/05 (12h)",
+    "tarifa": "Reembolsável até 29/04/2027",
+    "destaque": "📍 No centrinho de Porto de Galinhas, perto das piscinas naturais",
+    "endereco": "Praça 23, Lote Q · Porto de Galinhas, Ipojuca (PE)",
+    "mapa": "Pousada Recanto dos Corais, Porto de Galinhas",
+    "descricao": "Pousada aconchegante no centro de Porto de Galinhas, a poucos passos da praia, das piscinas naturais, de restaurantes e lojinhas, com café da manhã.",
+    "fotos": [
+     "https://media.omnibees.com/Images/5209/Property/638313.jpg"
+    ],
+    "quarto": {
+     "nome": "Master Casal",
+     "descricao": "Apartamento Master de casal.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / pousada / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Receptivo da Luck espera no desembarque do Aeroporto de Recife com placa no nome do titular. Na volta, a busca na pousada é umas 4h antes do voo.",
+     "info": [
+      "Serviço regular, compartilhado"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌴",
+     "nome": "Passeio à Praia dos Carneiros",
+     "quando": "Data a combinar (passeio diário)",
+     "descricao": "Dia na Praia dos Carneiros, com coqueirais e águas mornas no encontro do Rio Formoso com o mar, parada pra banho de argila na Praia de Guadalupe e day use no restaurante Bora Bora. O catamarã é opcional, pago no local.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Day use no restaurante Bora Bora incluso",
+      "Guia em português",
+      "Catamarã e refeições pagos à parte"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "6.925,10",
+     "por": "6.470,44",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 6.925,10."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 461,67 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.925,10",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.462,55",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.308,37",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.731,28",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.385,02",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.154,18",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 7,
+        "valor": "989,30",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 8,
+        "valor": "865,64",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 9,
+        "valor": "769,46",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 10,
+        "valor": "692,51",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 11,
+        "valor": "629,55",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 12,
+        "valor": "577,09",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 13,
+        "valor": "532,70",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 14,
+        "valor": "494,65",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 15,
+        "valor": "461,67",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 1.154,18 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.925,10",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.462,55",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.308,37",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.731,28",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.385,02",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.154,18",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 1.154,18 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "6.925,10",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 2,
+        "valor": "3.462,55",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 3,
+        "valor": "2.308,37",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 4,
+        "valor": "1.731,28",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 5,
+        "valor": "1.385,02",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       },
+       {
+        "n": 6,
+        "valor": "1.154,18",
+        "obs": "sem acréscimo",
+        "total": "6.925,10"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 343,
+   "inicial": true,
+   "pessoasTxt": "2 pessoas"
   }
  ],
  "campanhas": [
