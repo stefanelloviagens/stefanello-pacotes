@@ -109167,7 +109167,7 @@
     ],
     [
      "🎢",
-     "Passeio ao Beto Carrero World (compartilhado)"
+     "Passeio ao Beto Carrero World (compartilhado, sem ingresso)"
     ],
     [
      "🎡",
@@ -109321,11 +109321,12 @@
     {
      "tipo": "Passeio",
      "icone": "🎢",
-     "nome": "Beto Carrero World",
+     "nome": "Beto Carrero World (sem ingresso)",
      "quando": "Previsto pra 12/06",
      "descricao": "Dia no maior parque temático da América Latina, em Penha.",
      "info": [
-      "Passeio compartilhado com outros turistas, saindo do hotel"
+      "Passeio compartilhado com outros turistas, saindo do hotel",
+      "Ingresso do parque e alimentação não inclusos"
      ],
      "fotos": [
       "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/F958B0D243E23A74CAA21BC82FB3B39F.png"
