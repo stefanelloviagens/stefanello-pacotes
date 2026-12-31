@@ -107279,6 +107279,996 @@
    "cod": 343,
    "inicial": true,
    "pessoasTxt": "2 pessoas"
+  },
+  {
+   "slug": "lara-santiago-hub-providencia-23-a-30-ago",
+   "destino": "Santiago",
+   "titulo": "Santiago do Chile no Hub Providencia (aéreo + hotel)",
+   "chamada": "Sete noites em Providencia, o bairro mais gostoso de Santiago, com café da manhã e voos saindo de Porto Alegre. Só aéreo e hotel.",
+   "black": false,
+   "foto": "39436814",
+   "img": "",
+   "pessoas": 3,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-08-23",
+   "volta": "2027-08-30",
+   "idaTxt": "seg, 23 de ago",
+   "voltaTxt": "seg, 30 de ago",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (ida GOL + Sky com conexão no Rio, volta direta Sky)"
+    ],
+    [
+     "🏨",
+     "Hub Providencia, Studio com cama Murphy"
+    ],
+    [
+     "☕",
+     "Café da manhã"
+    ]
+   ],
+   "pix": "12.505,11",
+   "parcelas": 15,
+   "parcela": "892,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-31",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MTE2NjN8MPQ1nK23SRiwOt6wSR6r4j8",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "seg, 23 de ago",
+     "cia": "GOL + SKY",
+     "resumo": "1 conexão no Rio (Galeão) · 8h21",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "23/08",
+        "hora": "10:05",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "23/08",
+        "hora": "12:00",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "voo": "G3 1825",
+       "duracao": "1h55"
+      },
+      {
+       "saida": {
+        "data": "23/08",
+        "hora": "13:40",
+        "iata": "GIG",
+        "cidade": "Rio de Janeiro",
+        "aeroporto": "Galeão"
+       },
+       "chegada": {
+        "data": "23/08",
+        "hora": "17:26",
+        "iata": "SCL",
+        "cidade": "Santiago",
+        "aeroporto": "Aeroporto de Santiago"
+       },
+       "voo": "H2 621 (Sky)",
+       "duracao": "4h46"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h40 no Galeão"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "seg, 30 de ago",
+     "cia": "SKY",
+     "resumo": "Voo direto · 2h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "30/08",
+        "hora": "14:45",
+        "iata": "SCL",
+        "cidade": "Santiago",
+        "aeroporto": "Aeroporto de Santiago"
+       },
+       "chegada": {
+        "data": "30/08",
+        "hora": "18:35",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "H2 640",
+       "duracao": "2h50"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "Hub Providencia",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "23/08 (15h)",
+    "checkout": "30/08 (12h)",
+    "destaque": "🏙️ Em Providencia, bairro seguro e cheio de restaurantes, com piscina na cobertura e vista pros Andes",
+    "endereco": "Providencia, Santiago (Chile)",
+    "mapa": "Hub Providencia, Santiago, Chile",
+    "descricao": "Hotel moderno no coração de Providencia, a 4 minutos a pé do Mercado de Providencia e perto do metrô, de restaurantes e cafés. Tem piscina na cobertura com vista pra cidade e pra Cordilheira, academia 24 horas, Wi-Fi grátis, lavanderia e restaurante português (Lusitano) com bar.",
+    "fotos": [
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_010_20260909_182139.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_039_20250331_234544.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_007_20250331_234539.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_008_20260909_181639.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_044_20260922_193239.png",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_046_20260922_193841.png",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_003.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_021.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_a_011_20260909_182930.jpg",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_048_20260922_195247.png",
+     "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_ro_031.jpg"
+    ],
+    "quarto": {
+     "nome": "Studio com cama Murphy",
+     "descricao": "Studio com cama de casal e cama Murphy, acomoda a família.",
+     "comodidades": [
+      "Cozinha equipada",
+      "Ar-condicionado / calefação",
+      "Wi-Fi grátis",
+      "TV",
+      "Lava e seca"
+     ],
+     "fotos": [
+      "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_044_20260922_193239.png",
+      "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_045_20260922_193559.png",
+      "https://photos.hotelbeds.com/giata/xl/69/696925/696925a_hb_w_003.jpg"
+     ]
+    },
+    "refeicoes": "Sem refeições (studio com cozinha equipada)",
+    "tarifa": "Reembolsável até 20/08/2027"
+   },
+   "servicos": [],
+   "pagamento": {
+    "pix": {
+     "de": "13.371,80",
+     "por": "12.505,11",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 13.371,80."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 891,45 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.371,80",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 2,
+        "valor": "6.685,90",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 3,
+        "valor": "4.457,27",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 4,
+        "valor": "3.342,95",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 5,
+        "valor": "2.674,36",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 6,
+        "valor": "2.228,63",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 7,
+        "valor": "1.910,26",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 8,
+        "valor": "1.671,47",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 9,
+        "valor": "1.485,76",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 10,
+        "valor": "1.337,18",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 11,
+        "valor": "1.215,62",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 12,
+        "valor": "1.114,32",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 13,
+        "valor": "1.028,60",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 14,
+        "valor": "955,13",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 15,
+        "valor": "891,45",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.228,63 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.371,80",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 2,
+        "valor": "6.685,90",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 3,
+        "valor": "4.457,27",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 4,
+        "valor": "3.342,95",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 5,
+        "valor": "2.674,36",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 6,
+        "valor": "2.228,63",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.228,63 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "13.371,80",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 2,
+        "valor": "6.685,90",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 3,
+        "valor": "4.457,27",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 4,
+        "valor": "3.342,95",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 5,
+        "valor": "2.674,36",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       },
+       {
+        "n": 6,
+        "valor": "2.228,63",
+        "obs": "sem acréscimo",
+        "total": "13.371,80"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 344,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 adultos + 1 criança (2 anos)",
+   "opcaoNome": "SANTIAGO · Hub Providencia (23 a 30/08)",
+   "grupo": "lara-santiago-ou-ushuaia-agosto-2027",
+   "comparar": true,
+   "opcao": 1
+  },
+  {
+   "slug": "lara-ushuaia-altos-ushuaia-22-a-29-ago",
+   "destino": "Ushuaia",
+   "titulo": "Ushuaia no Altos Ushuaia (aéreo + hotel)",
+   "chamada": "Sete noites no fim do mundo, com vista pra baía e pra floresta da Patagônia, café da manhã e voos LATAM saindo de Porto Alegre. Só aéreo e hotel.",
+   "black": false,
+   "foto": "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
+   "img": "",
+   "pessoas": 3,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-08-22",
+   "volta": "2027-08-29",
+   "idaTxt": "dom, 22 de ago",
+   "voltaTxt": "dom, 29 de ago",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, conexão em Buenos Aires)"
+    ],
+    [
+     "🏨",
+     "Altos Ushuaia Hotel & Restó, Standard Double Forest View"
+    ],
+    [
+     "☕",
+     "Café da manhã"
+    ]
+   ],
+   "pix": "15.441,99",
+   "parcelas": 15,
+   "parcela": "1.098,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-31",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MTE2NjR8MNtiND0zc3a6jo1gD3jxrNA",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "dom, 22 de ago",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Buenos Aires (Aeroparque) · 8h45",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "22/08",
+        "hora": "07:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "22/08",
+        "hora": "09:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8009",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "22/08",
+        "hora": "12:15",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "22/08",
+        "hora": "15:55",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "voo": "LA 5950",
+       "duracao": "3h40"
+      }
+     ],
+     "conexoes": [
+      "Espera de 3h15 no Aeroparque"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "dom, 29 de ago",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Buenos Aires (Aeroparque) · 11h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "29/08",
+        "hora": "11:35",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "chegada": {
+        "data": "29/08",
+        "hora": "15:05",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8374",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "29/08",
+        "hora": "21:50",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "29/08",
+        "hora": "23:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 8008",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 6h45 no Aeroparque"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Altos Ushuaia Hotel & Restó",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "22/08 (14h)",
+    "checkout": "29/08 (10h)",
+    "tarifa": "Reembolsável até 05/08/2027",
+    "destaque": "🏔️ Vista pra baía e pra floresta da Patagônia, a 3 km do centro",
+    "endereco": "Ushuaia, Terra do Fogo (Argentina)",
+    "mapa": "Altos Ushuaia Hotel & Restó",
+    "descricao": "Hotel tranquilo cercado de montanhas, a 3 km do centro de Ushuaia, com vista pra baía e pra floresta da Patagônia, quartos de design contemporâneo e restaurante.",
+    "fotos": [
+     "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
+     "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/18515B47F81046850E7A9AD144620A45.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Double Forest View",
+     "descricao": "Quarto de casal com vista pra floresta.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Café da manhã incluso"
+   },
+   "servicos": [],
+   "pagamento": {
+    "pix": {
+     "de": "16.458,01",
+     "por": "15.441,99",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.458,01."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 1.097,20 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.458,01",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 2,
+        "valor": "8.229,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 3,
+        "valor": "5.486,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 4,
+        "valor": "4.114,50",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 5,
+        "valor": "3.291,60",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 6,
+        "valor": "2.743,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 7,
+        "valor": "2.351,14",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 8,
+        "valor": "2.057,25",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 9,
+        "valor": "1.828,67",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 10,
+        "valor": "1.645,80",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 11,
+        "valor": "1.496,18",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 12,
+        "valor": "1.371,50",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 13,
+        "valor": "1.266,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 14,
+        "valor": "1.175,57",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 15,
+        "valor": "1.097,20",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 2.743,00 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.458,01",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 2,
+        "valor": "8.229,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 3,
+        "valor": "5.486,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 4,
+        "valor": "4.114,50",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 5,
+        "valor": "3.291,60",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 6,
+        "valor": "2.743,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 2.743,00 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.458,01",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 2,
+        "valor": "8.229,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 3,
+        "valor": "5.486,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 4,
+        "valor": "4.114,50",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 5,
+        "valor": "3.291,60",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       },
+       {
+        "n": 6,
+        "valor": "2.743,00",
+        "obs": "sem acréscimo",
+        "total": "16.458,01"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 345,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 adultos + 1 criança (2 anos)",
+   "fotoOg": "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
+   "opcaoNome": "USHUAIA · Altos Ushuaia, 7 noites (22 a 29/08)",
+   "grupo": "lara-santiago-ou-ushuaia-agosto-2027",
+   "comparar": true,
+   "opcao": 2
+  },
+  {
+   "slug": "lara-ushuaia-altos-ushuaia-8-noites-6-a-14-ago",
+   "destino": "Ushuaia",
+   "titulo": "Ushuaia no Altos Ushuaia, 8 noites (aéreo + hotel)",
+   "chamada": "Oito noites no fim do mundo, com vista pra baía e pra floresta da Patagônia e voos LATAM saindo de Porto Alegre. Só aéreo e hotel.",
+   "black": false,
+   "foto": "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
+   "img": "",
+   "pessoas": 3,
+   "dias": 9,
+   "noites": 8,
+   "ida": "2027-08-06",
+   "volta": "2027-08-14",
+   "idaTxt": "sex, 6 de ago",
+   "voltaTxt": "sáb, 14 de ago",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, conexão em Buenos Aires)"
+    ],
+    [
+     "🏨",
+     "Altos Ushuaia Hotel & Restó, Standard cama de casal, Forest View (8 noites)"
+    ]
+   ],
+   "pix": "16.273,69",
+   "parcelas": 4,
+   "parcela": "4.170,00",
+   "outrasDatas": "",
+   "publicado": "2026-12-31",
+   "orcamento": "https://cotacao.passhub.com.br/c/HDR20C658818XD7IQ4U4",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "sex, 6 de ago",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Buenos Aires (Aeroparque) · 7h35",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "06/08",
+        "hora": "07:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "06/08",
+        "hora": "09:00",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8009",
+       "duracao": "1h50"
+      },
+      {
+       "saida": {
+        "data": "06/08",
+        "hora": "10:55",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "06/08",
+        "hora": "14:45",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "voo": "LA 8353",
+       "duracao": "3h50"
+      }
+     ],
+     "conexoes": [
+      "Conexão no Aeroparque"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "sáb, 14 de ago",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Buenos Aires (Aeroparque) · 10h50",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "14/08",
+        "hora": "12:35",
+        "iata": "USH",
+        "cidade": "Ushuaia",
+        "aeroporto": "Aeroporto de Ushuaia"
+       },
+       "chegada": {
+        "data": "14/08",
+        "hora": "16:05",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "voo": "LA 8419",
+       "duracao": "3h30"
+      },
+      {
+       "saida": {
+        "data": "14/08",
+        "hora": "21:50",
+        "iata": "AEP",
+        "cidade": "Buenos Aires",
+        "aeroporto": "Aeroparque Jorge Newbery"
+       },
+       "chegada": {
+        "data": "14/08",
+        "hora": "23:25",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 8008",
+       "duracao": "1h35"
+      }
+     ],
+     "conexoes": [
+      "Conexão no Aeroparque"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "Altos Ushuaia Hotel & Restó",
+    "regime": "Hospedagem",
+    "noites": 8,
+    "checkin": "06/08",
+    "checkout": "14/08",
+    "tarifa": "Cancelamento grátis até 20/07/2027",
+    "destaque": "🏔️ Vista pra baía e pra floresta da Patagônia, a 3 km do centro",
+    "endereco": "Ushuaia, Terra do Fogo (Argentina)",
+    "mapa": "Altos Ushuaia Hotel & Restó",
+    "descricao": "Hotel tranquilo cercado de montanhas, a 3 km do centro de Ushuaia, com vista pra baía e pra floresta da Patagônia, quartos de design contemporâneo e restaurante.",
+    "fotos": [
+     "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
+     "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/18515B47F81046850E7A9AD144620A45.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard Double Forest View",
+     "descricao": "Quarto de casal com vista pra floresta.",
+     "comodidades": [],
+     "fotos": []
+    },
+    "refeicoes": "Regime conforme a tarifa do hotel"
+   },
+   "servicos": [],
+   "pagamento": {
+    "pix": {
+     "de": "16.678,46",
+     "por": "16.273,69",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 16.678,46."
+    },
+    "cartoes": [
+     {
+      "nome": "Cartão de crédito",
+      "resumo": "Até 4x de R$ 4.169,61 sem juros (ou até 12x com juros)",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "16.678,46",
+        "obs": "sem juros",
+        "total": "16.678,46"
+       },
+       {
+        "n": 2,
+        "valor": "8.339,23",
+        "obs": "sem juros",
+        "total": "16.678,46"
+       },
+       {
+        "n": 3,
+        "valor": "5.559,49",
+        "obs": "sem juros",
+        "total": "16.678,46"
+       },
+       {
+        "n": 4,
+        "valor": "4.169,61",
+        "obs": "sem juros",
+        "total": "16.678,46"
+       }
+      ]
+     }
+    ],
+    "outras": [],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 346,
+   "inicial": false,
+   "internacional": true,
+   "pessoasTxt": "2 adultos + 1 criança (2 anos)",
+   "fotoOg": "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
+   "opcaoNome": "USHUAIA · Altos Ushuaia, 8 noites (06 a 14/08)",
+   "grupo": "lara-santiago-ou-ushuaia-agosto-2027",
+   "comparar": true,
+   "opcao": 3
   }
  ],
  "campanhas": [
