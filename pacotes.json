@@ -108266,6 +108266,1329 @@
    "pessoasTxt": "2 adultos + 1 criança (2 anos)",
    "fotoOg": "https://i.t4w.mobi/h/AR/1011085/880140/880140_9736Property1577850.jpg",
    "ativo": true
+  },
+  {
+   "slug": "recife-el-aram-boa-viagem-city-tour-olinda-porto-de-galinhas-9-a-16-jun",
+   "destino": "Recife",
+   "titulo": "Recife no El Aram Beach, com Olinda e Porto de Galinhas",
+   "chamada": "Sete noites a uma quadra da Praia de Boa Viagem, com café da manhã, transfer, city tour por Recife e Olinda e um dia inteiro em Porto de Galinhas. Voos LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "4716938",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-06-09",
+   "volta": "2027-06-16",
+   "idaTxt": "qua, 9 de jun",
+   "voltaTxt": "qua, 16 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "El Aram Beach Boa Viagem Hotel, apto Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto (compartilhado)"
+    ],
+    [
+     "⛪",
+     "City tour Recife e Olinda (compartilhado)"
+    ],
+    [
+     "🐠",
+     "Passeio a Porto de Galinhas (compartilhado)"
+    ]
+   ],
+   "pix": "5.544,95",
+   "parcelas": 15,
+   "parcela": "397,00",
+   "publicado": "2026-12-31",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MTE2ODh8MMzMr3M1AKCpXTW1RE2TBn4",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qua, 9 de jun",
+     "cia": "LATAM",
+     "resumo": "1 conexão em São Paulo (Guarulhos) · 7h05",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "09/06",
+        "hora": "09:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "09/06",
+        "hora": "11:15",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "voo": "LA 4525",
+       "duracao": "2h"
+      },
+      {
+       "saida": {
+        "data": "09/06",
+        "hora": "13:20",
+        "iata": "GRU",
+        "cidade": "São Paulo",
+        "aeroporto": "Guarulhos"
+       },
+       "chegada": {
+        "data": "09/06",
+        "hora": "16:20",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto dos Guararapes"
+       },
+       "voo": "LA 4630",
+       "duracao": "3h"
+      }
+     ],
+     "conexoes": [
+      "Espera de 2h05 em Guarulhos"
+     ]
+    },
+    {
+     "tipo": "Volta",
+     "data": "qua, 16 de jun",
+     "cia": "LATAM",
+     "resumo": "1 conexão em Brasília · 6h20",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "16/06",
+        "hora": "16:55",
+        "iata": "REC",
+        "cidade": "Recife",
+        "aeroporto": "Aeroporto dos Guararapes"
+       },
+       "chegada": {
+        "data": "16/06",
+        "hora": "19:40",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "voo": "LA 3425",
+       "duracao": "2h45"
+      },
+      {
+       "saida": {
+        "data": "16/06",
+        "hora": "20:40",
+        "iata": "BSB",
+        "cidade": "Brasília",
+        "aeroporto": "Aeroporto de Brasília"
+       },
+       "chegada": {
+        "data": "16/06",
+        "hora": "23:15",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 4576",
+       "duracao": "2h35"
+      }
+     ],
+     "conexoes": [
+      "Espera de 1h em Brasília"
+     ]
+    }
+   ],
+   "hotel": {
+    "nome": "El Aram Beach Boa Viagem Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "09/06 (14h)",
+    "checkout": "16/06 (12h)",
+    "tarifa": "Reembolsável até 05/06/2027",
+    "destaque": "A uma quadra da Praia de Boa Viagem",
+    "endereco": "Rua dos Navegantes, 435 · Boa Viagem, Recife (PE)",
+    "mapa": "El Aram Beach Boa Viagem Hotel, Rua dos Navegantes 435, Recife",
+    "descricao": "Hotel a uma quadra da Praia de Boa Viagem, perto de shoppings, do polo gastronômico e com acesso fácil a Olinda e ao aeroporto. Tem 140 apartamentos com TV, Wi-Fi, frigobar e ar-condicionado, piscina, restaurante com buffet de café da manhã e opções à la carte no almoço e no jantar. É pet friendly (animais até 15 kg, com taxa).",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "CAFÉ DA MANHÃ incluído",
+     "resumo": "Café da manhã todos os dias. Almoço e jantar ficam livres pra aproveitar os restaurantes da região.",
+     "inclui": [
+      "Café da manhã todos os dias",
+      "Wi-Fi"
+     ],
+     "naoInclui": [
+      "Almoço e jantar",
+      "Bebidas e consumo no bar"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/14849/Property/1193370.jpg",
+     "https://media.omnibees.com/Images/14849/Property/2177004.jpg",
+     "https://media.omnibees.com/Images/14849/Property/816710.jpg",
+     "https://media.omnibees.com/Images/14849/Property/1193372.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5207178.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5217216.jpg",
+     "https://media.omnibees.com/Images/14849/Property/2034290.jpg",
+     "https://media.omnibees.com/Images/14849/Property/2177003.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5207180.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5217212.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5217217.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5217215.jpg",
+     "https://media.omnibees.com/Images/14849/Property/1093077.jpg",
+     "https://media.omnibees.com/Images/14849/Property/5217219.jpg"
+    ],
+    "quarto": {
+     "nome": "Standard",
+     "descricao": "Apartamento moderno para 2 adultos, com ar-condicionado, TV, Wi-Fi e frigobar.",
+     "comodidades": [
+      "Ar-condicionado",
+      "TV",
+      "Wi-Fi grátis",
+      "Frigobar",
+      "Banheiro privativo"
+     ],
+     "fotos": [
+      "https://media.omnibees.com/Images/14849/Property/5207178.jpg",
+      "https://media.omnibees.com/Images/14849/Property/5207180.jpg",
+      "https://media.omnibees.com/Images/14849/Property/816710.jpg"
+     ]
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular (compartilhado) entre o Aeroporto de Recife e o hotel em Boa Viagem.",
+     "info": [
+      "Na chegada, um funcionário da Luck (blusa verde) te espera com uma placa no teu nome",
+      "O horário da volta é informado no dia anterior"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛪",
+     "nome": "City tour Recife e Olinda",
+     "quando": "Previsto pra 11/06",
+     "descricao": "Vista panorâmica da Praia de Boa Viagem, Marco Zero e a Rua do Bom Jesus no Recife Antigo, e depois as ladeiras coloridas, igrejas e mirantes da histórica Olinda.",
+     "info": [
+      "Passeio compartilhado com outros turistas",
+      "Passeio de catamarã pelo Capibaribe e entradas são opcionais, pagos à parte"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/40D7042FA4AD56E26C5104E5B3462C35.59.10.jpeg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🐠",
+     "nome": "Porto de Galinhas",
+     "quando": "Previsto pra 12/06",
+     "descricao": "Dia inteiro em Porto de Galinhas, com as piscinas naturais cheias de peixinhos na maré baixa e a vila cheia de lojinhas e restaurantes.",
+     "info": [
+      "Passeio compartilhado com outros turistas, saindo do hotel",
+      "Jangada até as piscinas naturais, refeições e bebidas pagos à parte"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/83C5D72F932ECA712CD58B073A12E699.59.27.jpeg"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "5.941,71",
+     "por": "5.544,95",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.941,71."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 396,11 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.941,71",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 2,
+        "valor": "2.970,86",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 3,
+        "valor": "1.980,57",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 4,
+        "valor": "1.485,43",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 5,
+        "valor": "1.188,34",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 6,
+        "valor": "990,28",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 7,
+        "valor": "848,82",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 8,
+        "valor": "742,71",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 9,
+        "valor": "660,19",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 10,
+        "valor": "594,17",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 11,
+        "valor": "540,16",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 12,
+        "valor": "495,14",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 13,
+        "valor": "457,05",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 14,
+        "valor": "424,41",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 15,
+        "valor": "396,11",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 990,28 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.941,71",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 2,
+        "valor": "2.970,86",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 3,
+        "valor": "1.980,57",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 4,
+        "valor": "1.485,43",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 5,
+        "valor": "1.188,34",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 6,
+        "valor": "990,28",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 990,28 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.941,71",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 2,
+        "valor": "2.970,86",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 3,
+        "valor": "1.980,57",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 4,
+        "valor": "1.485,43",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 5,
+        "valor": "1.188,34",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       },
+       {
+        "n": 6,
+        "valor": "990,28",
+        "obs": "sem acréscimo",
+        "total": "5.941,71"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 347,
+   "inicial": true,
+   "outrasDatas": ""
+  },
+  {
+   "slug": "curitiba-san-juan-executive-city-tour-serra-adventure-morretes-11-a-18-mai",
+   "destino": "Curitiba",
+   "titulo": "Curitiba com city tour e aventura 4x4 em Morretes",
+   "chamada": "Sete noites no San Juan Executive, no centro de Curitiba, com café da manhã, transfer, city tour pelos cartões-postais da cidade e o Serra Adventure em Morretes, de 4x4 pela Mata Atlântica. Voo direto Azul saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "36926687",
+   "img": "",
+   "pessoas": 2,
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-05-11",
+   "volta": "2027-05-18",
+   "idaTxt": "ter, 11 de mai",
+   "voltaTxt": "ter, 18 de mai",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (Azul, voo direto saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "San Juan Executive, apto Executivo Duplo Twin (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto (compartilhado)"
+    ],
+    [
+     "🌳",
+     "City tour Curitiba (compartilhado)"
+    ],
+    [
+     "🚙",
+     "Serra Adventure em Morretes de 4x4 (compartilhado)"
+    ]
+   ],
+   "pix": "4.955,33",
+   "parcelas": 15,
+   "parcela": "354,00",
+   "publicado": "2026-12-31",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MTE2OTN8MHHztM_pgLf0EwCKJcYbTv0",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "ter, 11 de mai",
+     "cia": "Azul",
+     "resumo": "Voo direto · 1h10",
+     "bagagem": [
+      "1 mala de mão (10 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "11/05",
+        "hora": "09:00",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "11/05",
+        "hora": "10:10",
+        "iata": "CWB",
+        "cidade": "Curitiba",
+        "aeroporto": "Aeroporto Afonso Pena"
+       },
+       "voo": "AD 2982",
+       "duracao": "1h10"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "ter, 18 de mai",
+     "cia": "Azul",
+     "resumo": "Voo direto · 1h15",
+     "bagagem": [
+      "1 mala de mão (10 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "18/05",
+        "hora": "11:55",
+        "iata": "CWB",
+        "cidade": "Curitiba",
+        "aeroporto": "Aeroporto Afonso Pena"
+       },
+       "chegada": {
+        "data": "18/05",
+        "hora": "13:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "AD 2976",
+       "duracao": "1h15"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "San Juan Executive",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "11/05 (14h)",
+    "checkout": "18/05 (12h)",
+    "endereco": "Av. Sete de Setembro, 2516 · Centro, Curitiba (PR)",
+    "descricao": "Hotel no centro de Curitiba, perto de restaurantes, atrações e da Rodoviária, a 19 km do Aeroporto Afonso Pena. Apartamentos com internet banda larga e mesa de trabalho, recepção 24 horas, restaurante e bar.",
+    "fotos": [
+     "https://media.infotravel.com.br/image/upload/D8554C5249D6FA8EEEAED47DCB37AF8B.jpg"
+    ],
+    "quarto": {
+     "nome": "Executivo Duplo Twin",
+     "descricao": "Apartamento executivo com duas camas de solteiro, internet e mesa de trabalho.",
+     "comodidades": [
+      "Wi-Fi",
+      "Ar-condicionado",
+      "Recepção 24 horas",
+      "Serviço de quarto 24 horas",
+      "Restaurante e bar",
+      "Academia",
+      "Estacionamento",
+      "Não fumantes"
+     ],
+     "fotos": []
+    },
+    "tarifa": "Reembolsável até 09/05/2027"
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular (compartilhado) entre o Aeroporto Afonso Pena e o hotel em Curitiba.",
+     "info": [
+      "O horário da volta é informado no dia anterior"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/BA56E0295E7AE89542384477371EA9F0.png"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌳",
+     "nome": "City tour Curitiba (4 horas)",
+     "quando": "Previsto pra 13/05",
+     "descricao": "Os cartões-postais de Curitiba: Jardim Botânico, Ópera de Arame, Museu Oscar Niemeyer, Rua das Flores, Bosque Alemão, Parque Tanguá e mais.",
+     "info": [
+      "Passeio compartilhado com outros turistas, com guia e transporte do hotel",
+      "Saída a partir das 9h, retorno por volta das 12h30",
+      "Ingressos e alimentação pagos à parte"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/36B7DFC1F095A36A60722B8E63E1419C.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🚙",
+     "nome": "Serra Adventure em Morretes",
+     "quando": "Previsto pra 15/05",
+     "descricao": "30 km de 4x4 pela maior área contínua de Mata Atlântica do Brasil: Parque Hisgeopar, Ponte Pênsil sobre o Rio Marumbi (dá pra entrar no rio em dia de calor), base do Pico Marumbi e degustação de cachaça no Alambique Casa Poletto.",
+     "info": [
+      "Passeio compartilhado com outros turistas, em veículo 4x4 com guia",
+      "Inclui a entrada no Parque Hisgeopar e a degustação no alambique",
+      "Saída e chegada na Estação Ferroviária de Morretes: o deslocamento de Curitiba até lá não está incluso",
+      "Depende das condições do tempo"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/CEED6F6E5BD5B869D70BFA8CDED4EEE9.jpg"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "5.304,63",
+     "por": "4.955,33",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 5.304,63."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 353,64 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.304,63",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 2,
+        "valor": "2.652,32",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 3,
+        "valor": "1.768,21",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 4,
+        "valor": "1.326,16",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 5,
+        "valor": "1.060,93",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 6,
+        "valor": "884,11",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 7,
+        "valor": "757,80",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 8,
+        "valor": "663,08",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 9,
+        "valor": "589,40",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 10,
+        "valor": "530,46",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 11,
+        "valor": "482,24",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 12,
+        "valor": "442,05",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 13,
+        "valor": "408,05",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 14,
+        "valor": "378,90",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 15,
+        "valor": "353,64",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 884,11 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.304,63",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 2,
+        "valor": "2.652,32",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 3,
+        "valor": "1.768,21",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 4,
+        "valor": "1.326,16",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 5,
+        "valor": "1.060,93",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 6,
+        "valor": "884,11",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 884,11 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "5.304,63",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 2,
+        "valor": "2.652,32",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 3,
+        "valor": "1.768,21",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 4,
+        "valor": "1.326,16",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 5,
+        "valor": "1.060,93",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       },
+       {
+        "n": 6,
+        "valor": "884,11",
+        "obs": "sem acréscimo",
+        "total": "5.304,63"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 348,
+   "pessoasTxt": "2 adultos",
+   "outrasDatas": "",
+   "inicial": true
+  },
+  {
+   "slug": "florianopolis-hanna-amsterdam-canasvieiras-beto-carrero-camboriu-10-a-17-jun",
+   "destino": "Florianópolis",
+   "titulo": "Florianópolis com Beto Carrero e Balneário Camboriú",
+   "chamada": "Sete noites a 150 m da Praia de Canasvieiras, com café da manhã, transfer e 5 passeios: Sul da Ilha, Beto Carrero World, Balneário Camboriú, city tour em Floripa e Jurerê Internacional. Voo direto LATAM saindo de Porto Alegre.",
+   "black": false,
+   "selo": "✨ Fecha Ano de Ofertas",
+   "foto": "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/F1219304C736EAA7C51250F3BAEBB8E9.png",
+   "img": "",
+   "pessoas": 2,
+   "pessoasTxt": "2 adultos",
+   "dias": 8,
+   "noites": 7,
+   "ida": "2027-06-10",
+   "volta": "2027-06-17",
+   "idaTxt": "qui, 10 de jun",
+   "voltaTxt": "qui, 17 de jun",
+   "inclui": [
+    [
+     "✈️",
+     "Passagens aéreas de ida e volta (LATAM, voo direto saindo de Porto Alegre)"
+    ],
+    [
+     "🏨",
+     "HANNA Amsterdam Hotel, Quarto Duplo Standard (café da manhã)"
+    ],
+    [
+     "🚐",
+     "Transfer aeroporto / hotel / aeroporto (compartilhado)"
+    ],
+    [
+     "⛵",
+     "Tour Sul da Ilha (compartilhado)"
+    ],
+    [
+     "🎢",
+     "Passeio ao Beto Carrero World (compartilhado)"
+    ],
+    [
+     "🎡",
+     "Tour Balneário Camboriú (compartilhado)"
+    ],
+    [
+     "🌉",
+     "Tour Florianópolis (compartilhado)"
+    ],
+    [
+     "🏖️",
+     "Tour Jurerê Internacional com Santo Antônio de Lisboa (compartilhado)"
+    ]
+   ],
+   "pix": "4.494,06",
+   "parcelas": 15,
+   "parcela": "321,00",
+   "publicado": "2026-12-31",
+   "orcamento": "https://premium.infotravel.com.br/orcamento-web/pt/link?token=MXxDQVRJfDY2MTE3MDV8MJcPQNZtZVScyBX_LoSdPoU",
+   "voos": [
+    {
+     "tipo": "Ida",
+     "data": "qui, 10 de jun",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "10/06",
+        "hora": "11:10",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "chegada": {
+        "data": "10/06",
+        "hora": "12:10",
+        "iata": "FLN",
+        "cidade": "Florianópolis",
+        "aeroporto": "Aeroporto Hercílio Luz"
+       },
+       "voo": "LA 4780",
+       "duracao": "1h"
+      }
+     ],
+     "conexoes": []
+    },
+    {
+     "tipo": "Volta",
+     "data": "qui, 17 de jun",
+     "cia": "LATAM",
+     "resumo": "Voo direto · 1h",
+     "bagagem": [
+      "1 mala de mão (12 kg)",
+      "1 item pessoal"
+     ],
+     "trechos": [
+      {
+       "saida": {
+        "data": "17/06",
+        "hora": "12:50",
+        "iata": "FLN",
+        "cidade": "Florianópolis",
+        "aeroporto": "Aeroporto Hercílio Luz"
+       },
+       "chegada": {
+        "data": "17/06",
+        "hora": "13:50",
+        "iata": "POA",
+        "cidade": "Porto Alegre",
+        "aeroporto": "Aeroporto Salgado Filho"
+       },
+       "voo": "LA 4781",
+       "duracao": "1h"
+      }
+     ],
+     "conexoes": []
+    }
+   ],
+   "hotel": {
+    "nome": "HANNA Amsterdam Hotel",
+    "regime": "Café da manhã",
+    "noites": 7,
+    "checkin": "10/06 (15h)",
+    "checkout": "17/06 (11h)",
+    "tarifa": "Reembolsável até 26/05/2027",
+    "destaque": "🏖️ A 150 m da Praia de Canasvieiras",
+    "endereco": "Canasvieiras, Florianópolis (SC)",
+    "mapa": "HANNA Amsterdam Praia Hotel, Canasvieiras, Florianópolis",
+    "descricao": "Complexo com 6 torres a 150 metros da Praia de Canasvieiras, no norte da Ilha, com churrasqueira, salão de jogos com bilhar, Wi-Fi grátis e apartamentos com ar-condicionado.",
+    "regimeDetalhe": {
+     "ai": false,
+     "titulo": "CAFÉ DA MANHÃ incluído",
+     "resumo": "Café da manhã todos os dias. Almoço e jantar ficam livres.",
+     "inclui": [
+      "Café da manhã todos os dias",
+      "Wi-Fi"
+     ],
+     "naoInclui": [
+      "Almoço e jantar",
+      "Bebidas"
+     ]
+    },
+    "fotos": [
+     "https://media.omnibees.com/Images/21594/Property/5432964.jpg",
+     "https://media.omnibees.com/Images/21594/Property/5432954.jpg",
+     "https://media.omnibees.com/Images/21594/Property/5432922.jpg"
+    ],
+    "quarto": {
+     "nome": "Quarto Duplo Standard",
+     "descricao": "Quarto com ar-condicionado para 2 adultos.",
+     "comodidades": [
+      "Ar-condicionado",
+      "Wi-Fi grátis",
+      "TV"
+     ],
+     "fotos": []
+    }
+   },
+   "servicos": [
+    {
+     "tipo": "Transfer",
+     "icone": "🚐",
+     "nome": "Transfer aeroporto / hotel / aeroporto",
+     "quando": "Na chegada e na saída",
+     "descricao": "Transfer regular (compartilhado) entre o Aeroporto de Florianópolis e o hotel no norte da Ilha.",
+     "info": [
+      "O horário da volta é informado no dia anterior"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/8557C0586FD96703592E889C315980DC.jpg"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "⛵",
+     "nome": "Tour Sul da Ilha",
+     "quando": "Previsto pra 11/06",
+     "descricao": "Ribeirão da Ilha e suas tradições açorianas, Mirante do Morro das Pedras, Lagoa do Peri, Praia da Armação e Pântano do Sul.",
+     "info": [
+      "Passeio compartilhado com outros turistas, saindo do hotel"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A99D689249CCCDC04424223305A49DD9.png"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🎢",
+     "nome": "Beto Carrero World",
+     "quando": "Previsto pra 12/06",
+     "descricao": "Dia no maior parque temático da América Latina, em Penha.",
+     "info": [
+      "Passeio compartilhado com outros turistas, saindo do hotel"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/F958B0D243E23A74CAA21BC82FB3B39F.png"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🎡",
+     "nome": "Tour Balneário Camboriú",
+     "quando": "Previsto pra 13/06",
+     "descricao": "A orla dos arranha-céus, a roda-gigante FG Big Wheel e as praias de Balneário Camboriú.",
+     "info": [
+      "Passeio compartilhado com outros turistas, saindo do hotel"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/39875273A6D527BA957A53A1593F8B54.png"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🌉",
+     "nome": "Tour Florianópolis",
+     "quando": "Previsto pra 14/06",
+     "descricao": "City tour pelos principais pontos da Ilha da Magia, com a Ponte Hercílio Luz, o centro histórico e mirantes.",
+     "info": [
+      "Passeio compartilhado com outros turistas, saindo do hotel"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/A53CC3D80B2398C4BE51935E2433E41B.png"
+     ]
+    },
+    {
+     "tipo": "Passeio",
+     "icone": "🏖️",
+     "nome": "Jurerê Internacional e Santo Antônio de Lisboa",
+     "quando": "Previsto pra 15/06",
+     "descricao": "A praia mais badalada do norte da Ilha e a vila açoriana de Santo Antônio de Lisboa, com casario histórico e pôr do sol à beira-mar.",
+     "info": [
+      "Passeio compartilhado com outros turistas, saindo do hotel"
+     ],
+     "fotos": [
+      "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/F1219304C736EAA7C51250F3BAEBB8E9.png"
+     ]
+    }
+   ],
+   "pagamento": {
+    "pix": {
+     "de": "4.812,74",
+     "por": "4.494,06",
+     "texto": "Desconto à vista no PIX ou depósito, em pagamento único. Se for pagar em mais de uma vez (dividido entre pessoas, PIX + cartão ou mais de um cartão), vale o valor total do cartão: R$ 4.812,74."
+    },
+    "cartoes": [
+     {
+      "nome": "Visa e Mastercard",
+      "resumo": "Até 15x de R$ 320,85 sem acréscimo",
+      "bandeiras": [
+       "Visa",
+       "Mastercard"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "4.812,74",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 2,
+        "valor": "2.406,37",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 3,
+        "valor": "1.604,25",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 4,
+        "valor": "1.203,18",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 5,
+        "valor": "962,55",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 6,
+        "valor": "802,12",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 7,
+        "valor": "687,53",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 8,
+        "valor": "601,59",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 9,
+        "valor": "534,75",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 10,
+        "valor": "481,27",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 11,
+        "valor": "437,52",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 12,
+        "valor": "401,06",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 13,
+        "valor": "370,21",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 14,
+        "valor": "343,77",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 15,
+        "valor": "320,85",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       }
+      ]
+     },
+     {
+      "nome": "Amex e Elo",
+      "resumo": "Até 6x de R$ 802,12 sem acréscimo",
+      "bandeiras": [
+       "Amex",
+       "Elo"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "4.812,74",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 2,
+        "valor": "2.406,37",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 3,
+        "valor": "1.604,25",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 4,
+        "valor": "1.203,18",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 5,
+        "valor": "962,55",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 6,
+        "valor": "802,12",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       }
+      ]
+     },
+     {
+      "nome": "Hipercard e Diners",
+      "resumo": "Até 6x de R$ 802,12 sem acréscimo",
+      "bandeiras": [
+       "Hipercard",
+       "Diners"
+      ],
+      "parcelas": [
+       {
+        "n": 1,
+        "valor": "4.812,74",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 2,
+        "valor": "2.406,37",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 3,
+        "valor": "1.604,25",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 4,
+        "valor": "1.203,18",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 5,
+        "valor": "962,55",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       },
+       {
+        "n": 6,
+        "valor": "802,12",
+        "obs": "sem acréscimo",
+        "total": "4.812,74"
+       }
+      ]
+     }
+    ],
+    "outras": [
+     {
+      "icone": "🏦",
+      "nome": "Financiamento (Boleto)",
+      "resumo": "Entrada + 9x sem juros",
+      "texto": "Pelo Multicrédito ou Santander."
+     }
+    ],
+    "info": [
+     "Parcela mínima de R$ 99,00 em qualquer forma de pagamento.",
+     "Na compra só de passagem aérea, o parcelamento é em até 6x sem juros.",
+     "Atraso no pagamento gera multa e juros sobre a parcela, além de negativação nos órgãos de proteção ao crédito."
+    ]
+   },
+   "cod": 349,
+   "inicial": true,
+   "outrasDatas": "",
+   "fotoOg": "https://media.infotravel.com.br/image/upload/c_fill,w_1200,h_800/F1219304C736EAA7C51250F3BAEBB8E9.png"
   }
  ],
  "campanhas": [
